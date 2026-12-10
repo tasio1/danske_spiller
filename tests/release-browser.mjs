@@ -120,20 +120,23 @@ try {
       }));
     }
   }
-  await test('Antonymer matching and timed modes', () => withPage(390, 'light', async (page, go) => {
+  await test('Antonymer matching mode', () => withPage(390, 'light', async (page, go) => {
     await go('/preview' + antonyms);
-    const clickMode = async index => {
-      await page.waitForSelector('#modeGrid .mode-btn', {visible:true});
-      await (await page.$$('#modeGrid .mode-btn'))[index].click();
-    };
-    await clickMode(1);
-    await page.waitForSelector('#colL .match-item', {visible:true});
+    const match = await page.waitForSelector('::-p-text(Find par)', {visible:true, timeout:8000});
+    await match.evaluate(el => el.closest('button').focus());
+    await page.keyboard.press('Enter');
+    await page.waitForSelector('#colL .match-item', {visible:true, timeout:8000});
     assert.ok((await page.$$('#colR .match-item')).length > 1);
-    await page.click('#colL .match-item');
-    await page.waitForSelector('#colL .match-item.selected', {visible:true});
+    await page.focus('#colL .match-item');
+    await page.keyboard.press('Enter');
+    await page.waitForSelector('#colL .match-item.selected', {visible:true, timeout:8000});
+  }));
+  await test('Antonymer timed mode', () => withPage(390, 'light', async (page, go) => {
     await go('/preview' + antonyms);
-    await clickMode(4);
-    await page.waitForSelector('#speedTimer', {visible:true});
+    const timed = await page.waitForSelector('::-p-text(Hurtigrunde)', {visible:true, timeout:8000});
+    await timed.evaluate(el => el.closest('button').focus());
+    await page.keyboard.press('Enter');
+    await page.waitForSelector('#speedTimer', {visible:true, timeout:8000});
     await page.waitForFunction(() => Number(document.querySelector('#speedTimer').textContent) < 60, { timeout: 5000 });
   }));
 } finally {

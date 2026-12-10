@@ -1,5 +1,9 @@
 name: Promote tested release
 on:
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+    branches: [master]
   workflow_dispatch:
     inputs:
       ci_run_id:
@@ -27,18 +31,22 @@ permissions:
 jobs:
   verify:
     name: Select a CI-approved build
-    if: github.ref == 'refs/heads/master'
+    if: >-
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/master') ||
+      (github.event_name == 'workflow_run' && github.event.workflow_run.event == 'push' &&
+       github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'master')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:
       sha: ${{ steps.run.outputs.sha }}
+      run_id: ${{ steps.run.outputs.run_id }}
     steps:
       - name: Confirm workflow, branch, successful run and exact commit
         id: run
         env:
           GH_TOKEN: ${{ github.token }}
-          RUN: ${{ inputs.ci_run_id }}
-          TARGET: ${{ inputs.target }}
+          RUN: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.id || inputs.ci_run_id }}
+          TARGET: ${{ inputs.target || 'staging' }}
           CONFIRM: ${{ inputs.confirm_sha }}
         run: |
           set -euo pipefail
@@ -50,12 +58,13 @@ jobs:
             [[ "$CONFIRM" == "$sha" ]] || { echo "::error::Enter the full SHA of the tested release"; exit 1; }
           fi
           echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "run_id=$RUN" >> "$GITHUB_OUTPUT"
           echo "Selected [$sha]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$RUN)" >> "$GITHUB_STEP_SUMMARY"
 
   staging:
     name: Publish to staging Pages
     needs: verify
-    if: inputs.target == 'staging'
+    if: github.event_name == 'workflow_run' || inputs.target == 'staging'
     runs-on: ubuntu-latest
     timeout-minutes: 12
     environment:
@@ -65,7 +74,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: ${{ inputs.ci_run_id }}
+          run-id: ${{ needs.verify.outputs.run_id }}
           name: site-${{ needs.verify.outputs.sha }}
       - name: Verify and publish the tested files
         env:
@@ -123,7 +132,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: ${{ inputs.ci_run_id }}
+          run-id: ${{ needs.verify.outputs.run_id }}
           name: site-${{ needs.verify.outputs.sha }}
       - name: Verify that the exact build is live on staging
         env:

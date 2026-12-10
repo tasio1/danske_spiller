@@ -60,7 +60,7 @@ jobs:
     timeout-minutes: 12
     environment:
       name: staging
-      url: https://tasio1.github.io/sjovt-dansk-preview/
+      url: https://tasio1.github.io/sjovt-dansk-staging/
     steps:
       - uses: actions/download-artifact@v4
         with:
@@ -83,11 +83,11 @@ jobs:
           printf '%s\n' "$STAGING_KEY" > "$keydir/id"
           printf '%s\n' 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$keydir/known_hosts"
           export GIT_SSH_COMMAND="ssh -i $keydir/id -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$keydir/known_hosts"
-          git clone --quiet --single-branch --branch main git@github.com:tasio1/sjovt-dansk-preview.git "$RUNNER_TEMP/staging-site"
-          rsync -r --delete --exclude='.git' --exclude='/.github/' --exclude='/.nojekyll' --exclude='/.htaccess' dist/ "$RUNNER_TEMP/staging-site/"
-          touch "$RUNNER_TEMP/staging-site/.nojekyll"
+          git clone --quiet --single-branch --branch main git@github.com:tasio1/sjovt-dansk-staging.git "$RUNNER_TEMP/staging-site"
+          mkdir -p "$RUNNER_TEMP/staging-site/site"
+          rsync -r --delete --exclude='/.htaccess' dist/ "$RUNNER_TEMP/staging-site/site/"
           cd "$RUNNER_TEMP/staging-site"
-          git add -A
+          git add -A -- site
           if ! git diff --cached --quiet; then
             git -c user.name='sjovt-release[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Stage $RELEASE_SHA"
             git push origin HEAD:main
@@ -97,7 +97,7 @@ jobs:
           RELEASE_SHA: ${{ needs.verify.outputs.sha }}
         run: |
           set -euo pipefail
-          base=https://tasio1.github.io/sjovt-dansk-preview
+          base=https://tasio1.github.io/sjovt-dansk-staging
           for i in {1..30}; do
             if [[ "$(curl -fsS --max-time 10 "$base/release-sha.txt?run=$GITHUB_RUN_ID-$i" || true)" == "$RELEASE_SHA" ]]; then
               curl -fsS --max-time 10 -o /dev/null "$base/danish-antonyms-game.html"
@@ -133,7 +133,7 @@ jobs:
           sha256sum --check --quiet dist-manifest.sha256
           sha256sum --check --quiet dist-files.sha256
           [[ "$(cat dist/release-sha.txt)" == "$RELEASE_SHA" ]]
-          [[ "$(curl -fsS --max-time 10 "https://tasio1.github.io/sjovt-dansk-preview/release-sha.txt?run=$GITHUB_RUN_ID")" == "$RELEASE_SHA" ]] \
+          [[ "$(curl -fsS --max-time 10 "https://tasio1.github.io/sjovt-dansk-staging/release-sha.txt?run=$GITHUB_RUN_ID")" == "$RELEASE_SHA" ]] \
             || { echo "::error::Stage and playtest this same CI build first"; exit 1; }
       - name: Deploy over SSH
         env:

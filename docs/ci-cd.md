@@ -3,7 +3,7 @@
 **Dev → Staging → Prod.** There is no production deployment on merge.
 
 1. **Dev:** Open a PR into `master`. GitHub Actions `CI / Gate` aggregates the static and browser jobs; a required job that fails, is cancelled, or skips cannot pass it. The PR's test artifact and light/dark screenshots are under its Actions run. PR tests use no deployment credentials. The separate Claude reviewer checks gameplay, Danish correctness, accessibility, and unintended visual changes. Its review is advisory; it cannot bypass CI or the maintainer's release decision.
-2. **Staging:** After a trusted push to `master` passes CI, copy that Actions run ID. Run **Promote tested release** on `master` with that ID and target `staging`. Playtest [the Pages staging site](https://tasio1.github.io/sjovt-dansk-preview/) and review screenshots. The workflow verifies the live release marker. Use the same ID for production.
+2. **Staging:** After a trusted push to `master` passes CI, copy that Actions run ID. Run **Promote tested release** on `master` with that ID and target `staging`. Playtest [the Pages staging site](https://tasio1.github.io/sjovt-dansk-staging/) and review screenshots. The workflow verifies the live release marker. Use the same ID for production.
 3. **Prod:** Run the promotion with `production-dry-run` and inspect the SSH/rsync plan. Run `production` manually with the same run ID and the full release SHA to authorize live publication. The workflow refuses a non-green CI run, a PR build, mismatched checksums, or a release SHA not live on staging. It verifies the release marker and first game on the live site.
 
 ## Initial setup

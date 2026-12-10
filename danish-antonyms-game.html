@@ -354,6 +354,28 @@
 <script src="shared/sjovt.js"></script>
 <link rel="stylesheet" href="shared/themes/antonyms.css">
 <link rel="stylesheet" href="shared/tts-button.css">
+<style>
+.screen.hidden,#speedTimer.hidden{display:none!important}
+#screen-dashboard.hidden .mode-btn::after,#speedTimer.hidden::before{content:none!important}
+.mode-help{line-height:1.55;font-weight:600;margin:0 0 16px}
+#modeGrid .recommended{border:3px solid currentColor}
+.badge-recommended{font-size:.77rem;font-weight:800;letter-spacing:.04em}
+#screen-play .prompt{scroll-margin-top:68px}
+#screen-play #nextWrap{margin-top:12px!important}
+#screen-play .fb-details{margin-top:12px;padding:0 12px 10px;border:1px solid currentColor}
+.fb-details summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:700}
+.ux-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+@media (max-width:540px){
+  #screen-play .q-head{gap:8px;margin:4px 4px 12px}
+  #screen-play .prompt{padding:10px 12px}
+  #screen-play .prompt .word{margin:4px 0}
+  #screen-play .options{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+  #screen-play .option{min-height:44px;padding:8px 7px;overflow-wrap:anywhere}
+  #screen-play .feedback{margin-top:12px;padding:12px}
+  #screen-play .pairline{margin-top:5px}
+  #screen-play .btn,#modeGrid .mode-btn{min-height:44px}
+}
+</style>
 </head>
 <body>
 <nav class="sd-bar" aria-label="Sjovt Dansk" data-sd-static><a class="sd-bar-home" href="index.html">← MENU</a></nav>
@@ -372,8 +394,8 @@
     <div class="hud">
       <span class="chip level"><span class="ic" data-sd-sprite="pokal" data-scale="2" aria-hidden="true"></span><span id="hudLevel">Niv. 1</span></span>
       <span class="chip xp"><span class="ic" data-sd-sprite="stjerne" data-scale="2" aria-hidden="true"></span><span id="hudXP">0 XP</span></span>
-      <span class="chip streak"><span class="ic" data-sd-sprite="molle" data-scale="2" aria-hidden="true"></span><span id="hudStreak">0</span></span>
-      <span class="chip acc"><span id="hudAcc">0%</span></span>
+      <span class="chip streak"><span class="ic" data-sd-sprite="molle" data-scale="2" aria-hidden="true"></span><span class="ux-sr">Daglig stribe:</span> <span id="hudStreak">0</span></span>
+      <span class="chip acc"><span class="ux-sr">Træfsikkerhed:</span> <span id="hudAcc">0%</span></span>
     </div>
     <div class="xpbar"><i id="xpFill"></i></div>
   </header>
@@ -381,6 +403,7 @@
   <!-- ===================== DASHBOARD ===================== -->
   <section id="screen-dashboard" class="screen">
     <h2 class="section-title first">Vælg en spiltype</h2>
+    <p class="mode-help" id="modeHelp">Ny her? Start med <strong>Vælg modsætningen</strong>. Prøv de andre spiltyper, når du er klar.</p>
     <div class="grid modes" id="modeGrid"><!-- mode buttons injected --></div>
 
     <!-- ===================== INTRO ===================== -->
@@ -429,10 +452,12 @@
       <span class="timer hidden" id="speedTimer">60</span>
     </div>
     <div id="playArea"></div>
+    <p id="feedbackStatus" class="ux-sr" role="status" aria-atomic="true"></p>
     <div id="feedbackArea" tabindex="-1"></div>
     <div style="margin-top:16px" class="hidden" id="nextWrap">
       <button class="btn block alt" id="nextBtn">Fortsæt →</button>
     </div>
+    <div id="feedbackDetails"></div>
   </section>
 
   <!-- ===================== SUMMARY SCREEN ===================== -->
@@ -986,7 +1011,7 @@ function speakerBtn(text, cls){
   const b = document.createElement("button");
   b.className = "dc-tts-button" + (cls==="sm" ? " dc-tts-button--sm" : "");
   b.type = "button";
-  b.setAttribute("aria-label","Lyt");
+  b.setAttribute("aria-label","Lyt: "+text);
   b.addEventListener("click", e=>{ e.stopPropagation(); speak(text); });
   return b;
 }
@@ -1000,8 +1025,12 @@ function focusEl(el){
   try{ el.focus({preventScroll:true}); }catch(e){ try{ el.focus(); }catch(_){} }
 }
 function showScreen(name, noFocus){
-  screens.forEach(s=>$("#screen-"+s).classList.toggle("hidden", s!==name));
-  window.scrollTo({top:0,behavior:"smooth"});
+  screens.forEach(s=>{
+    const screen = $("#screen-"+s), inactive = s!==name;
+    screen.classList.toggle("hidden", inactive);
+    screen.inert = inactive;
+  });
+  if(name!=="play") window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
   /* focus after the screen is visible (US-031); the play screen focuses its own first control */
   if(noFocus || name==="play") return;
   const scr = $("#screen-"+name);
@@ -1154,6 +1183,8 @@ function endSession(){
 function nextQuestion(){
   if(!session || session.over) return;
   $("#feedbackArea").innerHTML = "";
+  $("#feedbackDetails").replaceChildren();
+  $("#feedbackStatus").textContent = "";
   $("#nextWrap").classList.add("hidden");
 
   // round complete?
@@ -1179,6 +1210,11 @@ function nextQuestion(){
     difficulty: renderChoice
   };
   (renderers[session.mode] || renderChoice)();
+  const question = $("#playArea .prompt");
+  if(question){
+    const bounds = question.getBoundingClientRect();
+    if(bounds.top<55 || bounds.bottom>innerHeight-60) question.scrollIntoView({block:"start",behavior:"auto"});
+  }
 }
 
 /* ---------- MODE 1 & 5/6/7/8: Antonym Choice ---------- */
@@ -1379,16 +1415,21 @@ function showFeedback(pair, ok, inline){
       <span class="arrow">⇄</span>
       <span id="fbB">${pair.wordB}</span>
     </div>
-    <div class="trans">${pair.enA} ⇄ ${pair.enB} · ${catDa(pair.category)} · ${diffDa(pair.difficulty)}</div>
-    ${examplesHtml}
-    <div class="explain">»${pair.wordA}« betyder <strong>${pair.enA}</strong>. Det modsatte er »${pair.wordB}« (<strong>${pair.enB}</strong>).</div>`;
+    `;
   $("#feedbackArea").appendChild(fb);
+  $("#feedbackStatus").textContent = (ok?"Rigtigt! ":"Ikke helt. ") + pair.wordA + " og " + pair.wordB + " er modsætninger.";
+  const details = document.createElement("details");
+  details.className = "fb-details";
+  details.innerHTML = `<summary>Oversættelse${state.settings.examples?" og eksempler":""}</summary>
+    <div class="trans">${pair.enA} ⇄ ${pair.enB} · ${catDa(pair.category)} · ${diffDa(pair.difficulty)}</div>
+    ${examplesHtml}`;
+  $("#feedbackDetails").replaceChildren(details);
 
   // add speaker buttons to the words & examples
   $("#fbA").appendChild(speakerBtn(pair.wordA,"sm"));
   $("#fbB").appendChild(speakerBtn(pair.wordB,"sm"));
   if(state.settings.examples){
-    const exs = fb.querySelectorAll(".examples .ex");
+    const exs = details.querySelectorAll(".examples .ex");
     if(exs[0]) exs[0].appendChild(speakerBtn(pair.exampleA,"sm"));
     if(exs[1]) exs[1].appendChild(speakerBtn(pair.exampleB,"sm"));
   }
@@ -1397,7 +1438,6 @@ function showFeedback(pair, ok, inline){
   speak(ok ? pair.wordB : (pair.wordA + ", " + pair.wordB));
 
   if(inline){   // Find par: feedback stays beside the board, no Fortsæt / auto-advance
-    try{ fb.scrollIntoView({block:"nearest", behavior:"auto"}); }catch(e){}
     return;
   }
   if(session.mode==="speed"){
@@ -1486,10 +1526,11 @@ const MODES = [
 function buildModeMenu(){
   const grid = $("#modeGrid");
   grid.innerHTML = "";
-  MODES.forEach(m=>{
+  MODES.forEach((m,i)=>{
     const b = document.createElement("button");
-    b.className="mode-btn";
-    b.innerHTML = `<span class="emoji" data-sd-sprite="${m.emoji}" data-scale="4" aria-hidden="true"></span><span class="t">${m.t}</span><span class="d">${m.d}</span>`;
+    b.className="mode-btn"+(i===0?" recommended":"");
+    const badge = i===0 ? `<span class="badge-recommended">Anbefalet</span>` : "";
+    b.innerHTML = `${badge}<span class="emoji" data-sd-sprite="${m.emoji}" data-scale="4" aria-hidden="true"></span><span class="t">${m.t}</span><span class="d">${m.d}</span>`;
     b.addEventListener("click", ()=>launchMode(m.id));
     grid.appendChild(b);
   });

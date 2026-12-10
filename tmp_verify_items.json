@@ -1,0 +1,2570 @@
+[
+  {
+    "mode": "present_vs_preterite",
+    "id": "normalt-begynder-jeg-foerst-klokken-ni-men-i-dag-har",
+    "level": "B1",
+    "context": "Du beskriver din hverdag i dag.",
+    "sentence": "Normalt ___ jeg først klokken ni, men i dag har jeg fri.",
+    "options": [
+      "begyndte",
+      "havde begyndt",
+      "begynder"
+    ],
+    "correct": "begynder",
+    "accepted_answers": [
+      "begynder"
+    ],
+    "note": "Vaner, der stadig gælder, står i nutid.",
+    "verify": true
+  },
+  {
+    "mode": "present_vs_preterite",
+    "id": "hun-sagde-ja-og-alle-gaesterne-klappede",
+    "level": "B1",
+    "context": "Du fortæller om et bryllup, der er slut.",
+    "sentence": "Hun sagde ja, og alle gæsterne ___.",
+    "options": [
+      "klappede",
+      "havde klappet",
+      "klapper"
+    ],
+    "correct": "klappede",
+    "accepted_answers": [
+      "klappede"
+    ],
+    "note": "I en fortælling om afsluttede handlinger i rækkefølge bruges datid.",
+    "verify": true
+  },
+  {
+    "mode": "present_vs_preterite",
+    "id": "toget-stoppede-doerene-gik-op-og-passagererne",
+    "level": "B1",
+    "context": "En kort beretning om i går.",
+    "sentence": "Toget stoppede, dørene gik op, og passagererne ___ ud.",
+    "options": [
+      "var strømmet",
+      "strømmer",
+      "strømmede"
+    ],
+    "correct": "strømmede",
+    "accepted_answers": [
+      "strømmede"
+    ],
+    "note": "I en fortælling om afsluttede handlinger i rækkefølge bruges datid.",
+    "verify": true
+  },
+  {
+    "mode": "present_vs_preterite",
+    "id": "toget-til-odense-afgaar-klokken-otte-i-morgen",
+    "level": "A2",
+    "context": "Afgangen står i køreplanen.",
+    "sentence": "Toget til Odense ___ klokken otte i morgen.",
+    "options": [
+      "var afgået",
+      "afgik",
+      "afgår"
+    ],
+    "correct": "afgår",
+    "accepted_answers": [
+      "afgår"
+    ],
+    "note": "Planlagte begivenheder i fremtiden kan stå i nutid sammen med et tidsudtryk.",
+    "verify": true
+  },
+  {
+    "mode": "present_vs_preterite",
+    "id": "teaterstykket-begynder-klokken-20-paa-loerdag",
+    "level": "B1",
+    "context": "Programmet er trykt.",
+    "sentence": "Teaterstykket ___ klokken 20 på lørdag.",
+    "options": [
+      "havde begyndt",
+      "begynder",
+      "begyndte"
+    ],
+    "correct": "begynder",
+    "accepted_answers": [
+      "begynder"
+    ],
+    "note": "Planlagte begivenheder i fremtiden kan stå i nutid sammen med et tidsudtryk.",
+    "verify": true
+  },
+  {
+    "mode": "present_vs_preterite",
+    "id": "vi-overtager-vores-nye-lejlighed-naeste-maaned",
+    "level": "A2",
+    "context": "Det er besluttet.",
+    "sentence": "Vi ___ vores nye lejlighed næste måned.",
+    "options": [
+      "overtager",
+      "havde overtaget",
+      "overtog"
+    ],
+    "correct": "overtager",
+    "accepted_answers": [
+      "overtager"
+    ],
+    "note": "Planlagte begivenheder i fremtiden kan stå i nutid sammen med et tidsudtryk.",
+    "verify": true
+  },
+  {
+    "mode": "present_vs_preterite",
+    "id": "auktionen-finder-sted-den-3-marts",
+    "level": "B1",
+    "context": "Auktionshuset har netop sendt kataloget ud til den kommende auktion.",
+    "sentence": "Auktionen ___ sted den 3. marts.",
+    "options": [
+      "fandt",
+      "finder",
+      "havde fundet"
+    ],
+    "correct": "finder",
+    "accepted_answers": [
+      "finder"
+    ],
+    "note": "Planlagte begivenheder i fremtiden kan stå i nutid sammen med et tidsudtryk.",
+    "verify": true
+  },
+  {
+    "mode": "present_vs_preterite",
+    "id": "boernehaven-begynder-igen-paa-mandag-efter-ferien",
+    "level": "A2",
+    "context": "Du har et fast skema.",
+    "sentence": "Børnehaven ___ igen på mandag efter ferien.",
+    "options": [
+      "havde begyndt",
+      "begyndte",
+      "begynder"
+    ],
+    "correct": "begynder",
+    "accepted_answers": [
+      "begynder"
+    ],
+    "note": "Planlagte begivenheder i fremtiden kan stå i nutid sammen med et tidsudtryk.",
+    "verify": true
+  },
+  {
+    "mode": "present_vs_preterite",
+    "id": "i-1807-angriber-englaenderne-koebenhavn-og-tager-den",
+    "level": "B2",
+    "context": "Teksten fortæller i nutid for at gøre historien levende.",
+    "sentence": "I 1807 ___ englænderne København og tager den danske flåde.",
+    "options": [
+      "havde angrebet",
+      "angreb",
+      "angriber"
+    ],
+    "correct": "angriber",
+    "accepted_answers": [
+      "angriber"
+    ],
+    "note": "Nutid kan bruges til at gøre en historisk fortælling levende.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "han-har-vaeret-i-koekkenet-i-to-timer",
+    "level": "A2",
+    "context": "Han begyndte for to timer siden og er stadig i gang.",
+    "sentence": "Han ___ i køkkenet i to timer.",
+    "options": [
+      "havde været",
+      "var",
+      "er",
+      "har været"
+    ],
+    "correct": "har været",
+    "accepted_answers": [
+      "har været"
+    ],
+    "timeline": {
+      "start": "for 2 timer siden",
+      "end": "now",
+      "ongoing": true
+    },
+    "note": "Når perioden fortsætter helt til nu, bruges perfektum, ikke datid eller nutid.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "hun-har-aldrig-ejet-en-bil-indtil-nu",
+    "level": "B1",
+    "context": "Det handler om hele hendes liv indtil nu.",
+    "sentence": "Hun ___ en bil.",
+    "options": [
+      "ejer aldrig",
+      "har aldrig ejet",
+      "havde aldrig ejet",
+      "ejede aldrig"
+    ],
+    "correct": "har aldrig ejet",
+    "accepted_answers": [
+      "har aldrig ejet"
+    ],
+    "timeline": {
+      "start": "livet",
+      "end": "now",
+      "ongoing": true
+    },
+    "note": "Livserfaring uden bestemt tidspunkt udtrykkes med perfektum.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "vi-har-ikke-besluttet-endnu-hvad-vi-skal-lave-i",
+    "level": "A2",
+    "context": "Det er ikke afgjort endnu.",
+    "sentence": "Vi ___ endnu, hvad vi skal lave i weekenden.",
+    "options": [
+      "har ikke besluttet",
+      "besluttede ikke",
+      "havde ikke besluttet",
+      "beslutter ikke"
+    ],
+    "correct": "har ikke besluttet",
+    "accepted_answers": [
+      "har ikke besluttet"
+    ],
+    "timeline": {
+      "start": "før nu",
+      "end": "now",
+      "ongoing": true
+    },
+    "note": "\"Allerede\", \"endnu\" og \"aldrig\" knytter fortiden til nutiden og kræver perfektum.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "priserne-er-steget-meget-de-seneste-tre-aar",
+    "level": "B1",
+    "context": "Du taler om de seneste år og frem til nu.",
+    "sentence": "Priserne ___ meget de seneste tre år.",
+    "options": [
+      "var steget",
+      "stiger",
+      "steg",
+      "er steget"
+    ],
+    "correct": "er steget",
+    "accepted_answers": [
+      "er steget"
+    ],
+    "timeline": {
+      "start": "seneste 3 år",
+      "end": "now",
+      "ongoing": true
+    },
+    "note": "Perfektum bruges, når en nylig begivenhed har betydning nu.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "jeg-har-haft-meget-travlt-de-seneste-uger",
+    "level": "B1",
+    "context": "Du ser tilbage på de seneste uger.",
+    "sentence": "Jeg ___ meget travlt de seneste uger.",
+    "options": [
+      "havde",
+      "havde haft",
+      "fik",
+      "har haft"
+    ],
+    "correct": "har haft",
+    "accepted_answers": [
+      "har haft"
+    ],
+    "timeline": {
+      "start": "seneste uger",
+      "end": "now",
+      "ongoing": true
+    },
+    "note": "Perfektum bruges, når en nylig begivenhed har betydning nu.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "boligpriserne-er-steget-i-de-sidste-fem-aar",
+    "level": "B1",
+    "context": "Det er sket i de sidste fem år, og det fortsætter.",
+    "sentence": "Boligpriserne ___ i de sidste fem år.",
+    "options": [
+      "er steget",
+      "var steget",
+      "stiger",
+      "steg"
+    ],
+    "correct": "er steget",
+    "accepted_answers": [
+      "er steget"
+    ],
+    "timeline": {
+      "start": "seneste 5 år",
+      "end": "now",
+      "ongoing": true
+    },
+    "note": "Perfektum bruges, når en nylig begivenhed har betydning nu.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "byen-har-udviklet-sig-meget-i-de-seneste-aar",
+    "level": "B2",
+    "context": "Det er sket i de seneste år, og vi står stadig midt i det.",
+    "sentence": "Byen ___ sig meget i de seneste år.",
+    "options": [
+      "havde udviklet",
+      "udvikler",
+      "udviklede",
+      "har udviklet"
+    ],
+    "correct": "har udviklet",
+    "accepted_answers": [
+      "har udviklet"
+    ],
+    "timeline": {
+      "start": "seneste år",
+      "end": "now",
+      "ongoing": true
+    },
+    "note": "Perfektum bruges, når en nylig begivenhed har betydning nu.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "vi-har-haft-hele-ugen-travlt",
+    "level": "B1",
+    "context": "Det gælder hele ugen frem til nu.",
+    "sentence": "Vi ___ travlt hele ugen.",
+    "options": [
+      "havde haft",
+      "havde",
+      "fik",
+      "har haft"
+    ],
+    "correct": "har haft",
+    "accepted_answers": [
+      "har haft"
+    ],
+    "timeline": {
+      "start": "ugen",
+      "end": "now",
+      "ongoing": true
+    },
+    "note": "Perfektum bruges, når en nylig begivenhed har betydning nu.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "hvornaar-kom-du-til-danmark",
+    "level": "A2",
+    "context": "Du spørger om tidspunktet for en afsluttet hændelse i fortiden.",
+    "sentence": "Hvornår ___ du til Danmark?",
+    "options": [
+      "var kommet",
+      "kom",
+      "er kommet",
+      "kommer"
+    ],
+    "correct": "kom",
+    "accepted_answers": [
+      "kom"
+    ],
+    "timeline": {
+      "start": "ukendt tidspunkt",
+      "end": "ukendt tidspunkt",
+      "ongoing": false
+    },
+    "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "hvornaar-saa-du-ham-sidst",
+    "level": "A2",
+    "context": "Du spørger om tidspunktet for en afsluttet hændelse i fortiden.",
+    "sentence": "Hvornår ___ du ham sidst?",
+    "options": [
+      "har set",
+      "havde set",
+      "ser",
+      "så"
+    ],
+    "correct": "så",
+    "accepted_answers": [
+      "så"
+    ],
+    "timeline": {
+      "start": "ukendt tidspunkt",
+      "end": "ukendt tidspunkt",
+      "ongoing": false
+    },
+    "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "hvornaar-blev-i-gift",
+    "level": "A2",
+    "context": "Du spørger om tidspunktet for en afsluttet hændelse i fortiden.",
+    "sentence": "Hvornår ___ I gift?",
+    "options": [
+      "er blevet",
+      "bliver",
+      "blev",
+      "var blevet"
+    ],
+    "correct": "blev",
+    "accepted_answers": [
+      "blev"
+    ],
+    "timeline": {
+      "start": "ukendt tidspunkt",
+      "end": "ukendt tidspunkt",
+      "ongoing": false
+    },
+    "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "hvornaar-afsluttede-hun-sin-uddannelse",
+    "level": "B1",
+    "context": "Du spørger om tidspunktet for en afsluttet hændelse i fortiden.",
+    "sentence": "Hvornår ___ hun sin uddannelse?",
+    "options": [
+      "afsluttede",
+      "afslutter",
+      "havde afsluttet",
+      "har afsluttet"
+    ],
+    "correct": "afsluttede",
+    "accepted_answers": [
+      "afsluttede"
+    ],
+    "timeline": {
+      "start": "ukendt tidspunkt",
+      "end": "ukendt tidspunkt",
+      "ongoing": false
+    },
+    "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "hvornaar-koebte-i-huset",
+    "level": "B1",
+    "context": "Du spørger om tidspunktet for en afsluttet hændelse i fortiden.",
+    "sentence": "Hvornår ___ I huset?",
+    "options": [
+      "køber",
+      "havde købt",
+      "købte",
+      "har købt"
+    ],
+    "correct": "købte",
+    "accepted_answers": [
+      "købte"
+    ],
+    "timeline": {
+      "start": "ukendt tidspunkt",
+      "end": "ukendt tidspunkt",
+      "ongoing": false
+    },
+    "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "hvornaar-stod-du-op-i-morges",
+    "level": "A2",
+    "context": "Du spørger om tidspunktet for en afsluttet hændelse i fortiden.",
+    "sentence": "Hvornår ___ du op i morges?",
+    "options": [
+      "var stået",
+      "stod",
+      "har stået",
+      "står"
+    ],
+    "correct": "stod",
+    "accepted_answers": [
+      "stod"
+    ],
+    "timeline": {
+      "start": "ukendt tidspunkt",
+      "end": "ukendt tidspunkt",
+      "ongoing": false
+    },
+    "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "hvornaar-skete-det",
+    "level": "B1",
+    "context": "Du spørger om tidspunktet for en afsluttet hændelse i fortiden.",
+    "sentence": "Hvornår ___ det?",
+    "options": [
+      "sker",
+      "var sket",
+      "er sket",
+      "skete"
+    ],
+    "correct": "skete",
+    "accepted_answers": [
+      "skete"
+    ],
+    "timeline": {
+      "start": "ukendt tidspunkt",
+      "end": "ukendt tidspunkt",
+      "ongoing": false
+    },
+    "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "hvornaar-ringede-hun",
+    "level": "A2",
+    "context": "Du spørger om tidspunktet for en afsluttet hændelse i fortiden.",
+    "sentence": "Hvornår ___ hun?",
+    "options": [
+      "havde ringet",
+      "ringer",
+      "ringede",
+      "har ringet"
+    ],
+    "correct": "ringede",
+    "accepted_answers": [
+      "ringede"
+    ],
+    "timeline": {
+      "start": "ukendt tidspunkt",
+      "end": "ukendt tidspunkt",
+      "ongoing": false
+    },
+    "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "hvornaar-moedte-du-din-mand",
+    "level": "B1",
+    "context": "Du spørger om tidspunktet for en afsluttet hændelse i fortiden.",
+    "sentence": "Hvornår ___ du din mand?",
+    "options": [
+      "har mødt",
+      "møder",
+      "havde mødt",
+      "mødte"
+    ],
+    "correct": "mødte",
+    "accepted_answers": [
+      "mødte"
+    ],
+    "timeline": {
+      "start": "ukendt tidspunkt",
+      "end": "ukendt tidspunkt",
+      "ongoing": false
+    },
+    "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "hvornaar-begyndte-filmen",
+    "level": "B1",
+    "context": "Du spørger om tidspunktet for en afsluttet hændelse i fortiden.",
+    "sentence": "Hvornår ___ filmen?",
+    "options": [
+      "begyndte",
+      "begynder",
+      "var begyndt",
+      "er begyndt"
+    ],
+    "correct": "begyndte",
+    "accepted_answers": [
+      "begyndte"
+    ],
+    "timeline": {
+      "start": "ukendt tidspunkt",
+      "end": "ukendt tidspunkt",
+      "ongoing": false
+    },
+    "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "hvornaar-rejste-i-til-norge",
+    "level": "B1",
+    "context": "Du spørger om tidspunktet for en afsluttet hændelse i fortiden.",
+    "sentence": "Hvornår ___ I til Norge?",
+    "options": [
+      "rejste",
+      "havde rejst",
+      "rejser",
+      "har rejst"
+    ],
+    "correct": "rejste",
+    "accepted_answers": [
+      "rejste"
+    ],
+    "timeline": {
+      "start": "ukendt tidspunkt",
+      "end": "ukendt tidspunkt",
+      "ongoing": false
+    },
+    "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "i-2019-ansatte-firmaet-tre-nye-medarbejdere",
+    "level": "B1",
+    "context": "Det skete i 2019.",
+    "sentence": "I 2019 ___ firmaet tre nye medarbejdere.",
+    "options": [
+      "ansætter",
+      "ansatte",
+      "har ansat",
+      "havde ansat"
+    ],
+    "correct": "ansatte",
+    "accepted_answers": [
+      "ansatte"
+    ],
+    "timeline": {
+      "start": "2019",
+      "end": "2019",
+      "ongoing": false
+    },
+    "note": "Et bestemt tidspunkt i fortiden peger normalt på datid.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "hun-har-ikke-vaeret-rigtig-sig-selv-siden-foraaret",
+    "level": "B1",
+    "context": "Det startede i foråret og er stadig sådan.",
+    "sentence": "Hun ___ rigtig sig selv siden foråret.",
+    "options": [
+      "havde ikke været",
+      "er ikke",
+      "har ikke været",
+      "var ikke"
+    ],
+    "correct": "har ikke været",
+    "accepted_answers": [
+      "har ikke været"
+    ],
+    "timeline": {
+      "start": "foråret",
+      "end": "now",
+      "ongoing": true
+    },
+    "note": "\"Siden\" + et startpunkt for noget, der stadig gælder, kræver perfektum.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "jeg-har-vaeret-i-danmark-i-to-maaneder",
+    "level": "A2",
+    "context": "Du er stadig i Danmark.",
+    "sentence": "Jeg ___ i Danmark i to måneder.",
+    "options": [
+      "havde været",
+      "er",
+      "var",
+      "har været"
+    ],
+    "correct": "har været",
+    "accepted_answers": [
+      "har været"
+    ],
+    "timeline": {
+      "start": "for 2 mdr. siden",
+      "end": "now",
+      "ongoing": true
+    },
+    "note": "Når perioden fortsætter helt til nu, bruges perfektum, ikke datid eller nutid.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "kurset-loeb-fra-august-til-oktober",
+    "level": "B1",
+    "context": "Det var en afsluttet periode: kurset er slut.",
+    "sentence": "Kurset ___ fra august til oktober.",
+    "options": [
+      "løber",
+      "har løbet",
+      "løb",
+      "havde løbet"
+    ],
+    "correct": "løb",
+    "accepted_answers": [
+      "løb"
+    ],
+    "timeline": {
+      "start": "august",
+      "end": "oktober",
+      "ongoing": false
+    },
+    "note": "En afsluttet periode med fast start og slut står i datid.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "i-1990-erne-voksede-internettet-hurtigt",
+    "level": "B2",
+    "context": "Du fortæller om 1990'erne.",
+    "sentence": "I 1990'erne ___ internettet hurtigt.",
+    "options": [
+      "voksede",
+      "havde vokset",
+      "vokser",
+      "har vokset"
+    ],
+    "correct": "voksede",
+    "accepted_answers": [
+      "voksede"
+    ],
+    "timeline": {
+      "start": "1990'erne",
+      "end": "1990'erne",
+      "ongoing": false
+    },
+    "note": "Et bestemt tidspunkt i fortiden peger normalt på datid.",
+    "verify": true
+  },
+  {
+    "mode": "preterite_vs_perfect",
+    "id": "hun-forsvandt-for-et-oejeblik-siden",
+    "level": "A2",
+    "context": "Hun er forsvundet.",
+    "sentence": "Hun ___ for et øjeblik siden.",
+    "options": [
+      "er forsvundet",
+      "forsvinder",
+      "var forsvundet",
+      "forsvandt"
+    ],
+    "correct": "forsvandt",
+    "accepted_answers": [
+      "forsvandt"
+    ],
+    "timeline": {
+      "start": "for lidt siden",
+      "end": "for lidt siden",
+      "ongoing": false
+    },
+    "note": "\"For ... siden\" peger på et bestemt tidspunkt i fortiden og giver normalt datid.",
+    "verify": true
+  },
+  {
+    "mode": "pluperfect",
+    "id": "jeg-var-rejst-allerede-da-du-ringede",
+    "level": "B1",
+    "context": "Jeg rejste kl. 6. Du ringede kl. 7.",
+    "sentence": "Jeg ___ allerede, da du ringede.",
+    "options": [
+      "rejste",
+      "rejser",
+      "var rejst",
+      "er rejst"
+    ],
+    "correct": "var rejst",
+    "accepted_answers": [
+      "var rejst"
+    ],
+    "timeline": {
+      "start": "jeg rejser",
+      "end": "du ringer",
+      "ongoing": false
+    },
+    "note": "Gå, komme, blive og forsvinde danner perfektum og pluskvamperfektum med \"er/var\", ikke \"har/havde\"; begynde kan have begge.",
+    "verify": true
+  },
+  {
+    "mode": "pluperfect",
+    "id": "da-jeg-kom-til-stationen-var-toget-allerede-koert",
+    "level": "B1",
+    "context": "Jeg kom til stationen. Toget kørte kl. 8.",
+    "sentence": "Da jeg kom til stationen, ___ toget allerede kørt.",
+    "options": [
+      "var",
+      "har",
+      "havde",
+      "blev"
+    ],
+    "correct": "var",
+    "accepted_answers": [
+      "var"
+    ],
+    "timeline": {
+      "start": "toget kører",
+      "end": "jeg kommer",
+      "ongoing": false
+    },
+    "note": "Gå, komme, blive og forsvinde danner perfektum og pluskvamperfektum med \"er/var\", ikke \"har/havde\"; begynde kan have begge.",
+    "verify": true
+  },
+  {
+    "mode": "pluperfect",
+    "id": "da-jeg-ringede-var-hun-allerede-gaaet",
+    "level": "B1",
+    "context": "Hun gik kl. 17. Jeg ringede kl. 18.",
+    "sentence": "Da jeg ringede, ___ hun allerede gået.",
+    "options": [
+      "blev",
+      "var",
+      "har",
+      "havde"
+    ],
+    "correct": "var",
+    "accepted_answers": [
+      "var"
+    ],
+    "timeline": {
+      "start": "hun går",
+      "end": "jeg ringer",
+      "ongoing": false
+    },
+    "note": "Gå, komme, blive og forsvinde danner perfektum og pluskvamperfektum med \"er/var\", ikke \"har/havde\"; begynde kan have begge.",
+    "verify": true
+  },
+  {
+    "mode": "pluperfect",
+    "id": "hun-sagde-at-hun-allerede-havde-spist-maden",
+    "level": "B1",
+    "context": "Du refererer en samtale fra i går. Hun talte om noget, der var sket før.",
+    "sentence": "Hun sagde, at hun allerede ___ maden.",
+    "options": [
+      "spiser",
+      "havde spist",
+      "ville have spist",
+      "spiste"
+    ],
+    "correct": "havde spist",
+    "accepted_answers": [
+      "havde spist"
+    ],
+    "timeline": {
+      "start": "hun spiser",
+      "end": "hun siger",
+      "ongoing": false
+    },
+    "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum.",
+    "verify": true
+  },
+  {
+    "mode": "pluperfect",
+    "id": "han-sagde-at-han-allerede-havde-koebt-billetterne",
+    "level": "B1",
+    "context": "Du refererer, hvad han sagde i går.",
+    "sentence": "Han sagde, at han allerede ___ billetterne.",
+    "options": [
+      "køber",
+      "havde købt",
+      "ville have købt",
+      "købte"
+    ],
+    "correct": "havde købt",
+    "accepted_answers": [
+      "havde købt"
+    ],
+    "timeline": {
+      "start": "køb",
+      "end": "udsagn",
+      "ongoing": false
+    },
+    "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum.",
+    "verify": true
+  },
+  {
+    "mode": "pluperfect",
+    "id": "hun-fortalte-at-hun-allerede-havde-forberedet-alt-til",
+    "level": "B1",
+    "context": "Du refererer, hvad hun fortalte i går.",
+    "sentence": "Hun fortalte, at hun allerede ___ alt til festen.",
+    "options": [
+      "forberedt",
+      "forbereder",
+      "ville have forberedet",
+      "havde forberedet"
+    ],
+    "correct": "havde forberedet",
+    "accepted_answers": [
+      "havde forberedet"
+    ],
+    "timeline": {
+      "start": "forberedelse",
+      "end": "fortælling",
+      "ongoing": false
+    },
+    "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum.",
+    "verify": true
+  },
+  {
+    "mode": "pluperfect",
+    "id": "min-mor-spurgte-om-jeg-allerede-havde-ringet-til-hende",
+    "level": "B1",
+    "context": "Du fortæller om gårsdagens telefonsamtale.",
+    "sentence": "Min mor spurgte, om jeg allerede ___ til hende.",
+    "options": [
+      "ville have ringet",
+      "havde ringet",
+      "ringede",
+      "ringer"
+    ],
+    "correct": "havde ringet",
+    "accepted_answers": [
+      "havde ringet"
+    ],
+    "timeline": {
+      "start": "opkald",
+      "end": "spørgsmål",
+      "ongoing": false
+    },
+    "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum.",
+    "verify": true
+  },
+  {
+    "mode": "pluperfect",
+    "id": "laereren-sagde-at-eleverne-allerede-havde-laest-teksten",
+    "level": "B1",
+    "context": "Du refererer, hvad læreren sagde i går.",
+    "sentence": "Læreren sagde, at eleverne allerede ___ teksten.",
+    "options": [
+      "ville have læst",
+      "læste",
+      "læser",
+      "havde læst"
+    ],
+    "correct": "havde læst",
+    "accepted_answers": [
+      "havde læst"
+    ],
+    "timeline": {
+      "start": "læst",
+      "end": "udsagn",
+      "ongoing": false
+    },
+    "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum.",
+    "verify": true
+  },
+  {
+    "mode": "pluperfect",
+    "id": "direktoeren-forklarede-at-firmaet-for-laengst-havde",
+    "level": "B2",
+    "context": "Du refererer, hvad der blev sagt til mødet.",
+    "sentence": "Direktøren forklarede, at firmaet for længst ___ pengene.",
+    "options": [
+      "mister",
+      "havde mistet",
+      "mistede",
+      "ville have mistet"
+    ],
+    "correct": "havde mistet",
+    "accepted_answers": [
+      "havde mistet"
+    ],
+    "timeline": {
+      "start": "tab",
+      "end": "forklaring",
+      "ongoing": false
+    },
+    "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum.",
+    "verify": true
+  },
+  {
+    "mode": "pluperfect",
+    "id": "han-skrev-at-han-allerede-havde-fundet-sin-telefon",
+    "level": "B1",
+    "context": "Du refererer en besked fra i går.",
+    "sentence": "Han skrev, at han allerede ___ sin telefon.",
+    "options": [
+      "havde fundet",
+      "fandt",
+      "finder",
+      "ville have fundet"
+    ],
+    "correct": "havde fundet",
+    "accepted_answers": [
+      "havde fundet"
+    ],
+    "timeline": {
+      "start": "fund",
+      "end": "besked",
+      "ongoing": false
+    },
+    "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum.",
+    "verify": true
+  },
+  {
+    "mode": "pluperfect",
+    "id": "laegen-sagde-at-patienten-allerede-havde-taget-medicinen",
+    "level": "B1",
+    "context": "Du refererer, hvad lægen sagde.",
+    "sentence": "Lægen sagde, at patienten allerede ___ medicinen.",
+    "options": [
+      "havde taget",
+      "tager",
+      "ville have taget",
+      "tog"
+    ],
+    "correct": "havde taget",
+    "accepted_answers": [
+      "havde taget"
+    ],
+    "timeline": {
+      "start": "medicin",
+      "end": "udsagn",
+      "ongoing": false
+    },
+    "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum.",
+    "verify": true
+  },
+  {
+    "mode": "pluperfect",
+    "id": "han-indroemmede-at-han-allerede-havde-gjort-det-hele",
+    "level": "B2",
+    "context": "Du refererer, hvad han indrømmede.",
+    "sentence": "Han indrømmede, at han allerede ___ det hele selv.",
+    "options": [
+      "gør",
+      "ville have gjort",
+      "havde gjort",
+      "gjorde"
+    ],
+    "correct": "havde gjort",
+    "accepted_answers": [
+      "havde gjort"
+    ],
+    "timeline": {
+      "start": "gjort",
+      "end": "indrømmelse",
+      "ongoing": false
+    },
+    "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum.",
+    "verify": true
+  },
+  {
+    "mode": "pluperfect",
+    "id": "politiet-sagde-at-tyven-allerede-var-forsvundet",
+    "level": "B1",
+    "context": "Du refererer til en samtale i går.",
+    "sentence": "Politiet sagde, at tyven allerede ___.",
+    "options": [
+      "forsvandt",
+      "forsvinder",
+      "ville have forsvundet",
+      "var forsvundet"
+    ],
+    "correct": "var forsvundet",
+    "accepted_answers": [
+      "var forsvundet"
+    ],
+    "timeline": {
+      "start": "tyv",
+      "end": "udsagn",
+      "ongoing": false
+    },
+    "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum.",
+    "verify": true
+  },
+  {
+    "mode": "pluperfect",
+    "id": "hun-sagde-at-de-allerede-havde-koebt-et-hus",
+    "level": "B1",
+    "context": "Du refererer en samtale fra i går.",
+    "sentence": "Hun sagde, at de allerede ___ et hus.",
+    "options": [
+      "køber",
+      "havde købt",
+      "ville have købt",
+      "købte"
+    ],
+    "correct": "havde købt",
+    "accepted_answers": [
+      "havde købt"
+    ],
+    "timeline": {
+      "start": "køb",
+      "end": "udsagn",
+      "ongoing": false
+    },
+    "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum.",
+    "verify": true
+  },
+  {
+    "mode": "pluperfect",
+    "id": "jeg-svarede-at-jeg-allerede-havde-laest-rapporten",
+    "level": "B2",
+    "context": "Du svarer på chefens spørgsmål i går.",
+    "sentence": "Jeg svarede, at jeg allerede ___ rapporten.",
+    "options": [
+      "læste",
+      "læser",
+      "havde læst",
+      "ville have læst"
+    ],
+    "correct": "havde læst",
+    "accepted_answers": [
+      "havde læst"
+    ],
+    "timeline": {
+      "start": "læst",
+      "end": "svar",
+      "ongoing": false
+    },
+    "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum.",
+    "verify": true
+  },
+  {
+    "mode": "pluperfect",
+    "id": "de-havde-vaeret-gift-i-femogtyve-aar-da-de-blev-skilt",
+    "level": "B1",
+    "context": "De blev gift i 1990 og blev skilt i 2015.",
+    "sentence": "De ___ gift i femogtyve år, da de blev skilt.",
+    "options": [
+      "bliver",
+      "er",
+      "har været",
+      "havde været"
+    ],
+    "correct": "havde været",
+    "accepted_answers": [
+      "havde været",
+      "var"
+    ],
+    "timeline": {
+      "start": "1990",
+      "end": "2015",
+      "ongoing": false
+    },
+    "note": "Pluskvamperfektum viser, hvor længe noget havde varet, før en anden begivenhed i fortiden indtraf.",
+    "verify": true
+  },
+  {
+    "mode": "pluperfect",
+    "id": "da-vi-naaede-stationen-var-toget-ikke-engang-naaet-frem",
+    "level": "B1",
+    "context": "Du ankom til stationen. Toget fra Odense var ikke ankommet endnu.",
+    "sentence": "Da vi nåede stationen, ___ toget ikke engang nået frem.",
+    "options": [
+      "blev",
+      "har",
+      "havde",
+      "var"
+    ],
+    "correct": "var",
+    "accepted_answers": [
+      "var"
+    ],
+    "timeline": {
+      "start": "tog",
+      "end": "vi nåede",
+      "ongoing": false
+    },
+    "note": "Gå, komme, blive og forsvinde danner perfektum og pluskvamperfektum med \"er/var\", ikke \"har/havde\"; begynde kan have begge.",
+    "verify": true
+  },
+  {
+    "mode": "pluperfect",
+    "id": "da-jeg-ankom-havde-jeg-allerede-vaeret-vaagen-i-tre",
+    "level": "B1",
+    "context": "Du ankom kl. 7. Du havde stået op kl. 4.",
+    "sentence": "Da jeg ankom, ___ jeg allerede været vågen i tre timer.",
+    "options": [
+      "har",
+      "var",
+      "havde",
+      "blev"
+    ],
+    "correct": "havde",
+    "accepted_answers": [
+      "havde"
+    ],
+    "timeline": {
+      "start": "opvågning",
+      "end": "ankomst",
+      "ongoing": false
+    },
+    "note": "Pluskvamperfektum viser, hvor længe noget havde varet, før en anden begivenhed i fortiden indtraf.",
+    "verify": true
+  },
+  {
+    "mode": "pluperfect",
+    "id": "hun-havde-laert-dansk-i-fire-aar-da-hun-begyndte-at",
+    "level": "B1",
+    "context": "Hun lærte dansk fra 2018. I 2022 begyndte hun at arbejde.",
+    "sentence": "Hun ___ dansk i fire år, da hun begyndte at arbejde.",
+    "options": [
+      "lærer",
+      "lærte",
+      "havde lært",
+      "har lært"
+    ],
+    "correct": "havde lært",
+    "accepted_answers": [
+      "havde lært"
+    ],
+    "timeline": {
+      "start": "2018",
+      "end": "2022",
+      "ongoing": false
+    },
+    "note": "Pluskvamperfektum viser, hvor længe noget havde varet, før en anden begivenhed i fortiden indtraf.",
+    "verify": true
+  },
+  {
+    "mode": "pluperfect",
+    "id": "han-var-forsvundet-i-en-uge-da-man-fandt-ham",
+    "level": "B2",
+    "context": "Familien havde ikke set ham i en uge, før politiet fandt ham.",
+    "sentence": "Han ___ i en uge, da man fandt ham.",
+    "options": [
+      "var forsvundet",
+      "forsvinder",
+      "er forsvundet"
+    ],
+    "correct": "var forsvundet",
+    "accepted_answers": [
+      "var forsvundet"
+    ],
+    "timeline": {
+      "start": "forsvinden",
+      "end": "fund",
+      "ongoing": false
+    },
+    "note": "Gå, komme, blive og forsvinde danner perfektum og pluskvamperfektum med \"er/var\", ikke \"har/havde\"; begynde kan have begge.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "jeg-ringer-til-dig-klokken-ti-i-morgen",
+    "level": "A2",
+    "context": "Du har ringet og aftalt det.",
+    "sentence": "Jeg ___ dig klokken ti i morgen.",
+    "accepted_answers": [
+      "ringer til",
+      "skal ringe til"
+    ],
+    "distractors": [
+      "ringede til",
+      "har ringet til",
+      "ville ringe til"
+    ],
+    "note": "Faste planer kan udtrykkes både med nutid og med skal; nutid kræver et tidsudtryk.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "konferencen-foregaar-naeste-uge-i-koebenhavn",
+    "level": "B1",
+    "context": "Det står på programmet.",
+    "sentence": "Konferencen ___ næste uge i København.",
+    "accepted_answers": [
+      "foregår",
+      "skal foregå"
+    ],
+    "distractors": [
+      "foregik",
+      "har foregået",
+      "ville foregå"
+    ],
+    "note": "Faste planer kan udtrykkes både med nutid og med skal; nutid kræver et tidsudtryk.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "vi-skal-moedes-foran-biografen-i-aften",
+    "level": "A2",
+    "context": "Det er en aftale.",
+    "sentence": "Vi ___ foran biografen i aften.",
+    "accepted_answers": [
+      "skal mødes"
+    ],
+    "distractors": [
+      "mødtes",
+      "har mødtes",
+      "vil gerne mødes"
+    ],
+    "note": "Skal udtrykker en aftale eller en plan, der allerede er lagt.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "jeg-skal-besoege-min-mormor-i-weekenden",
+    "level": "A2",
+    "context": "Du har aftalt det med din mor.",
+    "sentence": "Jeg ___ min mormor i weekenden.",
+    "accepted_answers": [
+      "skal besøge"
+    ],
+    "distractors": [
+      "kommer til at besøge",
+      "vil gerne besøge",
+      "besøgte"
+    ],
+    "note": "Skal udtrykker en aftale eller en plan, der allerede er lagt.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "man-skal-ikke-larme-her",
+    "level": "A2",
+    "context": "Det er en regel i biblioteket.",
+    "sentence": "Man ___ her.",
+    "accepted_answers": [
+      "skal ikke larme",
+      "må ikke larme"
+    ],
+    "distractors": [
+      "vil ikke larme",
+      "kommer ikke til at larme",
+      "larmede ikke"
+    ],
+    "note": "Skal ikke udtrykker en pligt til at lade være; et egentligt forbud udtrykkes oftest med \"må ikke\".",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "du-skal-ikke-spise-sukker",
+    "level": "A2",
+    "context": "Din læge forbyder det.",
+    "sentence": "Du ___ sukker.",
+    "accepted_answers": [
+      "skal ikke spise"
+    ],
+    "distractors": [
+      "kommer ikke til at spise",
+      "vil ikke spise",
+      "spiste ikke"
+    ],
+    "note": "Skal ikke udtrykker en pligt til at lade være; et egentligt forbud udtrykkes oftest med \"må ikke\".",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "vi-skal-flytte-ind-i-det-nye-hus-i-naeste-uge",
+    "level": "B1",
+    "context": "Der er en fast aftale.",
+    "sentence": "Vi ___ ind i det nye hus i næste uge.",
+    "accepted_answers": [
+      "skal flytte"
+    ],
+    "distractors": [
+      "flyttede",
+      "er flyttet",
+      "kommer til at flytte"
+    ],
+    "note": "Skal udtrykker en aftale eller en plan, der allerede er lagt.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "vi-skal-ses-paa-mandag",
+    "level": "B1",
+    "context": "Det er en aftale mellem dig og din ven.",
+    "sentence": "Vi ___ på mandag.",
+    "accepted_answers": [
+      "skal ses"
+    ],
+    "distractors": [
+      "sås",
+      "har set",
+      "kommer til at ses"
+    ],
+    "note": "Skal udtrykker en aftale eller en plan, der allerede er lagt.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "i-skal-ikke-gaa-over-gaardspladsen",
+    "level": "B1",
+    "context": "Det er forbudt.",
+    "sentence": "I ___ over gårdspladsen.",
+    "accepted_answers": [
+      "skal ikke gå"
+    ],
+    "distractors": [
+      "kommer ikke til at gå",
+      "vil ikke gå",
+      "gik ikke"
+    ],
+    "note": "Skal ikke udtrykker en pligt til at lade være; et egentligt forbud udtrykkes oftest med \"må ikke\".",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "jeg-vil-spise-mere-sundt-fra-i-dag",
+    "level": "A2",
+    "context": "Du har besluttet det.",
+    "sentence": "Jeg ___ mere sundt fra i dag.",
+    "accepted_answers": [
+      "vil spise",
+      "skal spise"
+    ],
+    "distractors": [
+      "ville spise",
+      "spiste",
+      "har spist"
+    ],
+    "note": "Vil udtrykker egen vilje eller beslutning.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "han-vil-betale-regningen-selv",
+    "level": "B1",
+    "context": "Det er hans beslutning, og han insisterer.",
+    "sentence": "Han ___ regningen selv.",
+    "accepted_answers": [
+      "vil betale"
+    ],
+    "distractors": [
+      "kommer til at betale",
+      "betalte",
+      "har betalt"
+    ],
+    "note": "Vil udtrykker egen vilje eller beslutning.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "vi-vil-gerne-spise-ude-i-aften",
+    "level": "A2",
+    "context": "Du har et ønske.",
+    "sentence": "Vi ___ ude i aften.",
+    "accepted_answers": [
+      "vil gerne spise"
+    ],
+    "distractors": [
+      "spiste gerne",
+      "har gerne spist",
+      "kommer til at spise"
+    ],
+    "note": "Vil gerne er den almindelige måde at udtrykke et ønske eller et tilbud på.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "hun-vil-vaere-den-bedste-i-sin-klasse",
+    "level": "B2",
+    "context": "Hun har et mål.",
+    "sentence": "Hun ___ den bedste i sin klasse.",
+    "accepted_answers": [
+      "vil være"
+    ],
+    "distractors": [
+      "kommer til at være",
+      "var",
+      "har været"
+    ],
+    "note": "Vil udtrykker egen vilje eller beslutning.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "jeg-tror-at-han-kommer-til-at-blive-meget-glad",
+    "level": "B1",
+    "context": "Du forudsiger fremtiden.",
+    "sentence": "Jeg tror, at han ___ meget glad.",
+    "accepted_answers": [
+      "kommer til at blive",
+      "bliver"
+    ],
+    "distractors": [
+      "blev",
+      "er blevet",
+      "var"
+    ],
+    "note": "Kommer til at bruges om forudsigelser og om ting, der sker uden nogens plan.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "gulvet-er-vaadt-du-kommer-til-at-glide",
+    "level": "B1",
+    "context": "Du advarer.",
+    "sentence": "Gulvet er vådt. Du ___.",
+    "accepted_answers": [
+      "kommer til at glide",
+      "glider"
+    ],
+    "distractors": [
+      "gled",
+      "er gledet",
+      "ville glide"
+    ],
+    "note": "Kommer til at bruges, når der er tegn på, at noget snart vil ske.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "jeg-tror-at-vores-hold-kommer-til-at-vinde",
+    "level": "B1",
+    "context": "Du forudsiger resultatet.",
+    "sentence": "Jeg tror, at vores hold ___.",
+    "accepted_answers": [
+      "kommer til at vinde",
+      "vil vinde",
+      "vinder"
+    ],
+    "distractors": [
+      "vandt",
+      "har vundet",
+      "ville vinde"
+    ],
+    "note": "Kommer til at bruges om forudsigelser og om ting, der sker uden nogens plan.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "jeg-kommer-til-at-arbejde-meget-i-begyndelsen",
+    "level": "B2",
+    "context": "Du skal starte i et nyt job næste måned.",
+    "sentence": "Jeg ___ meget i begyndelsen.",
+    "accepted_answers": [
+      "kommer til at arbejde",
+      "vil arbejde"
+    ],
+    "distractors": [
+      "arbejdede",
+      "har arbejdet",
+      "ville arbejde"
+    ],
+    "note": "Kommer til at bruges om forudsigelser og om ting, der sker uden nogens plan.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "danmark-kommer-til-at-vinde-kampen-i-aften",
+    "level": "B1",
+    "context": "Du forudsiger udfaldet af kampen.",
+    "sentence": "Danmark ___ kampen i aften.",
+    "accepted_answers": [
+      "kommer til at vinde",
+      "vil vinde",
+      "vinder"
+    ],
+    "distractors": [
+      "vandt",
+      "har vundet",
+      "ville vinde"
+    ],
+    "note": "Kommer til at bruges om forudsigelser og om ting, der sker uden nogens plan.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "jeg-kommer-til-at-elske-den-nye-lejlighed",
+    "level": "B1",
+    "context": "Du flytter ind i en ny lejlighed næste måned.",
+    "sentence": "Jeg ___ den nye lejlighed.",
+    "accepted_answers": [
+      "kommer til at elske",
+      "vil elske",
+      "elsker"
+    ],
+    "distractors": [
+      "elskede",
+      "har elsket",
+      "ville elske"
+    ],
+    "note": "Kommer til at bruges om forudsigelser og om ting, der sker uden nogens plan.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "jeg-har-taenkt-mig-at-laese-medicin-naar-jeg-er-faerdig",
+    "level": "B1",
+    "context": "Du fortæller om din plan.",
+    "sentence": "Jeg ___ medicin, når jeg er færdig i gymnasiet.",
+    "accepted_answers": [
+      "har tænkt mig at læse",
+      "vil læse"
+    ],
+    "distractors": [
+      "tænkte mig at læse",
+      "har læst",
+      "læste"
+    ],
+    "note": "Har tænkt mig at udtrykker en personlig hensigt.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "vi-har-taenkt-os-at-besoege-min-soester-i-norge",
+    "level": "B1",
+    "context": "Du fortæller om din plan for ferien.",
+    "sentence": "Vi ___ min søster i Norge.",
+    "accepted_answers": [
+      "har tænkt os at besøge",
+      "vil besøge"
+    ],
+    "distractors": [
+      "tænkte os at besøge",
+      "har besøgt",
+      "besøgte"
+    ],
+    "note": "Har tænkt mig at udtrykker en personlig hensigt.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "jeg-har-taenkt-mig-at-ringe-til-ham-i-morgen-og",
+    "level": "B1",
+    "context": "Du har en personlig plan.",
+    "sentence": "Jeg ___ til ham i morgen og undskylde.",
+    "accepted_answers": [
+      "har tænkt mig at ringe",
+      "vil ringe"
+    ],
+    "distractors": [
+      "tænkte mig at ringe",
+      "har ringet",
+      "ringede"
+    ],
+    "note": "Har tænkt mig at udtrykker en personlig hensigt.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "jeg-har-taenkt-mig-at-soege-et-nyt-job-i-loebet-af",
+    "level": "B2",
+    "context": "Du fortæller om din karriere.",
+    "sentence": "Jeg ___ et nyt job i løbet af foråret.",
+    "accepted_answers": [
+      "har tænkt mig at søge",
+      "vil søge"
+    ],
+    "distractors": [
+      "tænkte mig at søge",
+      "har søgt",
+      "søgte"
+    ],
+    "note": "Har tænkt mig at udtrykker en personlig hensigt.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "han-har-taenkt-sig-at-male-huset-naeste-sommer",
+    "level": "B1",
+    "context": "Din ven fortæller om sin plan.",
+    "sentence": "Han ___ huset næste sommer.",
+    "accepted_answers": [
+      "har tænkt sig at male",
+      "vil male"
+    ],
+    "distractors": [
+      "tænkte sig at male",
+      "har malet",
+      "malede"
+    ],
+    "note": "Har tænkt mig at udtrykker en personlig hensigt.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "min-mor-har-taenkt-sig-at-saelge-huset",
+    "level": "B1",
+    "context": "Du taler om din mors plan.",
+    "sentence": "Min mor ___ huset.",
+    "accepted_answers": [
+      "har tænkt sig at sælge",
+      "vil sælge"
+    ],
+    "distractors": [
+      "tænkte sig at sælge",
+      "har solgt",
+      "solgte"
+    ],
+    "note": "Har tænkt mig at udtrykker en personlig hensigt.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "jeg-har-taenkt-mig-at-tage-et-kursus-i-dansk",
+    "level": "B2",
+    "context": "Du fortæller om din plan for efteråret.",
+    "sentence": "Jeg ___ et kursus i dansk.",
+    "accepted_answers": [
+      "har tænkt mig at tage",
+      "vil tage",
+      "tager"
+    ],
+    "distractors": [
+      "tænkte mig at tage",
+      "har taget",
+      "tog"
+    ],
+    "note": "Har tænkt mig at udtrykker en personlig hensigt.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "jeg-har-taenkt-mig-at-aabne-en-lille-cafe-en-dag",
+    "level": "B1",
+    "context": "Du taler om din drøm.",
+    "sentence": "Jeg ___ en lille café en dag.",
+    "accepted_answers": [
+      "har tænkt mig at åbne",
+      "vil åbne"
+    ],
+    "distractors": [
+      "tænkte mig at åbne",
+      "har åbnet",
+      "åbnede"
+    ],
+    "note": "Har tænkt mig at udtrykker en personlig hensigt.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "telefonen-er-ved-at-loebe-toer-for-stroem",
+    "level": "B1",
+    "context": "Du ser, at batteriet snart er tomt.",
+    "sentence": "Telefonen ___ tør for strøm.",
+    "accepted_answers": [
+      "er ved at løbe",
+      "løber"
+    ],
+    "distractors": [
+      "løb",
+      "er løbet",
+      "var ved at løbe"
+    ],
+    "note": "Er ved at udtrykker, at noget næsten er ved at ske.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "jeg-skal-nok-klare-det-saa-du-skal-ikke-bekymre-dig",
+    "level": "B1",
+    "context": "Du lover din ven noget.",
+    "sentence": "Jeg ___ det, så du skal ikke bekymre dig.",
+    "accepted_answers": [
+      "skal nok klare"
+    ],
+    "distractors": [
+      "klarede nok",
+      "har nok klaret",
+      "ville nok klare"
+    ],
+    "note": "Skal udtrykker en aftale eller en plan, der allerede er lagt.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "jeg-skal-nok-ringe-naar-jeg-er-hjemme",
+    "level": "B1",
+    "context": "Du beroliger din mor.",
+    "sentence": "Jeg ___, når jeg er hjemme.",
+    "accepted_answers": [
+      "skal nok ringe"
+    ],
+    "distractors": [
+      "ringede nok",
+      "har nok ringet",
+      "ville nok ringe"
+    ],
+    "note": "Skal udtrykker en aftale eller en plan, der allerede er lagt.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "jeg-vil-ikke-goere-det",
+    "level": "B1",
+    "context": "Du nægter.",
+    "sentence": "Jeg ___ det.",
+    "accepted_answers": [
+      "vil ikke gøre"
+    ],
+    "distractors": [
+      "gjorde ikke",
+      "har ikke gjort",
+      "ville ikke gøre"
+    ],
+    "note": "Vil ikke udtrykker, at man nægter eller ikke har lyst.",
+    "verify": true
+  },
+  {
+    "mode": "future",
+    "id": "regeringen-fremlaegger-lovforslaget-i-naeste-uge",
+    "level": "B2",
+    "context": "Du læser en nyhed.",
+    "sentence": "Regeringen ___ lovforslaget i næste uge.",
+    "accepted_answers": [
+      "fremlægger",
+      "skal fremlægge"
+    ],
+    "distractors": [
+      "fremlagde",
+      "har fremlagt",
+      "ville fremlægge"
+    ],
+    "note": "Faste planer kan udtrykkes både med nutid og med skal; nutid kræver et tidsudtryk.",
+    "verify": true
+  },
+  {
+    "mode": "modal",
+    "id": "her-maa-man-gerne-tage-billeder",
+    "level": "B1",
+    "context": "Det er tilladt at tage billeder.",
+    "sentence": "Her ___ man gerne tage billeder.",
+    "options": [
+      "vil",
+      "skal",
+      "bør",
+      "må"
+    ],
+    "correct": "må",
+    "accepted_answers": [
+      "må"
+    ],
+    "note": "Må udtrykker tilladelse.",
+    "verify": true
+  },
+  {
+    "mode": "modal",
+    "id": "boern-maa-gerne-komme-med-ind",
+    "level": "B1",
+    "context": "Nogen siger, at det er tilladt.",
+    "sentence": "Børn ___ gerne komme med ind.",
+    "options": [
+      "vil",
+      "skal",
+      "bør",
+      "må"
+    ],
+    "correct": "må",
+    "accepted_answers": [
+      "må"
+    ],
+    "note": "Må udtrykker tilladelse.",
+    "verify": true
+  },
+  {
+    "mode": "modal",
+    "id": "vi-maatte-aldrig-blive-ude-efter-klokken-ti",
+    "level": "B2",
+    "context": "Dine forældre var meget strenge.",
+    "sentence": "Vi ___ aldrig blive ude efter klokken ti.",
+    "options": [
+      "måtte",
+      "kunne",
+      "må",
+      "skal"
+    ],
+    "correct": "måtte",
+    "accepted_answers": [
+      "måtte"
+    ],
+    "note": "Måtte ikke udtrykker et forbud i fortiden.",
+    "verify": true
+  },
+  {
+    "mode": "modal",
+    "id": "han-kunne-have-ringet-men-han-gjorde-det-ikke",
+    "level": "B1",
+    "context": "Du taler om en forkert afgørelse.",
+    "sentence": "Han ___ have ringet, men han gjorde det ikke.",
+    "options": [
+      "skal",
+      "kunne",
+      "kan",
+      "må"
+    ],
+    "correct": "kunne",
+    "accepted_answers": [
+      "kunne"
+    ],
+    "note": "Kunne udtrykker en svagere, hypotetisk eller datids mulighed.",
+    "verify": true
+  },
+  {
+    "mode": "modal",
+    "id": "det-maa-vaere-en-dyr-bil-den-har-et-maerke-jeg-kender",
+    "level": "B1",
+    "context": "Du er næsten sikker, fordi du ser det.",
+    "sentence": "Det ___ være en dyr bil; den har et mærke, jeg kender.",
+    "options": [
+      "bør",
+      "vil",
+      "skal",
+      "må"
+    ],
+    "correct": "må",
+    "accepted_answers": [
+      "må"
+    ],
+    "note": "Må kan udtrykke en næsten sikker slutning ud fra det, man ser eller ved.",
+    "verify": true
+  },
+  {
+    "mode": "modal",
+    "id": "han-maa-vaere-paa-arbejde",
+    "level": "B1",
+    "context": "Han tager aldrig telefonen.",
+    "sentence": "Han ___ være på arbejde.",
+    "options": [
+      "må",
+      "bør",
+      "vil",
+      "skal"
+    ],
+    "correct": "må",
+    "accepted_answers": [
+      "må"
+    ],
+    "note": "Må kan udtrykke en næsten sikker slutning ud fra det, man ser eller ved.",
+    "verify": true
+  },
+  {
+    "mode": "modal",
+    "id": "vi-ville-starte-tidligt-men-bilen-ville-ikke-starte",
+    "level": "B2",
+    "context": "Du fortæller om en plan, der ikke gik efter hensigten.",
+    "sentence": "Vi ___ starte tidligt, men bilen ville ikke starte.",
+    "options": [
+      "må",
+      "skal",
+      "ville",
+      "vil"
+    ],
+    "correct": "ville",
+    "accepted_answers": [
+      "ville"
+    ],
+    "note": "Ville udtrykker en hensigt i fortiden, som ofte ikke blev til noget.",
+    "verify": true
+  },
+  {
+    "mode": "modal",
+    "id": "ifoelge-naboen-skal-de-have-koebt-et-nyt-hus",
+    "level": "B1",
+    "context": "Det siger naboerne.",
+    "sentence": "Ifølge naboen ___ de have købt et nyt hus.",
+    "options": [
+      "skal",
+      "ville",
+      "bør",
+      "vil"
+    ],
+    "correct": "skal",
+    "accepted_answers": [
+      "skal"
+    ],
+    "note": "Skal kan referere til noget, man har hørt, men ikke selv ved.",
+    "verify": true
+  },
+  {
+    "mode": "modal",
+    "id": "chefen-skal-angiveligt-vaere-paa-vej-til-en-ny-stilling",
+    "level": "B2",
+    "context": "Det siger kollegerne.",
+    "sentence": "Chefen ___ angiveligt være på vej til en ny stilling.",
+    "options": [
+      "skal",
+      "ville",
+      "bør",
+      "vil"
+    ],
+    "correct": "skal",
+    "accepted_answers": [
+      "skal"
+    ],
+    "note": "Skal kan referere til noget, man har hørt, men ikke selv ved.",
+    "verify": true
+  },
+  {
+    "mode": "modal",
+    "id": "han-skulle-vaere-foedt-i-norge-ifoelge-avisen",
+    "level": "B2",
+    "context": "Du refererer en gammel avis.",
+    "sentence": "Han ___ være født i Norge, ifølge avisen.",
+    "options": [
+      "må",
+      "skal",
+      "kan",
+      "skulle"
+    ],
+    "correct": "skulle",
+    "accepted_answers": [
+      "skulle"
+    ],
+    "note": "Skulle kan referere til noget, man har hørt om fortiden.",
+    "verify": true
+  },
+  {
+    "mode": "modal",
+    "id": "dengang-skulle-det-vaere-det-bedste-gymnasium-i-landet",
+    "level": "B2",
+    "context": "Man mente det dengang.",
+    "sentence": "Dengang ___ det være det bedste gymnasium i landet.",
+    "options": [
+      "skal",
+      "må",
+      "skulle",
+      "kan"
+    ],
+    "correct": "skulle",
+    "accepted_answers": [
+      "skulle"
+    ],
+    "note": "Skulle kan referere til noget, man har hørt om fortiden.",
+    "verify": true
+  },
+  {
+    "mode": "modal",
+    "id": "hun-skulle-angiveligt-have-set-et-spoegelse-i-huset",
+    "level": "B2",
+    "context": "Du refererer en gammel historie.",
+    "sentence": "Hun ___ angiveligt have set et spøgelse i huset.",
+    "options": [
+      "skulle",
+      "må",
+      "skal",
+      "kan"
+    ],
+    "correct": "skulle",
+    "accepted_answers": [
+      "skulle"
+    ],
+    "note": "Skulle kan referere til noget, man har hørt om fortiden.",
+    "verify": true
+  },
+  {
+    "mode": "modal",
+    "id": "han-skulle-vaere-en-meget-dygtig-laege-sagde-man",
+    "level": "B2",
+    "context": "Man sagde det om ham.",
+    "sentence": "Han ___ være en meget dygtig læge, sagde man.",
+    "options": [
+      "skal",
+      "kan",
+      "må",
+      "skulle"
+    ],
+    "correct": "skulle",
+    "accepted_answers": [
+      "skulle"
+    ],
+    "note": "Skulle kan referere til noget, man har hørt om fortiden.",
+    "verify": true
+  },
+  {
+    "mode": "conditional",
+    "id": "hvis-forhandlingerne-mislykkes-bliver-der-strejke-i",
+    "level": "B2",
+    "context": "Du taler om et muligt udfald.",
+    "sentence": "Hvis forhandlingerne ___, bliver der strejke i næste uge.",
+    "slots": [
+      {
+        "accepted_answers": [
+          "mislykkes"
+        ],
+        "distractors": [
+          "mislykkedes",
+          "ville mislykkes"
+        ]
+      }
+    ],
+    "note": "Åbne betingelser bruger nutid i hvis-sætningen og nutid eller vil/skal i hovedsætningen.",
+    "verify": true
+  },
+  {
+    "mode": "conditional",
+    "id": "hvis-nogen-banker-paa-doeren-skal-du-ikke-aabne",
+    "level": "A2",
+    "context": "Du taler om en mulig gæst.",
+    "sentence": "Hvis nogen ___ på døren, ___ du ikke åbne.",
+    "slots": [
+      {
+        "accepted_answers": [
+          "banker"
+        ],
+        "distractors": [
+          "bankede",
+          "ville banke"
+        ]
+      },
+      {
+        "accepted_answers": [
+          "skal"
+        ],
+        "distractors": [
+          "skulle",
+          "ville skulle"
+        ]
+      }
+    ],
+    "note": "Åbne betingelser bruger nutid i hvis-sætningen og nutid eller vil/skal i hovedsætningen.",
+    "verify": true
+  },
+  {
+    "mode": "conditional",
+    "id": "hvis-han-ryger-saa-meget-bliver-han-meget-syg",
+    "level": "B1",
+    "context": "Du taler om en mulig udvikling.",
+    "sentence": "Hvis han ___ så meget, bliver han meget syg.",
+    "slots": [
+      {
+        "accepted_answers": [
+          "ryger"
+        ],
+        "distractors": [
+          "røg",
+          "ville ryge"
+        ]
+      }
+    ],
+    "note": "Åbne betingelser bruger nutid i hvis-sætningen og nutid eller vil/skal i hovedsætningen.",
+    "verify": true
+  },
+  {
+    "mode": "conditional",
+    "id": "jeg-ville-oenske-at-jeg-havde-mere-tid",
+    "level": "B1",
+    "context": "Du ønsker noget, men det er ikke sandt.",
+    "sentence": "Jeg ___ ønske, at jeg havde mere tid.",
+    "slots": [
+      {
+        "accepted_answers": [
+          "ville"
+        ],
+        "distractors": [
+          "vil",
+          "skal",
+          "bør"
+        ]
+      }
+    ],
+    "note": "Hypotetisk nutid (noget, der ikke er sandt nu) bruger datid i hvis-sætningen og ville + infinitiv i hovedsætningen.",
+    "verify": true
+  },
+  {
+    "mode": "conditional",
+    "id": "jeg-ville-gerne-flytte-til-italien-hvis-jeg-havde-raad",
+    "level": "B1",
+    "context": "Du drømmer.",
+    "sentence": "Jeg ___ gerne flytte til Italien, hvis jeg havde råd.",
+    "slots": [
+      {
+        "accepted_answers": [
+          "ville"
+        ],
+        "distractors": [
+          "må",
+          "skal",
+          "bør"
+        ]
+      }
+    ],
+    "note": "Når hvis-sætningen står i datid, bruger hovedsætningen ville (eller kunne) + infinitiv.",
+    "verify": true
+  },
+  {
+    "mode": "conditional",
+    "id": "hvis-jeg-havde-laast-doeren-var-tyven-ikke-kommet-ind",
+    "level": "B2",
+    "context": "Du glemte at låse døren, og der kom en tyv.",
+    "sentence": "Hvis jeg ___ døren, var tyven ikke kommet ind.",
+    "slots": [
+      {
+        "accepted_answers": [
+          "havde låst"
+        ],
+        "distractors": [
+          "låste",
+          "låser",
+          "ville låse"
+        ]
+      }
+    ],
+    "note": "Noget, der ikke skete i fortiden, udtrykkes i hvis-sætningen med pluskvamperfektum.",
+    "verify": true
+  },
+  {
+    "mode": "conditional",
+    "id": "hvis-han-havde-forberedt-sig-bedre-havde-han-bestaaet",
+    "level": "B2",
+    "context": "Han var ikke forberedt, så han dumpede.",
+    "sentence": "Hvis han ___ sig bedre, havde han bestået.",
+    "slots": [
+      {
+        "accepted_answers": [
+          "havde forberedt"
+        ],
+        "distractors": [
+          "forberedte",
+          "forbereder",
+          "ville forberede"
+        ]
+      }
+    ],
+    "note": "Noget, der ikke skete i fortiden, udtrykkes i hvis-sætningen med pluskvamperfektum.",
+    "verify": true
+  },
+  {
+    "mode": "conditional",
+    "id": "hvis-bussen-var-kommet-ville-jeg-ikke-have-gaaet",
+    "level": "B2",
+    "context": "Der var ingen bus, så du gik.",
+    "sentence": "Hvis bussen ___, ville jeg ikke have gået.",
+    "slots": [
+      {
+        "accepted_answers": [
+          "var kommet"
+        ],
+        "distractors": [
+          "kom",
+          "kommer",
+          "ville komme"
+        ]
+      }
+    ],
+    "note": "Noget, der ikke skete i fortiden, udtrykkes i hvis-sætningen med pluskvamperfektum.",
+    "verify": true
+  },
+  {
+    "mode": "conditional",
+    "id": "hvis-jeg-havde-slukket-for-ovnen-var-kagen-ikke-braendt",
+    "level": "B2",
+    "context": "Du slukkede ikke for ovnen, og kagen brændte på.",
+    "sentence": "Hvis jeg ___ for ovnen, var kagen ikke brændt på.",
+    "slots": [
+      {
+        "accepted_answers": [
+          "havde slukket"
+        ],
+        "distractors": [
+          "slukkede",
+          "slukker",
+          "ville slukke"
+        ]
+      }
+    ],
+    "note": "Noget, der ikke skete i fortiden, udtrykkes i hvis-sætningen med pluskvamperfektum.",
+    "verify": true
+  },
+  {
+    "mode": "conditional",
+    "id": "hvis-jeg-ikke-havde-tabt-telefonen-i-gaar-ville-den",
+    "level": "B2",
+    "context": "Du tabte telefonen i går.",
+    "sentence": "Hvis jeg ikke ___ telefonen i går, ville den ikke være gået i stykker.",
+    "slots": [
+      {
+        "accepted_answers": [
+          "havde tabt"
+        ],
+        "distractors": [
+          "tabte",
+          "taber",
+          "ville tabe"
+        ]
+      }
+    ],
+    "note": "Noget, der ikke skete i fortiden, udtrykkes i hvis-sætningen med pluskvamperfektum.",
+    "verify": true
+  },
+  {
+    "mode": "conditional",
+    "id": "hvis-jeg-maatte-bede-om-regningen-ville-det-vaere-rart",
+    "level": "B2",
+    "context": "Du taler høfligt til en servitrice.",
+    "sentence": "Hvis jeg ___ bede om regningen, ville det være rart.",
+    "slots": [
+      {
+        "accepted_answers": [
+          "måtte",
+          "kunne"
+        ],
+        "distractors": [
+          "skal",
+          "bør",
+          "vil"
+        ]
+      }
+    ],
+    "note": "I høflige forespørgsler bruges hvis du ville/kunne + infinitiv.",
+    "verify": true
+  },
+  {
+    "mode": "conditional",
+    "id": "hvis-det-sner-i-morgen-koerer-vi-ikke",
+    "level": "B1",
+    "context": "Du ved ikke, om det sker.",
+    "sentence": "___ det sner i morgen, kører vi ikke.",
+    "slots": [
+      {
+        "accepted_answers": [
+          "Hvis"
+        ],
+        "distractors": [
+          "Når",
+          "Om",
+          "Medmindre"
+        ]
+      }
+    ],
+    "note": "\"Hvis\" bruges om noget uvist, \"når\" om noget, der helt sikkert sker.",
+    "verify": true
+  },
+  {
+    "mode": "conditional",
+    "id": "kan-du-hoere-om-det-er-rigtigt",
+    "level": "B1",
+    "context": "Du spørger, om det passer.",
+    "sentence": "Kan du høre, ___ det er rigtigt?",
+    "slots": [
+      {
+        "accepted_answers": [
+          "om"
+        ],
+        "distractors": [
+          "hvis",
+          "når",
+          "fordi"
+        ]
+      }
+    ],
+    "note": "\"Om\" bruges i indirekte ja/nej-spørgsmål, \"hvis\" i betingelser.",
+    "verify": true
+  },
+  {
+    "mode": "infinitive",
+    "id": "jeg-har-taenkt-mig-at-bestille-en-pizza",
+    "level": "B1",
+    "context": "Du er sulten.",
+    "sentence": "Jeg har tænkt mig ___ en pizza.",
+    "options": [
+      "bestille",
+      "at bestille",
+      "for at bestille",
+      "ved at bestille"
+    ],
+    "correct": "at bestille",
+    "accepted_answers": [
+      "at bestille"
+    ],
+    "note": "Efter mange almindelige verber (prøve, håbe, begynde, glemme, love, ...) står infinitiv med \"at\".",
+    "verify": true
+  },
+  {
+    "mode": "infinitive",
+    "id": "hun-tabte-sig-ved-at-gaa-hver-dag",
+    "level": "B1",
+    "context": "Du taber dig.",
+    "sentence": "Hun tabte sig ___ hver dag.",
+    "options": [
+      "at gå",
+      "for at gå",
+      "ved at gå",
+      "til at gå"
+    ],
+    "correct": "ved at gå",
+    "accepted_answers": [
+      "ved at gå"
+    ],
+    "note": "\"Ved at\" + infinitiv udtrykker måden eller midlet.",
+    "verify": true
+  },
+  {
+    "mode": "infinitive",
+    "id": "man-kan-spare-tid-ved-at-koere-sammen",
+    "level": "B1",
+    "context": "Det er et trick.",
+    "sentence": "Man kan spare tid ___ sammen.",
+    "options": [
+      "at køre",
+      "til at køre",
+      "ved at køre",
+      "for at køre"
+    ],
+    "correct": "ved at køre",
+    "accepted_answers": [
+      "ved at køre"
+    ],
+    "note": "\"Ved at\" + infinitiv udtrykker måden eller midlet.",
+    "verify": true
+  },
+  {
+    "mode": "infinitive",
+    "id": "jeg-er-sikker-paa-at-klare-det",
+    "level": "B2",
+    "context": "Du er sikker.",
+    "sentence": "Jeg er sikker ___ det.",
+    "options": [
+      "for at klare",
+      "til at klare",
+      "at klare",
+      "på at klare"
+    ],
+    "correct": "på at klare",
+    "accepted_answers": [
+      "på at klare"
+    ],
+    "note": "Sikker kræver \"på at\" + infinitiv.",
+    "verify": true
+  },
+  {
+    "mode": "infinitive",
+    "id": "jeg-foelte-mit-hjerte-slaa-hurtigere",
+    "level": "B1",
+    "context": "Du følte det.",
+    "sentence": "Jeg følte mit hjerte ___ hurtigere.",
+    "options": [
+      "slået",
+      "slå",
+      "for at slå",
+      "at slå"
+    ],
+    "correct": "slå",
+    "accepted_answers": [
+      "slå"
+    ],
+    "note": "Efter se, høre og føle står infinitiv uden \"at\" (Jeg hørte hende synge).",
+    "verify": true
+  },
+  {
+    "mode": "infinitive",
+    "id": "hun-lod-sig-hjaelpe-af-sin-ven",
+    "level": "B2",
+    "context": "Du fik noget gjort.",
+    "sentence": "Hun lod sig ___ af sin ven.",
+    "options": [
+      "at hjælpe",
+      "til at hjælpe",
+      "for at hjælpe",
+      "hjælpe"
+    ],
+    "correct": "hjælpe",
+    "accepted_answers": [
+      "hjælpe"
+    ],
+    "note": "\"Lade\" + objekt + infinitiv står uden \"at\".",
+    "verify": true
+  },
+  {
+    "mode": "passive",
+    "id": "haven-bliver-vandet-af-naboen-i-oejeblikket",
+    "level": "B1",
+    "context": "Du kigger ud.",
+    "sentence": "Haven ___ af naboen i øjeblikket.",
+    "options": [
+      "bliver vandet",
+      "er vandet",
+      "vander",
+      "blev vandet"
+    ],
+    "correct": "bliver vandet",
+    "accepted_answers": [
+      "bliver vandet"
+    ],
+    "note": "Bliver + participium viser en konkret handling, der foregår eller sker nu.",
+    "verify": true
+  },
+  {
+    "mode": "passive",
+    "id": "der-blev-festet-til-langt-ud-paa-morgenen",
+    "level": "B2",
+    "context": "Du fortæller om festen i lørdags.",
+    "sentence": "Der ___ til langt ud på morgenen.",
+    "options": [
+      "blev festet",
+      "bliver festet",
+      "festede",
+      "festes"
+    ],
+    "correct": "blev festet",
+    "accepted_answers": [
+      "blev festet"
+    ],
+    "note": "I upersonlig passiv står der som formelt subjekt: Der blev danset.",
+    "verify": true
+  },
+  {
+    "mode": "passive",
+    "id": "der-synges-og-danses-hele-aftenen-til-sankthans",
+    "level": "B2",
+    "context": "Det er en tradition.",
+    "sentence": "Der ___ og danses hele aftenen til sankthans.",
+    "options": [
+      "sang",
+      "synger",
+      "synges",
+      "blev sunget"
+    ],
+    "correct": "synges",
+    "accepted_answers": [
+      "synges"
+    ],
+    "note": "S-passiv bruges i upersonlig passiv om det almindelige: Der tales dansk her.",
+    "verify": true
+  },
+  {
+    "mode": "passive",
+    "id": "der-handles-mange-steder-i-byen",
+    "level": "B2",
+    "context": "Det er en stor by.",
+    "sentence": "Der ___ mange steder i byen.",
+    "options": [
+      "handler",
+      "handles",
+      "handlede",
+      "blev handlet"
+    ],
+    "correct": "handles",
+    "accepted_answers": [
+      "handles",
+      "bliver handlet"
+    ],
+    "note": "S-passiv bruges i upersonlig passiv om det almindelige: Der tales dansk her.",
+    "verify": true
+  },
+  {
+    "mode": "passive",
+    "id": "alle-regninger-skal-betales-senest-den-foerste",
+    "level": "B2",
+    "context": "En regel.",
+    "sentence": "Alle regninger skal ___ senest den første.",
+    "options": [
+      "betaler",
+      "betalt",
+      "betale",
+      "betales"
+    ],
+    "correct": "betales",
+    "accepted_answers": [
+      "betales",
+      "blive betalt"
+    ],
+    "note": "Passiv i modalkonstruktion dannes med s-form: Døren skal åbnes.",
+    "verify": true
+  },
+  {
+    "mode": "passive",
+    "id": "doeren-maa-ikke-laases-op-efter-klokken-ti",
+    "level": "B2",
+    "context": "En regel i huset.",
+    "sentence": "Døren må ikke ___ efter klokken ti.",
+    "options": [
+      "låses op",
+      "låst op",
+      "låse op",
+      "låser op"
+    ],
+    "correct": "låses op",
+    "accepted_answers": [
+      "låses op",
+      "blive låst op"
+    ],
+    "note": "Passiv i modalkonstruktion dannes med s-form: Døren skal åbnes.",
+    "verify": true
+  }
+]

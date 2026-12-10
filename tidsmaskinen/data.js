@@ -1280,8 +1280,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "begynder"
       ],
-      "note": "Vaner, der stadig gælder, står i nutid.",
-      "verify": true
+      "note": "Vaner, der stadig gælder, står i nutid."
     },
     {
       "id": "hun-har-aldrig-sukker-i-sin-kaffe",
@@ -1587,8 +1586,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "klappede"
       ],
-      "note": "I en fortælling om afsluttede handlinger i rækkefølge bruges datid.",
-      "verify": true
+      "note": "I en fortælling om afsluttede handlinger i rækkefølge bruges datid."
     },
     {
       "id": "toget-stoppede-doerene-gik-op-og-passagererne",
@@ -1605,8 +1603,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "strømmede"
       ],
-      "note": "I en fortælling om afsluttede handlinger i rækkefølge bruges datid.",
-      "verify": true
+      "note": "I en fortælling om afsluttede handlinger i rækkefølge bruges datid."
     },
     {
       "id": "toget-til-odense-afgaar-klokken-otte-i-morgen",
@@ -1623,8 +1620,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "afgår"
       ],
-      "note": "Planlagte begivenheder i fremtiden kan stå i nutid sammen med et tidsudtryk.",
-      "verify": true
+      "note": "Planlagte begivenheder i fremtiden kan stå i nutid sammen med et tidsudtryk."
     },
     {
       "id": "vi-rejser-paa-fredag",
@@ -1726,8 +1722,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "begynder"
       ],
-      "note": "Planlagte begivenheder i fremtiden kan stå i nutid sammen med et tidsudtryk.",
-      "verify": true
+      "note": "Planlagte begivenheder i fremtiden kan stå i nutid sammen med et tidsudtryk."
     },
     {
       "id": "vi-overtager-vores-nye-lejlighed-naeste-maaned",
@@ -1744,8 +1739,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "overtager"
       ],
-      "note": "Planlagte begivenheder i fremtiden kan stå i nutid sammen med et tidsudtryk.",
-      "verify": true
+      "note": "Planlagte begivenheder i fremtiden kan stå i nutid sammen med et tidsudtryk."
     },
     {
       "id": "flyet-lander-i-rom-klokken-fjorten-paa-mandag",
@@ -1881,8 +1875,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "finder"
       ],
-      "note": "Planlagte begivenheder i fremtiden kan stå i nutid sammen med et tidsudtryk.",
-      "verify": true
+      "note": "Planlagte begivenheder i fremtiden kan stå i nutid sammen med et tidsudtryk."
     },
     {
       "id": "vi-bor-paa-hotel-i-tre-naetter-naar-vi-kommer-til-rom",
@@ -1933,8 +1926,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "begynder"
       ],
-      "note": "Planlagte begivenheder i fremtiden kan stå i nutid sammen med et tidsudtryk.",
-      "verify": true
+      "note": "Planlagte begivenheder i fremtiden kan stå i nutid sammen med et tidsudtryk."
     },
     {
       "id": "i-morgen-arbejder-jeg-hjemmefra",
@@ -1968,8 +1960,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "angriber"
       ],
-      "note": "Nutid kan bruges til at gøre en historisk fortælling levende.",
-      "verify": true
+      "note": "Nutid kan bruges til at gøre en historisk fortælling levende."
     },
     {
       "id": "i-1849-faar-danmark-sin-foerste-grundlov",
@@ -2999,8 +2990,7 @@ window.TIDS_DATA = {
         "end": "now",
         "ongoing": true
       },
-      "note": "Når perioden fortsætter helt til nu, bruges perfektum, ikke datid eller nutid.",
-      "verify": true
+      "note": "Når perioden fortsætter helt til nu, bruges perfektum, ikke datid eller nutid."
     },
     {
       "id": "jeg-boede-i-odense-fra-2019-til-2021",
@@ -3846,8 +3836,7 @@ window.TIDS_DATA = {
         "end": "now",
         "ongoing": true
       },
-      "note": "Livserfaring uden bestemt tidspunkt udtrykkes med perfektum.",
-      "verify": true
+      "note": "Livserfaring uden bestemt tidspunkt udtrykkes med perfektum."
     },
     {
       "id": "jeg-spoerger-om-du-nogensinde-har-set-en-elg",
@@ -4491,8 +4480,7 @@ window.TIDS_DATA = {
         "end": "now",
         "ongoing": true
       },
-      "note": "\"Allerede\", \"endnu\" og \"aldrig\" knytter fortiden til nutiden og kræver perfektum.",
-      "verify": true
+      "note": "\"Allerede\", \"endnu\" og \"aldrig\" knytter fortiden til nutiden og kræver perfektum."
     },
     {
       "id": "jeg-har-lavet-allerede-maden-saa-vi-kan-spise-nu",
@@ -4722,8 +4710,7 @@ window.TIDS_DATA = {
         "end": "now",
         "ongoing": true
       },
-      "note": "Perfektum bruges, når en nylig begivenhed har betydning nu.",
-      "verify": true
+      "note": "Perfektum bruges, når en nylig begivenhed har betydning nu."
     },
     {
       "id": "samfundet-har-aendret-sig-meget-de-sidste-ti-aar",
@@ -4861,8 +4848,7 @@ window.TIDS_DATA = {
         "end": "now",
         "ongoing": true
       },
-      "note": "Perfektum bruges, når en nylig begivenhed har betydning nu.",
-      "verify": true
+      "note": "Perfektum bruges, når en nylig begivenhed har betydning nu."
     },
     {
       "id": "boligpriserne-er-steget-i-de-sidste-fem-aar",
@@ -4885,8 +4871,7 @@ window.TIDS_DATA = {
         "end": "now",
         "ongoing": true
       },
-      "note": "Perfektum bruges, når en nylig begivenhed har betydning nu.",
-      "verify": true
+      "note": "Perfektum bruges, når en nylig begivenhed har betydning nu."
     },
     {
       "id": "byen-har-udviklet-sig-meget-i-de-seneste-aar",
@@ -4909,8 +4894,7 @@ window.TIDS_DATA = {
         "end": "now",
         "ongoing": true
       },
-      "note": "Perfektum bruges, når en nylig begivenhed har betydning nu.",
-      "verify": true
+      "note": "Perfektum bruges, når en nylig begivenhed har betydning nu."
     },
     {
       "id": "vi-har-haft-hele-ugen-travlt",
@@ -4933,8 +4917,7 @@ window.TIDS_DATA = {
         "end": "now",
         "ongoing": true
       },
-      "note": "Perfektum bruges, når en nylig begivenhed har betydning nu.",
-      "verify": true
+      "note": "Perfektum bruges, når en nylig begivenhed har betydning nu."
     },
     {
       "id": "hvornaar-kom-du-til-danmark",
@@ -4957,8 +4940,7 @@ window.TIDS_DATA = {
         "end": "ukendt tidspunkt",
         "ongoing": false
       },
-      "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid.",
-      "verify": true
+      "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid."
     },
     {
       "id": "hvornaar-saa-du-ham-sidst",
@@ -4981,8 +4963,7 @@ window.TIDS_DATA = {
         "end": "ukendt tidspunkt",
         "ongoing": false
       },
-      "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid.",
-      "verify": true
+      "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid."
     },
     {
       "id": "hvornaar-blev-i-gift",
@@ -5005,8 +4986,7 @@ window.TIDS_DATA = {
         "end": "ukendt tidspunkt",
         "ongoing": false
       },
-      "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid.",
-      "verify": true
+      "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid."
     },
     {
       "id": "hvornaar-afsluttede-hun-sin-uddannelse",
@@ -5029,8 +5009,7 @@ window.TIDS_DATA = {
         "end": "ukendt tidspunkt",
         "ongoing": false
       },
-      "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid.",
-      "verify": true
+      "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid."
     },
     {
       "id": "hvornaar-koebte-i-huset",
@@ -5053,8 +5032,7 @@ window.TIDS_DATA = {
         "end": "ukendt tidspunkt",
         "ongoing": false
       },
-      "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid.",
-      "verify": true
+      "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid."
     },
     {
       "id": "hvornaar-stod-du-op-i-morges",
@@ -5077,8 +5055,7 @@ window.TIDS_DATA = {
         "end": "ukendt tidspunkt",
         "ongoing": false
       },
-      "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid.",
-      "verify": true
+      "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid."
     },
     {
       "id": "hvornaar-skete-det",
@@ -5101,8 +5078,7 @@ window.TIDS_DATA = {
         "end": "ukendt tidspunkt",
         "ongoing": false
       },
-      "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid.",
-      "verify": true
+      "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid."
     },
     {
       "id": "hvornaar-ringede-hun",
@@ -5125,8 +5101,7 @@ window.TIDS_DATA = {
         "end": "ukendt tidspunkt",
         "ongoing": false
       },
-      "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid.",
-      "verify": true
+      "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid."
     },
     {
       "id": "hvornaar-moedte-du-din-mand",
@@ -5149,8 +5124,7 @@ window.TIDS_DATA = {
         "end": "ukendt tidspunkt",
         "ongoing": false
       },
-      "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid.",
-      "verify": true
+      "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid."
     },
     {
       "id": "hvor-var-du-i-gaar",
@@ -5196,8 +5170,7 @@ window.TIDS_DATA = {
         "end": "ukendt tidspunkt",
         "ongoing": false
       },
-      "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid.",
-      "verify": true
+      "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid."
     },
     {
       "id": "hvornaar-rejste-i-til-norge",
@@ -5220,8 +5193,7 @@ window.TIDS_DATA = {
         "end": "ukendt tidspunkt",
         "ongoing": false
       },
-      "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid.",
-      "verify": true
+      "note": "Spørgsmål om et bestemt, afsluttet tidspunkt (\"hvornår\") bruger oftest datid."
     },
     {
       "id": "min-bror-besoegte-mig-i-fredags",
@@ -5678,8 +5650,7 @@ window.TIDS_DATA = {
         "end": "2019",
         "ongoing": false
       },
-      "note": "Et bestemt tidspunkt i fortiden peger normalt på datid.",
-      "verify": true
+      "note": "Et bestemt tidspunkt i fortiden peger normalt på datid."
     },
     {
       "id": "hun-boede-i-paris-fra-januar-til-marts-og-kom-saa-hjem",
@@ -5793,8 +5764,7 @@ window.TIDS_DATA = {
         "end": "now",
         "ongoing": true
       },
-      "note": "\"Siden\" + et startpunkt for noget, der stadig gælder, kræver perfektum.",
-      "verify": true
+      "note": "\"Siden\" + et startpunkt for noget, der stadig gælder, kræver perfektum."
     },
     {
       "id": "min-soester-har-studeret-paa-universitetet-siden-2021",
@@ -5932,8 +5902,7 @@ window.TIDS_DATA = {
         "end": "now",
         "ongoing": true
       },
-      "note": "Når perioden fortsætter helt til nu, bruges perfektum, ikke datid eller nutid.",
-      "verify": true
+      "note": "Når perioden fortsætter helt til nu, bruges perfektum, ikke datid eller nutid."
     },
     {
       "id": "hun-har-gaaet-i-skole-i-ti-aar",
@@ -6002,8 +5971,7 @@ window.TIDS_DATA = {
         "end": "oktober",
         "ongoing": false
       },
-      "note": "En afsluttet periode med fast start og slut står i datid.",
-      "verify": true
+      "note": "En afsluttet periode med fast start og slut står i datid."
     },
     {
       "id": "hun-var-min-kollega-fra-2018-til-2020",
@@ -6164,8 +6132,7 @@ window.TIDS_DATA = {
         "end": "1990'erne",
         "ongoing": false
       },
-      "note": "Et bestemt tidspunkt i fortiden peger normalt på datid.",
-      "verify": true
+      "note": "Et bestemt tidspunkt i fortiden peger normalt på datid."
     },
     {
       "id": "hun-forsvandt-for-et-oejeblik-siden",
@@ -6188,8 +6155,7 @@ window.TIDS_DATA = {
         "end": "for lidt siden",
         "ongoing": false
       },
-      "note": "\"For ... siden\" peger på et bestemt tidspunkt i fortiden og giver normalt datid.",
-      "verify": true
+      "note": "\"For ... siden\" peger på et bestemt tidspunkt i fortiden og giver normalt datid."
     },
     {
       "id": "for-tre-maaneder-siden-talte-vi-om-det",
@@ -6977,8 +6943,7 @@ window.TIDS_DATA = {
         "end": "jeg ringer",
         "ongoing": false
       },
-      "note": "Gå, komme, blive og forsvinde danner perfektum og pluskvamperfektum med \"er/var\", ikke \"har/havde\"; begynde kan have begge.",
-      "verify": true
+      "note": "Gå, komme, blive og forsvinde danner perfektum og pluskvamperfektum med \"er/var\", ikke \"har/havde\"; begynde kan have begge."
     },
     {
       "id": "da-jeg-kom-havde-de-allerede-danset-i-en-time",
@@ -7116,8 +7081,7 @@ window.TIDS_DATA = {
         "end": "hun siger",
         "ongoing": false
       },
-      "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum.",
-      "verify": true
+      "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum."
     },
     {
       "id": "han-sagde-at-han-allerede-havde-koebt-billetterne",
@@ -7140,8 +7104,7 @@ window.TIDS_DATA = {
         "end": "udsagn",
         "ongoing": false
       },
-      "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum.",
-      "verify": true
+      "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum."
     },
     {
       "id": "hun-fortalte-at-hun-allerede-havde-forberedet-alt-til",
@@ -7150,7 +7113,7 @@ window.TIDS_DATA = {
       "context": "Du refererer, hvad hun fortalte i går.",
       "sentence": "Hun fortalte, at hun allerede ___ alt til festen.",
       "options": [
-        "forberedt",
+        "forberedte",
         "forbereder",
         "ville have forberedet",
         "havde forberedet"
@@ -7164,8 +7127,7 @@ window.TIDS_DATA = {
         "end": "fortælling",
         "ongoing": false
       },
-      "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum.",
-      "verify": true
+      "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum."
     },
     {
       "id": "min-mor-spurgte-om-jeg-allerede-havde-ringet-til-hende",
@@ -7188,8 +7150,7 @@ window.TIDS_DATA = {
         "end": "spørgsmål",
         "ongoing": false
       },
-      "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum.",
-      "verify": true
+      "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum."
     },
     {
       "id": "laereren-sagde-at-eleverne-allerede-havde-laest-teksten",
@@ -7212,8 +7173,7 @@ window.TIDS_DATA = {
         "end": "udsagn",
         "ongoing": false
       },
-      "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum.",
-      "verify": true
+      "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum."
     },
     {
       "id": "direktoeren-forklarede-at-firmaet-for-laengst-havde",
@@ -7236,8 +7196,7 @@ window.TIDS_DATA = {
         "end": "forklaring",
         "ongoing": false
       },
-      "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum.",
-      "verify": true
+      "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum."
     },
     {
       "id": "han-skrev-at-han-allerede-havde-fundet-sin-telefon",
@@ -7260,8 +7219,7 @@ window.TIDS_DATA = {
         "end": "besked",
         "ongoing": false
       },
-      "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum.",
-      "verify": true
+      "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum."
     },
     {
       "id": "laegen-sagde-at-patienten-allerede-havde-taget-medicinen",
@@ -7284,8 +7242,7 @@ window.TIDS_DATA = {
         "end": "udsagn",
         "ongoing": false
       },
-      "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum.",
-      "verify": true
+      "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum."
     },
     {
       "id": "han-indroemmede-at-han-allerede-havde-gjort-det-hele",
@@ -7308,8 +7265,7 @@ window.TIDS_DATA = {
         "end": "indrømmelse",
         "ongoing": false
       },
-      "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum.",
-      "verify": true
+      "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum."
     },
     {
       "id": "politiet-sagde-at-tyven-allerede-var-forsvundet",
@@ -7332,8 +7288,7 @@ window.TIDS_DATA = {
         "end": "udsagn",
         "ongoing": false
       },
-      "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum.",
-      "verify": true
+      "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum."
     },
     {
       "id": "hun-sagde-at-de-allerede-havde-koebt-et-hus",
@@ -7356,8 +7311,7 @@ window.TIDS_DATA = {
         "end": "udsagn",
         "ongoing": false
       },
-      "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum.",
-      "verify": true
+      "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum."
     },
     {
       "id": "jeg-svarede-at-jeg-allerede-havde-laest-rapporten",
@@ -7380,8 +7334,7 @@ window.TIDS_DATA = {
         "end": "svar",
         "ongoing": false
       },
-      "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum.",
-      "verify": true
+      "note": "I referat af noget, der allerede var sket, bruges pluskvamperfektum."
     },
     {
       "id": "jeg-havde-aldrig-set-sne-foer-da-jeg-kom-til-danmark",
@@ -7727,8 +7680,7 @@ window.TIDS_DATA = {
         "end": "2015",
         "ongoing": false
       },
-      "note": "Pluskvamperfektum viser, hvor længe noget havde varet, før en anden begivenhed i fortiden indtraf.",
-      "verify": true
+      "note": "Pluskvamperfektum viser, hvor længe noget havde varet, før en anden begivenhed i fortiden indtraf."
     },
     {
       "id": "vi-havde-spillet-i-to-timer-da-det-begyndte-at-regne",
@@ -8283,8 +8235,7 @@ window.TIDS_DATA = {
         "end": "ankomst",
         "ongoing": false
       },
-      "note": "Pluskvamperfektum viser, hvor længe noget havde varet, før en anden begivenhed i fortiden indtraf.",
-      "verify": true
+      "note": "Pluskvamperfektum viser, hvor længe noget havde varet, før en anden begivenhed i fortiden indtraf."
     },
     {
       "id": "hun-havde-laert-dansk-i-fire-aar-da-hun-begyndte-at",
@@ -8307,8 +8258,7 @@ window.TIDS_DATA = {
         "end": "2022",
         "ongoing": false
       },
-      "note": "Pluskvamperfektum viser, hvor længe noget havde varet, før en anden begivenhed i fortiden indtraf.",
-      "verify": true
+      "note": "Pluskvamperfektum viser, hvor længe noget havde varet, før en anden begivenhed i fortiden indtraf."
     },
     {
       "id": "han-var-forsvundet-i-en-uge-da-man-fandt-ham",
@@ -8330,8 +8280,7 @@ window.TIDS_DATA = {
         "end": "fund",
         "ongoing": false
       },
-      "note": "Gå, komme, blive og forsvinde danner perfektum og pluskvamperfektum med \"er/var\", ikke \"har/havde\"; begynde kan have begge.",
-      "verify": true
+      "note": "Gå, komme, blive og forsvinde danner perfektum og pluskvamperfektum med \"er/var\", ikke \"har/havde\"; begynde kan have begge."
     },
     {
       "id": "han-havde-malet-hele-dagen-da-han-endelig-blev-faerdig",
@@ -8693,8 +8642,7 @@ window.TIDS_DATA = {
         "har ringet til",
         "ville ringe til"
       ],
-      "note": "Faste planer kan udtrykkes både med nutid og med skal; nutid kræver et tidsudtryk.",
-      "verify": true
+      "note": "Faste planer kan udtrykkes både med nutid og med skal; nutid kræver et tidsudtryk."
     },
     {
       "id": "vi-rejser-til-graekenland-naeste-sommer",
@@ -8864,8 +8812,7 @@ window.TIDS_DATA = {
         "har foregået",
         "ville foregå"
       ],
-      "note": "Faste planer kan udtrykkes både med nutid og med skal; nutid kræver et tidsudtryk.",
-      "verify": true
+      "note": "Faste planer kan udtrykkes både med nutid og med skal; nutid kræver et tidsudtryk."
     },
     {
       "id": "biblioteket-lukker-i-naeste-maaned",
@@ -8982,8 +8929,7 @@ window.TIDS_DATA = {
         "kommer ikke til at larme",
         "larmede ikke"
       ],
-      "note": "Skal ikke udtrykker en pligt til at lade være; et egentligt forbud udtrykkes oftest med \"må ikke\".",
-      "verify": true
+      "note": "Skal ikke udtrykker en pligt til at lade være; et egentligt forbud udtrykkes oftest med \"må ikke\"."
     },
     {
       "id": "du-skal-ikke-spise-sukker",
@@ -8999,8 +8945,7 @@ window.TIDS_DATA = {
         "vil ikke spise",
         "spiste ikke"
       ],
-      "note": "Skal ikke udtrykker en pligt til at lade være; et egentligt forbud udtrykkes oftest med \"må ikke\".",
-      "verify": true
+      "note": "Skal ikke udtrykker en pligt til at lade være; et egentligt forbud udtrykkes oftest med \"må ikke\"."
     },
     {
       "id": "jeg-skal-holde-oplaeg-paa-moedet-i-morgen",
@@ -9178,8 +9123,7 @@ window.TIDS_DATA = {
         "vil ikke gå",
         "gik ikke"
       ],
-      "note": "Skal ikke udtrykker en pligt til at lade være; et egentligt forbud udtrykkes oftest med \"må ikke\".",
-      "verify": true
+      "note": "Skal ikke udtrykker en pligt til at lade være; et egentligt forbud udtrykkes oftest med \"må ikke\"."
     },
     {
       "id": "du-skal-hvile-dig-i-tre-dage",
@@ -9356,8 +9300,7 @@ window.TIDS_DATA = {
         "spiste",
         "har spist"
       ],
-      "note": "Vil udtrykker egen vilje eller beslutning.",
-      "verify": true
+      "note": "Vil udtrykker egen vilje eller beslutning."
     },
     {
       "id": "han-vil-gerne-blive-laege",
@@ -9421,8 +9364,7 @@ window.TIDS_DATA = {
         "betalte",
         "har betalt"
       ],
-      "note": "Vil udtrykker egen vilje eller beslutning.",
-      "verify": true
+      "note": "Vil udtrykker egen vilje eller beslutning."
     },
     {
       "id": "hun-vil-ikke-komme-med-os",
@@ -9518,8 +9460,7 @@ window.TIDS_DATA = {
         "har gerne spist",
         "kommer til at spise"
       ],
-      "note": "Vil gerne er den almindelige måde at udtrykke et ønske eller et tilbud på.",
-      "verify": true
+      "note": "Vil gerne er den almindelige måde at udtrykke et ønske eller et tilbud på."
     },
     {
       "id": "hun-vil-vaere-den-bedste-i-sin-klasse",
@@ -9535,8 +9476,7 @@ window.TIDS_DATA = {
         "var",
         "har været"
       ],
-      "note": "Vil udtrykker egen vilje eller beslutning.",
-      "verify": true
+      "note": "Vil udtrykker egen vilje eller beslutning."
     },
     {
       "id": "jeg-vil-gerne-baere-din-taske",
@@ -9619,8 +9559,7 @@ window.TIDS_DATA = {
         "er blevet",
         "var"
       ],
-      "note": "Kommer til at bruges om forudsigelser og om ting, der sker uden nogens plan.",
-      "verify": true
+      "note": "Kommer til at bruges om forudsigelser og om ting, der sker uden nogens plan."
     },
     {
       "id": "befolkningen-kommer-til-at-stige-kraftigt-de-naeste-ti",
@@ -9654,8 +9593,7 @@ window.TIDS_DATA = {
         "er gledet",
         "ville glide"
       ],
-      "note": "Kommer til at bruges, når der er tegn på, at noget snart vil ske.",
-      "verify": true
+      "note": "Kommer til at bruges, når der er tegn på, at noget snart vil ske."
     },
     {
       "id": "det-kommer-til-at-koste-mere-efter-nytaar",
@@ -9724,8 +9662,7 @@ window.TIDS_DATA = {
         "har vundet",
         "ville vinde"
       ],
-      "note": "Kommer til at bruges om forudsigelser og om ting, der sker uden nogens plan.",
-      "verify": true
+      "note": "Kommer til at bruges om forudsigelser og om ting, der sker uden nogens plan."
     },
     {
       "id": "pas-paa-flasken-kommer-til-at-falde-ned",
@@ -9913,8 +9850,7 @@ window.TIDS_DATA = {
         "har arbejdet",
         "ville arbejde"
       ],
-      "note": "Kommer til at bruges om forudsigelser og om ting, der sker uden nogens plan.",
-      "verify": true
+      "note": "Kommer til at bruges om forudsigelser og om ting, der sker uden nogens plan."
     },
     {
       "id": "teknologien-kommer-til-at-forandre-den-maade-vi",
@@ -10017,8 +9953,7 @@ window.TIDS_DATA = {
         "har vundet",
         "ville vinde"
       ],
-      "note": "Kommer til at bruges om forudsigelser og om ting, der sker uden nogens plan.",
-      "verify": true
+      "note": "Kommer til at bruges om forudsigelser og om ting, der sker uden nogens plan."
     },
     {
       "id": "jeg-kommer-til-at-elske-den-nye-lejlighed",
@@ -10036,8 +9971,7 @@ window.TIDS_DATA = {
         "har elsket",
         "ville elske"
       ],
-      "note": "Kommer til at bruges om forudsigelser og om ting, der sker uden nogens plan.",
-      "verify": true
+      "note": "Kommer til at bruges om forudsigelser og om ting, der sker uden nogens plan."
     },
     {
       "id": "det-kommer-til-at-gaa-godt",
@@ -10275,8 +10209,7 @@ window.TIDS_DATA = {
         "har læst",
         "læste"
       ],
-      "note": "Har tænkt mig at udtrykker en personlig hensigt.",
-      "verify": true
+      "note": "Har tænkt mig at udtrykker en personlig hensigt."
     },
     {
       "id": "vi-har-taenkt-os-at-besoege-min-soester-i-norge",
@@ -10293,8 +10226,7 @@ window.TIDS_DATA = {
         "har besøgt",
         "besøgte"
       ],
-      "note": "Har tænkt mig at udtrykker en personlig hensigt.",
-      "verify": true
+      "note": "Har tænkt mig at udtrykker en personlig hensigt."
     },
     {
       "id": "jeg-har-taenkt-mig-at-ringe-til-ham-i-morgen-og",
@@ -10311,8 +10243,7 @@ window.TIDS_DATA = {
         "har ringet",
         "ringede"
       ],
-      "note": "Har tænkt mig at udtrykker en personlig hensigt.",
-      "verify": true
+      "note": "Har tænkt mig at udtrykker en personlig hensigt."
     },
     {
       "id": "jeg-har-taenkt-mig-at-soege-et-nyt-job-i-loebet-af",
@@ -10329,8 +10260,7 @@ window.TIDS_DATA = {
         "har søgt",
         "søgte"
       ],
-      "note": "Har tænkt mig at udtrykker en personlig hensigt.",
-      "verify": true
+      "note": "Har tænkt mig at udtrykker en personlig hensigt."
     },
     {
       "id": "han-har-taenkt-sig-at-male-huset-naeste-sommer",
@@ -10347,8 +10277,7 @@ window.TIDS_DATA = {
         "har malet",
         "malede"
       ],
-      "note": "Har tænkt mig at udtrykker en personlig hensigt.",
-      "verify": true
+      "note": "Har tænkt mig at udtrykker en personlig hensigt."
     },
     {
       "id": "min-mor-har-taenkt-sig-at-saelge-huset",
@@ -10365,8 +10294,7 @@ window.TIDS_DATA = {
         "har solgt",
         "solgte"
       ],
-      "note": "Har tænkt mig at udtrykker en personlig hensigt.",
-      "verify": true
+      "note": "Har tænkt mig at udtrykker en personlig hensigt."
     },
     {
       "id": "jeg-har-taenkt-mig-at-tage-et-kursus-i-dansk",
@@ -10384,8 +10312,7 @@ window.TIDS_DATA = {
         "har taget",
         "tog"
       ],
-      "note": "Har tænkt mig at udtrykker en personlig hensigt.",
-      "verify": true
+      "note": "Har tænkt mig at udtrykker en personlig hensigt."
     },
     {
       "id": "jeg-har-taenkt-mig-at-aabne-en-lille-cafe-en-dag",
@@ -10402,8 +10329,7 @@ window.TIDS_DATA = {
         "har åbnet",
         "åbnede"
       ],
-      "note": "Har tænkt mig at udtrykker en personlig hensigt.",
-      "verify": true
+      "note": "Har tænkt mig at udtrykker en personlig hensigt."
     },
     {
       "id": "skynd-dig-vi-er-ved-at-gaa-uden-dig",
@@ -10488,8 +10414,7 @@ window.TIDS_DATA = {
         "er løbet",
         "var ved at løbe"
       ],
-      "note": "Er ved at udtrykker, at noget næsten er ved at ske.",
-      "verify": true
+      "note": "Er ved at udtrykker, at noget næsten er ved at ske."
     },
     {
       "id": "projektet-vil-tage-mindst-to-aar",
@@ -10573,8 +10498,7 @@ window.TIDS_DATA = {
         "har nok klaret",
         "ville nok klare"
       ],
-      "note": "Skal udtrykker en aftale eller en plan, der allerede er lagt.",
-      "verify": true
+      "note": "Skal nok udtrykker et løfte eller en forsikring om, at noget vil gå godt."
     },
     {
       "id": "jeg-skal-nok-ringe-naar-jeg-er-hjemme",
@@ -10590,8 +10514,7 @@ window.TIDS_DATA = {
         "har nok ringet",
         "ville nok ringe"
       ],
-      "note": "Skal udtrykker en aftale eller en plan, der allerede er lagt.",
-      "verify": true
+      "note": "Skal nok udtrykker et løfte eller en forsikring om, at noget vil gå godt."
     },
     {
       "id": "alle-skal-moede-op-klokken-otte-i-morgen",
@@ -10739,8 +10662,7 @@ window.TIDS_DATA = {
         "har ikke gjort",
         "ville ikke gøre"
       ],
-      "note": "Vil ikke udtrykker, at man nægter eller ikke har lyst.",
-      "verify": true
+      "note": "Vil ikke udtrykker, at man nægter eller ikke har lyst."
     },
     {
       "id": "han-vil-vaere-pilot",
@@ -10875,8 +10797,7 @@ window.TIDS_DATA = {
         "har fremlagt",
         "ville fremlægge"
       ],
-      "note": "Faste planer kan udtrykkes både med nutid og med skal; nutid kræver et tidsudtryk.",
-      "verify": true
+      "note": "Faste planer kan udtrykkes både med nutid og med skal; nutid kræver et tidsudtryk."
     },
     {
       "id": "jeg-moeder-dig-klokken-17-ved-stationen",
@@ -11344,8 +11265,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "må"
       ],
-      "note": "Må udtrykker tilladelse.",
-      "verify": true
+      "note": "Må udtrykker tilladelse."
     },
     {
       "id": "du-maa-spise-lidt-chokolade-men-ikke-for-meget",
@@ -11435,8 +11355,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "må"
       ],
-      "note": "Må udtrykker tilladelse.",
-      "verify": true
+      "note": "Må udtrykker tilladelse."
     },
     {
       "id": "du-maa-godt-gaa-i-biografen-med-din-ven",
@@ -11699,8 +11618,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "måtte"
       ],
-      "note": "Måtte ikke udtrykker et forbud i fortiden.",
-      "verify": true
+      "note": "Måtte ikke/aldrig udtrykker et forbud i fortiden."
     },
     {
       "id": "sidste-uge-maatte-vi-vaelge-opgave-selv",
@@ -11989,8 +11907,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "kunne"
       ],
-      "note": "Kunne udtrykker en svagere, hypotetisk eller datids mulighed.",
-      "verify": true
+      "note": "Kunne udtrykker en svagere, hypotetisk eller datids mulighed."
     },
     {
       "id": "som-barn-kunne-hun-laese-foer-hun-kom-i-skole",
@@ -12080,8 +11997,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "må"
       ],
-      "note": "Må kan udtrykke en næsten sikker slutning ud fra det, man ser eller ved.",
-      "verify": true
+      "note": "Må kan udtrykke en næsten sikker slutning ud fra det, man ser eller ved."
     },
     {
       "id": "hun-maa-vaere-meget-traet",
@@ -12189,8 +12105,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "må"
       ],
-      "note": "Må kan udtrykke en næsten sikker slutning ud fra det, man ser eller ved.",
-      "verify": true
+      "note": "Må kan udtrykke en næsten sikker slutning ud fra det, man ser eller ved."
     },
     {
       "id": "hun-maa-vaere-meget-ked-af-det",
@@ -13336,8 +13251,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "ville"
       ],
-      "note": "Ville udtrykker en hensigt i fortiden, som ofte ikke blev til noget.",
-      "verify": true
+      "note": "Ville udtrykker en hensigt i fortiden, som ofte ikke blev til noget."
     },
     {
       "id": "han-ville-ikke-fortaelle-os-hvad-der-var-sket",
@@ -13463,8 +13377,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "skal"
       ],
-      "note": "Skal kan referere til noget, man har hørt, men ikke selv ved.",
-      "verify": true
+      "note": "Skal kan referere til noget, man har hørt, men ikke selv ved."
     },
     {
       "id": "hun-skal-vaere-blevet-gift-i-hemmelighed",
@@ -13500,8 +13413,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "skal"
       ],
-      "note": "Skal kan referere til noget, man har hørt, men ikke selv ved.",
-      "verify": true
+      "note": "Skal kan referere til noget, man har hørt, men ikke selv ved."
     },
     {
       "id": "der-skal-vaere-over-tusind-mennesker-til-demonstrationen",
@@ -13537,8 +13449,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "skulle"
       ],
-      "note": "Skulle kan referere til noget, man har hørt om fortiden.",
-      "verify": true
+      "note": "Skulle kan referere til noget, man har hørt om fortiden."
     },
     {
       "id": "dengang-skulle-det-vaere-det-bedste-gymnasium-i-landet",
@@ -13556,8 +13467,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "skulle"
       ],
-      "note": "Skulle kan referere til noget, man har hørt om fortiden.",
-      "verify": true
+      "note": "Skulle kan referere til noget, man har hørt om fortiden."
     },
     {
       "id": "hun-skulle-angiveligt-have-set-et-spoegelse-i-huset",
@@ -13575,8 +13485,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "skulle"
       ],
-      "note": "Skulle kan referere til noget, man har hørt om fortiden.",
-      "verify": true
+      "note": "Skulle kan referere til noget, man har hørt om fortiden."
     },
     {
       "id": "han-skulle-vaere-en-meget-dygtig-laege-sagde-man",
@@ -13594,8 +13503,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "skulle"
       ],
-      "note": "Skulle kan referere til noget, man har hørt om fortiden.",
-      "verify": true
+      "note": "Skulle kan referere til noget, man har hørt om fortiden."
     },
     {
       "id": "kunne-du-hjaelpe-mig-med-mine-tasker",
@@ -14629,8 +14537,7 @@ window.TIDS_DATA = {
           ]
         }
       ],
-      "note": "Åbne betingelser bruger nutid i hvis-sætningen og nutid eller vil/skal i hovedsætningen.",
-      "verify": true
+      "note": "Åbne betingelser bruger nutid i hvis-sætningen og nutid eller vil/skal i hovedsætningen."
     },
     {
       "id": "hvis-nogen-banker-paa-doeren-skal-du-ikke-aabne",
@@ -14658,8 +14565,7 @@ window.TIDS_DATA = {
           ]
         }
       ],
-      "note": "Åbne betingelser bruger nutid i hvis-sætningen og nutid eller vil/skal i hovedsætningen.",
-      "verify": true
+      "note": "Åbne betingelser bruger nutid i hvis-sætningen og nutid eller vil/skal i hovedsætningen."
     },
     {
       "id": "hvis-du-giver-mig-lidt-tid-forklarer-jeg-dig-det-hele",
@@ -14725,8 +14631,7 @@ window.TIDS_DATA = {
           ]
         }
       ],
-      "note": "Åbne betingelser bruger nutid i hvis-sætningen og nutid eller vil/skal i hovedsætningen.",
-      "verify": true
+      "note": "Åbne betingelser bruger nutid i hvis-sætningen og nutid eller vil/skal i hovedsætningen."
     },
     {
       "id": "hvis-du-ikke-betaler-regningen-i-tide-faar-du-et-gebyr",
@@ -15231,8 +15136,7 @@ window.TIDS_DATA = {
           ]
         }
       ],
-      "note": "Hypotetisk nutid (noget, der ikke er sandt nu) bruger datid i hvis-sætningen og ville + infinitiv i hovedsætningen.",
-      "verify": true
+      "note": "Hypotetisk nutid (noget, der ikke er sandt nu) bruger datid i hvis-sætningen og ville + infinitiv i hovedsætningen."
     },
     {
       "id": "hvis-jeg-havde-mere-tid-ville-jeg-laese-mere",
@@ -15533,8 +15437,7 @@ window.TIDS_DATA = {
           ]
         }
       ],
-      "note": "Når hvis-sætningen står i datid, bruger hovedsætningen ville (eller kunne) + infinitiv.",
-      "verify": true
+      "note": "Når hvis-sætningen står i datid, bruger hovedsætningen ville (eller kunne) + infinitiv."
     },
     {
       "id": "hvis-det-var-hundrede-kroner-billigere-ville-jeg-koebe",
@@ -15845,8 +15748,7 @@ window.TIDS_DATA = {
           ]
         }
       ],
-      "note": "Noget, der ikke skete i fortiden, udtrykkes i hvis-sætningen med pluskvamperfektum.",
-      "verify": true
+      "note": "Noget, der ikke skete i fortiden, udtrykkes i hvis-sætningen med pluskvamperfektum."
     },
     {
       "id": "hvis-jeg-havde-laast-doeren-ville-tyven-ikke-vaere",
@@ -15966,8 +15868,7 @@ window.TIDS_DATA = {
           ]
         }
       ],
-      "note": "Noget, der ikke skete i fortiden, udtrykkes i hvis-sætningen med pluskvamperfektum.",
-      "verify": true
+      "note": "Noget, der ikke skete i fortiden, udtrykkes i hvis-sætningen med pluskvamperfektum."
     },
     {
       "id": "hvis-der-ikke-havde-vaeret-koe-var-vi-kommet-til-tiden",
@@ -16107,8 +16008,7 @@ window.TIDS_DATA = {
           ]
         }
       ],
-      "note": "Noget, der ikke skete i fortiden, udtrykkes i hvis-sætningen med pluskvamperfektum.",
-      "verify": true
+      "note": "Noget, der ikke skete i fortiden, udtrykkes i hvis-sætningen med pluskvamperfektum."
     },
     {
       "id": "hvis-jeg-havde-slukket-for-ovnen-var-kagen-ikke-braendt",
@@ -16128,8 +16028,7 @@ window.TIDS_DATA = {
           ]
         }
       ],
-      "note": "Noget, der ikke skete i fortiden, udtrykkes i hvis-sætningen med pluskvamperfektum.",
-      "verify": true
+      "note": "Noget, der ikke skete i fortiden, udtrykkes i hvis-sætningen med pluskvamperfektum."
     },
     {
       "id": "hvis-jeg-ikke-havde-vaeret-syg-i-gaar-var-jeg-gaaet-paa",
@@ -16169,8 +16068,7 @@ window.TIDS_DATA = {
           ]
         }
       ],
-      "note": "Noget, der ikke skete i fortiden, udtrykkes i hvis-sætningen med pluskvamperfektum.",
-      "verify": true
+      "note": "Noget, der ikke skete i fortiden, udtrykkes i hvis-sætningen med pluskvamperfektum."
     },
     {
       "id": "hvis-han-var-kommet-i-tide-havde-vi-ikke-maattet-vente",
@@ -16335,8 +16233,7 @@ window.TIDS_DATA = {
           ]
         }
       ],
-      "note": "I høflige forespørgsler bruges hvis du ville/kunne + infinitiv.",
-      "verify": true
+      "note": "I høflige forespørgsler bruges hvis du ville/kunne + infinitiv."
     },
     {
       "id": "hvis-de-ville-sende-mig-en-bekraeftelse-ville-jeg-vaere",
@@ -16499,8 +16396,7 @@ window.TIDS_DATA = {
           ]
         }
       ],
-      "note": "\"Hvis\" bruges om noget uvist, \"når\" om noget, der helt sikkert sker.",
-      "verify": true
+      "note": "\"Hvis\" bruges om noget uvist, \"når\" om noget, der helt sikkert sker."
     },
     {
       "id": "hun-spurgte-om-nogen-havde-set-noeglen",
@@ -16620,8 +16516,7 @@ window.TIDS_DATA = {
           ]
         }
       ],
-      "note": "\"Om\" bruges i indirekte ja/nej-spørgsmål, \"hvis\" i betingelser.",
-      "verify": true
+      "note": "\"Om\" bruges i indirekte ja/nej-spørgsmål, \"hvis\" i betingelser."
     },
     {
       "id": "naar-han-tager-hjem-i-morgen-vil-han-hilse-paa-sin-mor",
@@ -17823,8 +17718,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "at bestille"
       ],
-      "note": "Efter mange almindelige verber (prøve, håbe, begynde, glemme, love, ...) står infinitiv med \"at\".",
-      "verify": true
+      "note": "Efter mange almindelige verber (prøve, håbe, begynde, glemme, love, ...) står infinitiv med \"at\"."
     },
     {
       "id": "vi-er-noedt-til-at-tage-af-sted-tidligt",
@@ -18472,8 +18366,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "ved at gå"
       ],
-      "note": "\"Ved at\" + infinitiv udtrykker måden eller midlet.",
-      "verify": true
+      "note": "\"Ved at\" + infinitiv udtrykker måden eller midlet."
     },
     {
       "id": "man-kan-spare-tid-ved-at-koere-sammen",
@@ -18491,8 +18384,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "ved at køre"
       ],
-      "note": "\"Ved at\" + infinitiv udtrykker måden eller midlet.",
-      "verify": true
+      "note": "\"Ved at\" + infinitiv udtrykker måden eller midlet."
     },
     {
       "id": "hun-reddede-situationen-ved-at-forblive-rolig",
@@ -18798,8 +18690,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "på at klare"
       ],
-      "note": "Sikker kræver \"på at\" + infinitiv.",
-      "verify": true
+      "note": "Sikker kræver \"på at\" + infinitiv."
     },
     {
       "id": "vi-er-klar-til-at-starte",
@@ -18979,8 +18870,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "slå"
       ],
-      "note": "Efter se, høre og føle står infinitiv uden \"at\" (Jeg hørte hende synge).",
-      "verify": true
+      "note": "Efter se, høre og føle står infinitiv uden \"at\" (Jeg hørte hende synge)."
     },
     {
       "id": "jeg-saa-hende-vinke-til-sin-ven",
@@ -19196,8 +19086,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "hjælpe"
       ],
-      "note": "\"Lade\" + objekt + infinitiv står uden \"at\".",
-      "verify": true
+      "note": "\"Lade\" + objekt + infinitiv står uden \"at\"."
     },
     {
       "id": "vi-skal-have-tapetet-sat-op",
@@ -21221,8 +21110,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "bliver vandet"
       ],
-      "note": "Bliver + participium viser en konkret handling, der foregår eller sker nu.",
-      "verify": true
+      "note": "Bliver + participium viser en konkret handling, der foregår eller sker nu."
     },
     {
       "id": "kampen-bliver-set-af-mange-mennesker-i-oejeblikket",
@@ -21546,8 +21434,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "blev festet"
       ],
-      "note": "I upersonlig passiv står der som formelt subjekt: Der blev danset.",
-      "verify": true
+      "note": "I upersonlig passiv står der som formelt subjekt: Der blev danset."
     },
     {
       "id": "der-blev-lagt-blomster-ved-monumentet",
@@ -21753,8 +21640,7 @@ window.TIDS_DATA = {
       "accepted_answers": [
         "synges"
       ],
-      "note": "S-passiv bruges i upersonlig passiv om det almindelige: Der tales dansk her.",
-      "verify": true
+      "note": "S-passiv bruges i upersonlig passiv om det almindelige: Der tales dansk her."
     },
     {
       "id": "der-handles-mange-steder-i-byen",
@@ -21773,8 +21659,7 @@ window.TIDS_DATA = {
         "handles",
         "bliver handlet"
       ],
-      "note": "S-passiv bruges i upersonlig passiv om det almindelige: Der tales dansk her.",
-      "verify": true
+      "note": "S-passiv bruges i upersonlig passiv om det almindelige: Der tales dansk her."
     },
     {
       "id": "vagten-aabner-doeren-klokken-otte",
@@ -22335,8 +22220,7 @@ window.TIDS_DATA = {
         "betales",
         "blive betalt"
       ],
-      "note": "Passiv i modalkonstruktion dannes med s-form: Døren skal åbnes.",
-      "verify": true
+      "note": "Passiv i modalkonstruktion dannes med s-form: Døren skal åbnes."
     },
     {
       "id": "kagen-skal-bages-i-en-time",
@@ -22450,8 +22334,7 @@ window.TIDS_DATA = {
         "låses op",
         "blive låst op"
       ],
-      "note": "Passiv i modalkonstruktion dannes med s-form: Døren skal åbnes.",
-      "verify": true
+      "note": "Passiv i modalkonstruktion dannes med s-form: Døren skal åbnes."
     },
     {
       "id": "taget-skal-males-inden-vinteren",

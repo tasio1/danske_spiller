@@ -1,0 +1,94 @@
+name: CI
+on:
+  pull_request:
+    branches: [master]
+  push:
+    branches: [master]
+  merge_group:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Static checks and build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: |
+          node shared/validate.js
+          node tests/speech.test.cjs
+          node tests/seo-static.mjs
+          node tests/blog-static.mjs
+          node tests/pronomen-data-guard.mjs
+      - name: Build and verify the release artifact
+        run: |
+          scripts/build-dist.sh
+          find dist -type f -name '*.js' -print0 | xargs -0 -r -n1 node --check
+          printf '%s\n' "$GITHUB_SHA" > dist/release-sha.txt
+          printf '%s\n' release-sha.txt >> dist.manifest
+          LC_ALL=C sort -o dist.manifest dist.manifest
+          sha256sum dist.manifest > dist-manifest.sha256
+          LC_ALL=C sort dist.manifest | while IFS= read -r file; do sha256sum "dist/$file"; done > dist-files.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site-${{ github.sha }}
+          path: |
+            dist
+            dist.manifest
+            dist-manifest.sha256
+            dist-files.sha256
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 30
+
+  browser:
+    name: Dev browser checks
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --prefix tests --ignore-scripts
+      - uses: actions/download-artifact@v4
+        with:
+          name: site-${{ github.sha }}
+      - name: Test the actual release files
+        run: CHROME_PATH="$(command -v google-chrome)" node tests/release-browser.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: visual-review
+          path: test-output/
+          if-no-files-found: ignore
+          retention-days: 14
+
+  gate:
+    name: Gate
+    needs: [build, browser]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    env:
+      BUILD: ${{ needs.build.result }}
+      BROWSER: ${{ needs.browser.result }}
+    steps:
+      - run: |
+          printf 'Build: %s\nBrowser: %s\n' "$BUILD" "$BROWSER"
+          test "$BUILD" = success && test "$BROWSER" = success

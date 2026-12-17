@@ -26,7 +26,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - run: |
+          python3 -m unittest discover -s tests -p '*_test.py'
           node shared/validate.js
           node tests/speech.test.cjs
           node tests/seo-static.mjs
@@ -35,6 +39,7 @@ jobs:
       - name: Build and verify the release artifact
         run: |
           scripts/build-dist.sh
+          python3 tests/release-parity.py --check-dist dist
           find dist -type f -name '*.js' -print0 | xargs -0 -r -n1 node --check
           printf '%s\n' "$GITHUB_SHA" > dist/release-sha.txt
           printf '%s\n' release-sha.txt >> dist.manifest

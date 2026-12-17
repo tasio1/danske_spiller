@@ -25,6 +25,11 @@ for d in "${DIRS[@]}"; do
       -cf - . | tar -C "dist/$d" -xf -
 done
 
+# Import reviewed game content into an ephemeral SQLite catalog, then materialize
+# it back into the static artifact. Raw source remains playable on legacy Pages.
+python3 scripts/game-content-db.py --manifest db/game-content/manifest.json \
+  --seed db/game-content/seed.json --dist dist --materialized-input --expect-games 17
+
 [ -f dist/index.html ] || { echo "ERROR: dist/index.html missing" >&2; exit 1; }
 # dist/.htaccess (server redirects) is the only dotfile allowed.
 if find dist \( -name '.*' -o -name 'tmp_*' -o -name '*.md' -o -name node_modules \) ! -path dist/.htaccess | grep -q .; then

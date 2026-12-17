@@ -63,7 +63,8 @@ async function overflow(page) {
 const antonyms = '/danish-antonyms-game.html';
 try {
   browser = await launch();
-  const routes = new Set();
+  // This game appears in the sitemap but has no homepage card.
+  const routes = new Set(['/saetningsmaskinen/index.html']);
   for (const prefix of ['', '/preview']) {
     await test('Homepage links ' + (prefix || '/'), () => withPage(390, 'light', async (page, go) => {
       await go(prefix + '/index.html');
@@ -80,15 +81,17 @@ try {
   }
   for (const width of [390, 1440]) {
     for (const route of routes) {
-      await test(width + 'px ' + route, () => withPage(width, 'light', async (page, go) => {
-        await go(route);
-        await overflow(page);
-        for (const [i, code] of (await page.$$eval('script:not([src])', scripts => scripts
-          .filter(s => ['', 'text/javascript', 'application/javascript'].includes(s.type.toLowerCase()))
-          .map(s => s.textContent))).entries()) {
-          new vm.Script(code, { filename: route + ':inline-' + (i + 1) });
-        }
-      }));
+      for (const prefix of ['', '/preview']) {
+        await test(width + 'px ' + prefix + route, () => withPage(width, 'light', async (page, go) => {
+          await go(prefix + route);
+          await overflow(page);
+          for (const [i, code] of (await page.$$eval('script:not([src])', scripts => scripts
+            .filter(s => ['', 'text/javascript', 'application/javascript'].includes(s.type.toLowerCase()))
+            .map(s => s.textContent))).entries()) {
+            new vm.Script(code, { filename: prefix + route + ':inline-' + (i + 1) });
+          }
+        }));
+      }
     }
     for (const mode of ['light', 'dark']) {
       await test(width + 'px ' + mode + ' Antonymer flow', () => withPage(width, mode, async (page, go) => {
@@ -120,6 +123,60 @@ try {
       }));
     }
   }
+  await test('Antonymer existing XP, mastery and three legacy pair aliases survive reload', () =>
+    withPage(390, 'light', async (page, go) => {
+      await go('/preview/index.html');
+      const key = 'modsat_danish_antonyms_v1';
+      await page.evaluate(key => {
+        localStorage.setItem(key, JSON.stringify({
+          xp: 240, totalQuestions: 8, correct: 5, incorrect: 3, streak: 2,
+          lastPlayedDate: new Date().toDateString(),
+          mastery: { 'lys|mørk': 3, 'mørk|lys': 1, 'alvorlig|mild': 2, 'ulige|lige': 1 },
+          mistakes: ['lys|mørk', 'mørk|lys', 'alvorlig|mild', 'ulige|lige'],
+          settings: { examples: true },
+        }));
+      }, key);
+      await go('/preview' + antonyms);
+
+      const checkDashboard = async () => {
+        await page.waitForSelector('#screen-dashboard:not(.hidden)', { visible: true });
+        assert.deepEqual(await page.$$eval('#hudXP, #hudStreak, #stTotal, #stMastered, #stWeak',
+          elements => elements.map(el => el.textContent)), ['240 XP', '2', '8', '1', '3']);
+      };
+      await checkDashboard();
+
+      // A settings change persists the migrated progress without touching quiz scores.
+      await page.focus('#navSettings');
+      await page.keyboard.press('Enter');
+      await page.waitForSelector('label[for="setExamples"]', { visible: true, timeout: 8000 });
+      await page.focus('#setExamples');
+      await page.keyboard.press('Space');
+      const saved = await page.evaluate(key => JSON.parse(localStorage.getItem(key)), key);
+      assert.equal(saved.settings.examples, false);
+      assert.deepEqual(saved.mastery, { 'mørk|lys': 3, 'mild|alvorlig': 2, 'lige|ulige': 1 });
+      assert.deepEqual(saved.mistakes, ['mørk|lys', 'mild|alvorlig', 'lige|ulige']);
+      assert.deepEqual([saved.xp, saved.totalQuestions, saved.correct, saved.incorrect], [240, 8, 5, 3]);
+
+      await page.reload({ waitUntil: 'load' });
+      await checkDashboard();
+      assert.deepEqual(await page.evaluate(key => JSON.parse(localStorage.getItem(key)), key), saved);
+    }));
+  await test('Antonymer difficulty selector starts a filtered exercise', () =>
+    withPage(390, 'light', async (page, go) => {
+      await go('/preview' + antonyms);
+      const chooser = await page.waitForSelector('::-p-text(Øv efter sværhedsgrad)', { visible: true });
+      await chooser.evaluate(el => el.closest('button').focus());
+      await page.keyboard.press('Enter');
+      await page.waitForSelector('#screen-difficulty:not(.hidden) #difficultyPills .pill', { visible: true });
+      const pills = await page.$$('#difficultyPills .pill');
+      assert.deepEqual(await page.$$eval('#difficultyPills .pill', elements => elements.map(el => el.textContent)),
+        ['Let', 'Middel', 'Svær', 'Blandet']);
+      await pills[2].click();
+      await page.click('#startDifficulty');
+      await page.waitForSelector('#opts .option', { visible: true });
+      assert.equal((await page.$$('#opts .option')).length, 4);
+      assert.equal(await page.evaluate(() => session.pool.every(pair => pair.difficulty === 'Hard')), true);
+    }));
   await test('Antonymer matching mode', () => withPage(390, 'light', async (page, go) => {
     await go('/preview' + antonyms);
     const match = await page.waitForSelector('::-p-text(Find par)', {visible:true, timeout:8000});

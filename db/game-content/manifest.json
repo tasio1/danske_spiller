@@ -1,0 +1,482 @@
+{
+  "schema_version": 1,
+  "source_commit": "3c4bc8e9de194d74acad4910972edfe7134362a5",
+  "games": [
+    "danish-antonyms-game",
+    "danish-flashcards-danish-flashcards-game",
+    "magiske-verber",
+    "dansk-praepositioner",
+    "danske-phraser-dansk-mester",
+    "en-og-et",
+    "konjunktioner-konjunktioner",
+    "ordstilling-detektiv",
+    "forbindenor-forbindenor",
+    "idiomjaeger",
+    "boejningsvaerkstedet",
+    "adverbs",
+    "pronomenmysteriet",
+    "tidsmaskinen",
+    "tal-og-tid",
+    "laeseforstaaelse",
+    "saetningsmaskinen",
+    "shared"
+  ],
+  "artifacts": [
+    {
+      "path": "adverbs.html",
+      "sha256": "21dbf34517d0fdb1d6c36683936813e18b774e09919c9ff0f65d0c8c9a426efe",
+      "fragments": [
+        {
+          "game": "adverbs",
+          "id": "dataset"
+        }
+      ]
+    },
+    {
+      "path": "boejningsvaerkstedet/data.js",
+      "sha256": "86f9a8ec6ba8aaf2cba710763509d80fdc871c5afea4a79784801b02caf024d0",
+      "fragments": [
+        {
+          "game": "boejningsvaerkstedet",
+          "id": "people"
+        },
+        {
+          "game": "boejningsvaerkstedet",
+          "id": "people-adj"
+        },
+        {
+          "game": "boejningsvaerkstedet",
+          "id": "objects"
+        },
+        {
+          "game": "boejningsvaerkstedet",
+          "id": "objects-adj"
+        },
+        {
+          "game": "boejningsvaerkstedet",
+          "id": "skip-pairs"
+        },
+        {
+          "game": "boejningsvaerkstedet",
+          "id": "non-gradable"
+        },
+        {
+          "game": "boejningsvaerkstedet",
+          "id": "bestemt-ubestemt"
+        },
+        {
+          "game": "boejningsvaerkstedet",
+          "id": "maengde"
+        }
+      ]
+    },
+    {
+      "path": "danish-antonyms-game.html",
+      "sha256": "5612ebe7a7d864600387f42664483b3ebcd2393a424853632371a46ed6e77eb4",
+      "fragments": [
+        {
+          "game": "danish-antonyms-game",
+          "id": "antonyms"
+        },
+        {
+          "game": "danish-antonyms-game",
+          "id": "cat-da"
+        },
+        {
+          "game": "danish-antonyms-game",
+          "id": "categories"
+        },
+        {
+          "game": "danish-antonyms-game",
+          "id": "key-aliases"
+        }
+      ]
+    },
+    {
+      "path": "danish_flashcards/danish_flashcards_game/script.js",
+      "sha256": "8b6e7a8d4c3867ae57a66ab279132fe1d72f904ffdf43b2b6b3f0741bc2c2ef0",
+      "fragments": [
+        {
+          "game": "danish-flashcards-danish-flashcards-game",
+          "id": "verbs"
+        }
+      ]
+    },
+    {
+      "path": "dansk-praepositioner.html",
+      "sha256": "44c9c17b75ae2876965e0bb56d4849a941c930916e4b5857dc5d84f05db531ce",
+      "fragments": [
+        {
+          "game": "dansk-praepositioner",
+          "id": "preps"
+        },
+        {
+          "game": "dansk-praepositioner",
+          "id": "confuse"
+        },
+        {
+          "game": "dansk-praepositioner",
+          "id": "calls-gen"
+        },
+        {
+          "game": "dansk-praepositioner",
+          "id": "trans"
+        },
+        {
+          "game": "dansk-praepositioner",
+          "id": "pair-groups"
+        }
+      ]
+    },
+    {
+      "path": "danske-phraser/dansk-mester.html",
+      "sha256": "6fd087eaecfb68e2644c02e245b2f48198cafaa1fd207a837c0b451785b1677d",
+      "fragments": [
+        {
+          "game": "danske-phraser-dansk-mester",
+          "id": "data"
+        }
+      ]
+    },
+    {
+      "path": "en-og-et/index.html",
+      "sha256": "f2e84bf8a660d3d3c173e6e3e9d52b909e994aa596f851dfbd398e2ccee35579",
+      "fragments": [
+        {
+          "game": "en-og-et",
+          "id": "data"
+        },
+        {
+          "game": "en-og-et",
+          "id": "opposites"
+        },
+        {
+          "game": "en-og-et",
+          "id": "synonyms"
+        },
+        {
+          "game": "en-og-et",
+          "id": "sentences"
+        }
+      ]
+    },
+    {
+      "path": "forbindenor/Forbindenor.html",
+      "sha256": "19d7379a396049cf218256a28ba7bf97102de006b34b06188cc0ffb0ef041040",
+      "fragments": [
+        {
+          "game": "forbindenor-forbindenor",
+          "id": "calls-s"
+        },
+        {
+          "game": "forbindenor-forbindenor",
+          "id": "syn-groups-object"
+        },
+        {
+          "game": "forbindenor-forbindenor",
+          "id": "kind-words"
+        },
+        {
+          "game": "forbindenor-forbindenor",
+          "id": "kind-pairs"
+        },
+        {
+          "game": "forbindenor-forbindenor",
+          "id": "wildcard-arg-object"
+        },
+        {
+          "game": "forbindenor-forbindenor",
+          "id": "restate"
+        },
+        {
+          "game": "forbindenor-forbindenor",
+          "id": "item-excl"
+        },
+        {
+          "game": "forbindenor-forbindenor",
+          "id": "item-only"
+        }
+      ]
+    },
+    {
+      "path": "idiomjaeger.html",
+      "sha256": "92a7457d2d1b50d2a1024dde187496adff4b03f7fd64d83ce661b8b30834810d",
+      "fragments": [
+        {
+          "game": "idiomjaeger",
+          "id": "cat-da"
+        },
+        {
+          "game": "idiomjaeger",
+          "id": "cats"
+        },
+        {
+          "game": "idiomjaeger",
+          "id": "data"
+        }
+      ]
+    },
+    {
+      "path": "konjunktioner/konjunktioner.html",
+      "sha256": "07daa90bcbd54b4ec1d78c966a56a147c2d9b251a525a62ec80d9f4dd400e3f4",
+      "fragments": [
+        {
+          "game": "konjunktioner-konjunktioner",
+          "id": "rules"
+        },
+        {
+          "game": "konjunktioner-konjunktioner",
+          "id": "hoved"
+        },
+        {
+          "game": "konjunktioner-konjunktioner",
+          "id": "raw"
+        }
+      ]
+    },
+    {
+      "path": "laeseforstaaelse/data-cloze.js",
+      "sha256": "04c2ae04c21bd7db6964067be171baf370d0b40232f9ce7e37a43cff25e9e474",
+      "fragments": [
+        {
+          "game": "laeseforstaaelse",
+          "id": "window-laese-cloze"
+        }
+      ]
+    },
+    {
+      "path": "laeseforstaaelse/data-insert.js",
+      "sha256": "88ebd08e8a0194ea74c68f6579ac845765baf0a787e2c1c6c806e90aac8b964d",
+      "fragments": [
+        {
+          "game": "laeseforstaaelse",
+          "id": "window-laese-insert"
+        }
+      ]
+    },
+    {
+      "path": "laeseforstaaelse/data-mc.js",
+      "sha256": "a6977524b772ceb3fd574bd1f3e521fc6ce810be32ac3952396bd1255fa3f3a4",
+      "fragments": [
+        {
+          "game": "laeseforstaaelse",
+          "id": "window-laese-mc"
+        }
+      ]
+    },
+    {
+      "path": "laeseforstaaelse/data-skim.js",
+      "sha256": "0405135be76b7064990e76b44527ac6f0f5ecc6381cf2b98ee595b82a7e937fe",
+      "fragments": [
+        {
+          "game": "laeseforstaaelse",
+          "id": "window-laese-skim"
+        }
+      ]
+    },
+    {
+      "path": "magiske_verber.html",
+      "sha256": "0039854197e021e08eb1115598449d09781aa5097db25ca1adaa6750ee330066",
+      "fragments": [
+        {
+          "game": "magiske-verber",
+          "id": "v"
+        },
+        {
+          "game": "magiske-verber",
+          "id": "entries"
+        }
+      ]
+    },
+    {
+      "path": "ordstilling-detektiv/index.html",
+      "sha256": "27b10a35021c3a4c3b4dc119767f5b40e9d00962880cf159e652162592d7b43c",
+      "fragments": [
+        {
+          "game": "ordstilling-detektiv",
+          "id": "cases"
+        }
+      ]
+    },
+    {
+      "path": "pronomenmysteriet/data.js",
+      "sha256": "11f16842ec3a0025ec42dd665c872436f9726d4a819186c630da16daac59a4c9",
+      "fragments": [
+        {
+          "game": "pronomenmysteriet",
+          "id": "window-pronomen-data"
+        }
+      ]
+    },
+    {
+      "path": "saetningsmaskinen/data.js",
+      "sha256": "70e5d636e6150f61e662baae4887d41a1181362f40185ad6532fa52e356f6e78",
+      "fragments": [
+        {
+          "game": "saetningsmaskinen",
+          "id": "window-saetnings-data"
+        }
+      ]
+    },
+    {
+      "path": "shared/data/adjectives.js",
+      "sha256": "c640ceaff23bd03b4693ac614794859b8fdd7ac79d3e05b5941314aded2222bf",
+      "fragments": [
+        {
+          "game": "shared",
+          "id": "adjectives-manual"
+        },
+        {
+          "game": "shared",
+          "id": "adjectives-en-words-object"
+        },
+        {
+          "game": "shared",
+          "id": "adjectives-som-words-object"
+        },
+        {
+          "game": "shared",
+          "id": "adjectives-isk-words-object"
+        },
+        {
+          "game": "shared",
+          "id": "adjectives-et-words-object"
+        },
+        {
+          "game": "shared",
+          "id": "adjectives-loes-words-object"
+        },
+        {
+          "game": "shared",
+          "id": "adjectives-ig-words-object"
+        },
+        {
+          "game": "shared",
+          "id": "adjectives-reg-words-object"
+        }
+      ]
+    },
+    {
+      "path": "shared/data/clause-patterns.js",
+      "sha256": "707cb192d0b49caa3ecdbbf13bddb57029c15033415e7f357b2c0d8973de2f36",
+      "fragments": [
+        {
+          "game": "shared",
+          "id": "clause-patterns-clauses"
+        }
+      ]
+    },
+    {
+      "path": "shared/data/nouns.js",
+      "sha256": "9e51f480f7273654f0a297cefacada0674f040e3f9b1226d328f4f97cc4d398c",
+      "fragments": [
+        {
+          "game": "shared",
+          "id": "nouns-manual"
+        },
+        {
+          "game": "shared",
+          "id": "nouns-regular"
+        }
+      ]
+    },
+    {
+      "path": "shared/data/pronouns.js",
+      "sha256": "f8c6014eca793aa17ea05ed421cab9fdc340f0f2482f844830a997336764c87b",
+      "fragments": [
+        {
+          "game": "shared",
+          "id": "pronouns-personal"
+        },
+        {
+          "game": "shared",
+          "id": "pronouns-possessive"
+        },
+        {
+          "game": "shared",
+          "id": "pronouns-reflexivepossessive"
+        },
+        {
+          "game": "shared",
+          "id": "pronouns-demonstrative"
+        },
+        {
+          "game": "shared",
+          "id": "pronouns-indefinite"
+        }
+      ]
+    },
+    {
+      "path": "shared/data/verbs.js",
+      "sha256": "cdba98868f815aadf66a097c749dd1a80845bf964bdd60f485b9cb282fbfe7bf",
+      "fragments": [
+        {
+          "game": "shared",
+          "id": "verbs-manual-object"
+        },
+        {
+          "game": "shared",
+          "id": "verbs-weak1e"
+        },
+        {
+          "game": "shared",
+          "id": "verbs-weak2e"
+        },
+        {
+          "game": "shared",
+          "id": "verbs-weak1v"
+        }
+      ]
+    },
+    {
+      "path": "tal-og-tid/data.js",
+      "sha256": "3690cde8e6eea0eddd9b146491e01b344bc623347af2224e95d15ca46cc9c7e1",
+      "fragments": [
+        {
+          "game": "tal-og-tid",
+          "id": "window-talogtid-data"
+        }
+      ]
+    },
+    {
+      "path": "tidsmaskinen/data.js",
+      "sha256": "28f43ffee441140065a0dcc8a56f14982c0cbec0ed63b4d8dbf8028e900fd5a5",
+      "fragments": [
+        {
+          "game": "tidsmaskinen",
+          "id": "window-tids-data"
+        }
+      ]
+    },
+    {
+      "path": "tidsmaskinen/index.html",
+      "sha256": "f7ae0e351c1bbc06bb84264e8bfebe875fd13aeb3750411bf83887cf07b168c6",
+      "fragments": [
+        {
+          "game": "tidsmaskinen",
+          "id": "past-forms"
+        },
+        {
+          "game": "tidsmaskinen",
+          "id": "m1-rules"
+        },
+        {
+          "game": "tidsmaskinen",
+          "id": "m4-rules"
+        },
+        {
+          "game": "tidsmaskinen",
+          "id": "m6-rules"
+        },
+        {
+          "game": "tidsmaskinen",
+          "id": "m7-rules"
+        },
+        {
+          "game": "tidsmaskinen",
+          "id": "m8-rules"
+        }
+      ]
+    }
+  ]
+}

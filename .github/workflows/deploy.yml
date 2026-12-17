@@ -104,6 +104,25 @@ jobs:
           git clone --quiet --single-branch --branch main git@github.com:tasio1/sjovt-dansk-staging.git "$RUNNER_TEMP/staging-site"
           mkdir -p "$RUNNER_TEMP/staging-site/site"
           rsync -r --delete --exclude='/.htaccess' dist/ "$RUNNER_TEMP/staging-site/site/"
+          # Add noindex only to the Pages copy, never to the trusted CI artifact.
+          python3 - "$RUNNER_TEMP/staging-site/site" <<'PYTHON'
+          from pathlib import Path
+          import re
+          import sys
+
+          site = Path(sys.argv[1])
+          for required in ("index.html", "danish-antonyms-game.html"):
+              if not (site / required).is_file():
+                  raise SystemExit(f"Missing staging page: {required}")
+          marker = b'<meta name="robots" content="noindex">'
+          for page in sorted(site.rglob("*.html")):
+              source = page.read_bytes()
+              if marker not in source:
+                  updated, count = re.subn(rb"</head\s*>", lambda m: marker + b"\n" + m[0], source, count=1, flags=re.IGNORECASE)
+                  if count != 1:
+                      raise SystemExit(f"No closing head in staging page: {page.relative_to(site)}")
+                  page.write_bytes(updated)
+          PYTHON
           cd "$RUNNER_TEMP/staging-site"
           git add -A -- site
           if ! git diff --cached --quiet; then

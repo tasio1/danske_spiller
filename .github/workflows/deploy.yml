@@ -1,78 +1,158 @@
-name: Deploy to Simply.com
-
-# Production deploys happen ONLY from a push to master (the repo's default branch) or a manual run
-# of this workflow on master. Pull requests and feature branches never trigger or reach deploy.
+name: Promote tested release
 on:
-  push:
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
     branches: [master]
   workflow_dispatch:
     inputs:
-      dry_run:
-        description: "Dry run: show what would change, upload nothing"
-        type: boolean
-        default: false
+      ci_run_id:
+        description: Successful CI run ID from a push to master
+        required: true
+        type: string
+      target:
+        description: Release destination
+        type: choice
+        options: [staging, production-dry-run, production]
+        default: staging
+      confirm_sha:
+        description: Full release SHA (required for live production)
+        type: string
+        required: false
 
 concurrency:
-  group: deploy-production
+  group: sjovt-release
   cancel-in-progress: false
 
 permissions:
   contents: read
+  actions: read
 
 jobs:
-  test-and-build:
-    if: github.ref == 'refs/heads/master'
+  verify:
+    name: Select a CI-approved build
+    if: >-
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/master') ||
+      (github.event_name == 'workflow_run' && github.event.workflow_run.event == 'push' &&
+       github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'master')
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      sha: ${{ steps.run.outputs.sha }}
+      run_id: ${{ steps.run.outputs.run_id }}
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-
-      # No npm dependencies are needed for these checks (the site is plain static HTML/JS).
-      - name: Validate datasets
-        run: node shared/validate.js
-
-      - name: Speech normaliser tests
-        run: node tests/speech.test.cjs
-
-      - name: SEO static checks
-        run: node tests/seo-static.mjs
-
-      - name: Blog static checks
-        run: node tests/blog-static.mjs
-
-      - name: Syntax-check JavaScript
+      - name: Confirm workflow, branch, successful run and exact commit
+        id: run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.id || inputs.ci_run_id }}
+          TARGET: ${{ inputs.target || 'staging' }}
+          CONFIRM: ${{ inputs.confirm_sha }}
+          EVENT: ${{ github.event_name }}
         run: |
           set -euo pipefail
-          git ls-files -z -- 'shared/*.js' '*/data.js' 'danish_flashcards/**/*.js' | xargs -0 -n1 node --check
+          [[ "$RUN" =~ ^[0-9]+$ ]]
+          data=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN")
+          sha=$(jq -er 'select(.path == ".github/workflows/ci.yml" and .event == "push" and .head_branch == "master" and .conclusion == "success") | .head_sha' <<< "$data")
+          [[ "$sha" =~ ^[0-9a-f]{40}$ ]]
+          # A retried or delayed older CI run must not replace newer staging automatically.
+          if [[ "$EVENT" == workflow_run ]]; then
+            master_sha=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/master" --jq .object.sha)
+            if [[ "$sha" != "$master_sha" ]]; then
+              echo "Skipped automatic staging for superseded $sha" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+          fi
+          if [[ "$TARGET" == production ]]; then
+            [[ "$CONFIRM" == "$sha" ]] || { echo "::error::Enter the full SHA of the tested release"; exit 1; }
+          fi
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "run_id=$RUN" >> "$GITHUB_OUTPUT"
+          echo "Selected [$sha]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$RUN)" >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Build production output
-        run: scripts/build-dist.sh
-
-      - uses: actions/upload-artifact@v4
-        with:
-          name: dist
-          path: |
-            dist
-            dist.manifest
-          # true so dist/.htaccess survives; build-dist.sh rejects every other dotfile.
-          include-hidden-files: true
-          retention-days: 7
-
-  deploy:
-    needs: test-and-build
-    if: github.ref == 'refs/heads/master' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+  staging:
+    name: Publish to staging Pages
+    needs: verify
+    if: needs.verify.outputs.sha != '' && (github.event_name == 'workflow_run' || inputs.target == 'staging')
     runs-on: ubuntu-latest
-    environment: production
+    timeout-minutes: 12
+    environment:
+      name: staging
+      url: https://tasio1.github.io/sjovt-dansk-staging/
     steps:
-      - uses: actions/checkout@v4   # for scripts/ only
-
       - uses: actions/download-artifact@v4
         with:
-          name: dist
+          github-token: ${{ github.token }}
+          run-id: ${{ needs.verify.outputs.run_id }}
+          name: site-${{ needs.verify.outputs.sha }}
+      - name: Verify and publish the tested files
+        env:
+          RELEASE_SHA: ${{ needs.verify.outputs.sha }}
+          STAGING_KEY: ${{ secrets.STAGING_DEPLOY_KEY }}
+        run: |
+          set -euo pipefail
+          : "${STAGING_KEY:?Configure the staging environment deploy key}"
+          sha256sum --check --quiet dist-manifest.sha256
+          sha256sum --check --quiet dist-files.sha256
+          [[ "$(cat dist/release-sha.txt)" == "$RELEASE_SHA" ]]
+          umask 077
+          keydir=$(mktemp -d)
+          trap 'rm -rf "$keydir"' EXIT
+          printf '%s\n' "$STAGING_KEY" > "$keydir/id"
+          printf '%s\n' 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$keydir/known_hosts"
+          export GIT_SSH_COMMAND="ssh -i $keydir/id -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$keydir/known_hosts"
+          git clone --quiet --single-branch --branch main git@github.com:tasio1/sjovt-dansk-staging.git "$RUNNER_TEMP/staging-site"
+          mkdir -p "$RUNNER_TEMP/staging-site/site"
+          rsync -r --delete --exclude='/.htaccess' dist/ "$RUNNER_TEMP/staging-site/site/"
+          cd "$RUNNER_TEMP/staging-site"
+          git add -A -- site
+          if ! git diff --cached --quiet; then
+            git -c user.name='sjovt-release[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Stage $RELEASE_SHA"
+            git push origin HEAD:main
+          fi
+      - name: Verify staging is serving this exact release
+        env:
+          RELEASE_SHA: ${{ needs.verify.outputs.sha }}
+        run: |
+          set -euo pipefail
+          base=https://tasio1.github.io/sjovt-dansk-staging
+          for i in {1..30}; do
+            if [[ "$(curl -fsS --max-time 10 "$base/release-sha.txt?run=$GITHUB_RUN_ID-$i" || true)" == "$RELEASE_SHA" ]]; then
+              curl -fsS --max-time 10 -o /dev/null "$base/danish-antonyms-game.html"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::Pages did not serve the expected staging release"; exit 1
 
+  production:
+    name: Deploy to Simply.com
+    needs: verify
+    if: inputs.target == 'production' || inputs.target == 'production-dry-run'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    environment:
+      name: production
+      url: https://sjovtdansk.dk/
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ needs.verify.outputs.run_id }}
+          name: site-${{ needs.verify.outputs.sha }}
+      - name: Verify that the exact build is live on staging
+        env:
+          RELEASE_SHA: ${{ needs.verify.outputs.sha }}
+        run: |
+          set -euo pipefail
+          sha256sum --check --quiet dist-manifest.sha256
+          sha256sum --check --quiet dist-files.sha256
+          [[ "$(cat dist/release-sha.txt)" == "$RELEASE_SHA" ]]
+          [[ "$(curl -fsS --max-time 10 "https://tasio1.github.io/sjovt-dansk-staging/release-sha.txt?run=$GITHUB_RUN_ID")" == "$RELEASE_SHA" ]] \
+            || { echo "::error::Stage and playtest this same CI build first"; exit 1; }
       - name: Deploy over SSH
         env:
           SIMPLY_HOST: ${{ secrets.SIMPLY_HOST }}
@@ -81,9 +161,10 @@ jobs:
           SIMPLY_REMOTE_PATH: ${{ secrets.SIMPLY_REMOTE_PATH }}
           SIMPLY_SSH_KEY: ${{ secrets.SIMPLY_SSH_KEY }}
           SIMPLY_KNOWN_HOSTS: ${{ secrets.SIMPLY_KNOWN_HOSTS }}
-          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
+          DRY_RUN: ${{ inputs.target == 'production-dry-run' && 'true' || 'false' }}
         run: |
           set -euo pipefail
+          : "${SIMPLY_SSH_KEY:?Configure the production SSH key}" "${SIMPLY_KNOWN_HOSTS:?Configure the verified Simply.com host key}"
           umask 077
           KEYDIR=$(mktemp -d)
           trap 'rm -rf "$KEYDIR"' EXIT
@@ -91,3 +172,17 @@ jobs:
           printf '%s\n' "$SIMPLY_KNOWN_HOSTS" > "$KEYDIR/known_hosts"
           export SSH_KEY_FILE="$KEYDIR/id" KNOWN_HOSTS_FILE="$KEYDIR/known_hosts"
           scripts/deploy.sh
+      - name: Verify the production release
+        if: inputs.target == 'production'
+        env:
+          RELEASE_SHA: ${{ needs.verify.outputs.sha }}
+        run: |
+          set -euo pipefail
+          for i in {1..8}; do
+            if [[ "$(curl -fsS --max-time 10 "https://sjovtdansk.dk/release-sha.txt?run=$GITHUB_RUN_ID-$i" || true)" == "$RELEASE_SHA" ]]; then
+              curl -fsS --max-time 10 -o /dev/null https://sjovtdansk.dk/danish-antonyms-game.html
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::error::Production did not serve the expected release"; exit 1

@@ -171,12 +171,60 @@ try {
       const pills = await page.$$('#difficultyPills .pill');
       assert.deepEqual(await page.$$eval('#difficultyPills .pill', elements => elements.map(el => el.textContent)),
         ['Let', 'Middel', 'Svær', 'Blandet']);
-      await pills[2].click();
-      await page.click('#startDifficulty');
+      // The first-visit curtain can cover pointer clicks on the first frame.
+      await page.waitForSelector('.sd-pre', { hidden: true });
+      await pills[2].focus();
+      await page.keyboard.press('Enter');
+      await page.waitForSelector('#difficultyPills .pill:nth-child(3).active', { visible: true });
+      await page.focus('#startDifficulty');
+      await page.keyboard.press('Enter');
       await page.waitForSelector('#opts .option', { visible: true });
       assert.equal((await page.$$('#opts .option')).length, 4);
       assert.equal(await page.evaluate(() => session.pool.every(pair => pair.difficulty === 'Hard')), true);
     }));
+  await test('Theme control stays consistent across tabs, reload and games', () => withPage(390, 'light', async (home, go) => {
+    await go('/preview/index.html');
+    const game = await home.browserContext().newPage();
+    try {
+      await game.setViewport({ width: 390, height: 844, isMobile: true, hasTouch: true });
+      await game.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'light' }, { name: 'prefers-reduced-motion', value: 'reduce' }]);
+      await game.goto(origin + '/preview' + antonyms, { waitUntil: 'load' });
+      await game.waitForSelector('#sd-theme-btn', { visible: true });
+      async function expectTheme(page, selector, current, action, label) {
+        await page.waitForFunction((s, m) => (document.documentElement.dataset.theme || 'light') === m && !!document.querySelector(s), { timeout: 5000 }, selector, current);
+        const button = await page.$eval(selector, element => ({
+          text: element.textContent.trim(), label: element.getAttribute('aria-label'),
+          pressed: element.getAttribute('aria-pressed'), width: element.getBoundingClientRect().width,
+          palette: getComputedStyle(document.documentElement).colorScheme
+        }));
+        assert.equal(button.text, action, 'button should name the theme it will switch to');
+        assert.equal(button.label, label);
+        assert.equal(button.pressed, null, 'action name already explains the button');
+        assert.equal(button.palette, current, 'computed palette must match the label');
+        return button.width;
+      }
+      const gameButton = '#sd-theme-btn';
+      const homeButton = '#themeBtn';
+      const darkLabel = 'Skift til mørk tilstand', lightLabel = 'Skift til lys tilstand';
+      const initialWidth = await expectTheme(game, gameButton, 'light', 'MØRK', darkLabel);
+      await home.focus(homeButton);
+      await home.keyboard.press('Enter');
+      await expectTheme(home, homeButton, 'dark', 'LYS', lightLabel);
+      assert.equal(await expectTheme(game, gameButton, 'dark', 'LYS', lightLabel), initialWidth);
+      await game.reload({ waitUntil: 'load' });
+      await expectTheme(game, gameButton, 'dark', 'LYS', lightLabel);
+      await game.focus(gameButton);
+      await game.keyboard.press('Enter');
+      await expectTheme(home, homeButton, 'light', 'MØRK', darkLabel);
+      await expectTheme(game, gameButton, 'light', 'MØRK', darkLabel);
+      await game.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'dark' }, { name: 'prefers-reduced-motion', value: 'reduce' }]);
+      await expectTheme(game, gameButton, 'light', 'MØRK', darkLabel); // explicit light beats OS dark
+      await home.evaluate(() => localStorage.removeItem('sd:theme'));
+      await game.waitForFunction(() => !document.documentElement.hasAttribute('data-theme')
+        && document.querySelector('#sd-theme-btn')?.textContent === 'LYS'
+        && getComputedStyle(document.documentElement).colorScheme === 'dark');
+    } finally { await game.close(); }
+  }));
   await test('Antonymer matching mode', () => withPage(390, 'light', async (page, go) => {
     await go('/preview' + antonyms);
     const match = await page.waitForSelector('::-p-text(Find par)', {visible:true, timeout:8000});

@@ -49,7 +49,7 @@ case "$home/" in "$root/"*) echo "Backup home is inside the webroot" >&2; exit 1
 case "$home/" in */public_html/*) echo "Backup home is web-served" >&2; exit 1 ;; esac
 vault="$home/.sjovtdansk-backups"
 mkdir -m 700 -p -- "$vault"
-[ -d "$vault" ] && [ ! -L "$vault" ] && [ -O "$vault" ] && [ "$(stat -c '%a' "$vault")" = 700 ]
+[ -d "$vault" ] && [ ! -L "$vault" ] && [ -O "$vault" ] && [ "$(stat -c '%a' "$vault")" = 700 ] || { echo "Private backup directory is unsafe" >&2; exit 1; }
 slot=$(mktemp -d "$vault/release-$(date -u +%Y%m%dT%H%M%SZ)-XXXXXX")
 trap 'rm -rf -- "$slot"' EXIT
 tar -C "$root" -czf "$slot/webroot.tar.gz" .

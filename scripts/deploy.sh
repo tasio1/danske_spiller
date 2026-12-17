@@ -37,6 +37,30 @@ OLD=$(mktemp)
 RSYNC_FLAGS=(-rltz --checksum --itemize-changes --exclude='.deploy-manifest')
 [ "$DRY_RUN" = "true" ] && RSYNC_FLAGS+=(--dry-run)
 
+# Keep a private rollback copy before the first live write. A dry run never takes a backup.
+if [ "$DRY_RUN" != "true" ]; then
+  echo "== Snapshot and verify current production files"
+  "${SSH[@]}" "bash -s -- $(q "$REMOTE")" <<'BACKUP'
+set -euo pipefail
+umask 077
+root=$(cd -- "$1" && pwd -P)
+home=$(cd -- "$HOME" && pwd -P)
+case "$home/" in "$root/"*) echo "Backup home is inside the webroot" >&2; exit 1 ;; esac
+case "$home/" in */public_html/*) echo "Backup home is web-served" >&2; exit 1 ;; esac
+vault="$home/.sjovtdansk-backups"
+mkdir -m 700 -p -- "$vault"
+[ -d "$vault" ] && [ ! -L "$vault" ] && [ -O "$vault" ] && [ "$(stat -c '%a' "$vault")" = 700 ] || { echo "Private backup directory is unsafe" >&2; exit 1; }
+slot=$(mktemp -d "$vault/release-$(date -u +%Y%m%dT%H%M%SZ)-XXXXXX")
+trap 'rm -rf -- "$slot"' EXIT
+tar -C "$root" -czf "$slot/webroot.tar.gz" .
+gzip -t "$slot/webroot.tar.gz"
+tar -C "$root" --compare --gzip --file "$slot/webroot.tar.gz"
+chmod 600 "$slot/webroot.tar.gz"
+trap - EXIT
+printf 'Verified private rollback archive: %s/webroot.tar.gz\n' "${slot##*/}"
+BACKUP
+fi
+
 echo "== Upload changed files (dry_run=$DRY_RUN)"
 rsync "${RSYNC_FLAGS[@]}" -e "ssh ${SSH_OPTS[*]}" dist/ "$SIMPLY_USER@$SIMPLY_HOST:$REMOTE/"
 

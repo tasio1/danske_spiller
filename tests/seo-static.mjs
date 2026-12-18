@@ -20,6 +20,8 @@ const staticUrls = [...gridHtml.matchAll(/<a class="sd-card card" href="([^"]+)"
 check(arrayUrls.length > 0 && JSON.stringify(arrayUrls) === JSON.stringify(staticUrls),
   `homepage static cards match games array (${staticUrls.length}/${arrayUrls.length})`);
 for (const u of arrayUrls) check(fs.existsSync(path.join(ROOT, decodeURI(u))), `game link exists: ${u}`);
+check(arrayUrls.filter(u => u === "./saetningsmaskinen/index.html").length === 1,
+  "Sætningsmaskinen has exactly one homepage card");
 
 // 2. sitemap <loc> == canonical
 const locs = [...read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);

@@ -63,8 +63,8 @@ async function overflow(page) {
 const antonyms = '/danish-antonyms-game.html';
 try {
   browser = await launch();
-  // This game appears in the sitemap but has no homepage card.
-  const routes = new Set(['/saetningsmaskinen/index.html']);
+  const sentenceMachine = '/saetningsmaskinen/index.html';
+  const routes = new Set();
   for (const prefix of ['', '/preview']) {
     await test('Homepage links ' + (prefix || '/'), () => withPage(390, 'light', async (page, go) => {
       await go(prefix + '/index.html');
@@ -80,6 +80,26 @@ try {
     }));
   }
   for (const width of [390, 1440]) {
+    for (const jsEnabled of [true, false]) {
+      await test(width + 'px Sætningsmaskinen homepage click (JavaScript ' + (jsEnabled ? 'on' : 'off') + ')', () =>
+        withPage(width, 'light', async (page, go) => {
+          await page.setJavaScriptEnabled(jsEnabled);
+          await go('/preview/');
+          await overflow(page);
+          const card = '#games a.sd-card[href="./saetningsmaskinen/index.html"]';
+          await page.waitForSelector(card, { visible: true });
+          assert.equal((await page.$$(card)).length, 1, 'Expected one Sætningsmaskinen card');
+          assert.equal(await page.$eval(card + ' h3', el => el.textContent.trim()), 'Sætningsmaskinen');
+          await page.$eval(card, el => el.scrollIntoView({ block: 'center', behavior: 'instant' }));
+          const [response] = await Promise.all([
+            page.waitForNavigation({ waitUntil: 'load', timeout: 15000 }),
+            page.click(card + ' h3')
+          ]);
+          assert.equal(response.status(), 200);
+          assert.equal(new URL(page.url()).pathname, '/preview' + sentenceMachine);
+          assert.match(await page.$eval('h1.title', el => el.textContent.trim()), /Sætningsmaskinen/);
+        }));
+    }
     for (const route of routes) {
       for (const prefix of ['', '/preview']) {
         await test(width + 'px ' + prefix + route, () => withPage(width, 'light', async (page, go) => {

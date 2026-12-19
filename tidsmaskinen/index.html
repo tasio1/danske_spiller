@@ -122,7 +122,7 @@
   .tl-axis.ongoing .tl-seg.on{border-color:var(--t-ongoing);background:var(--t-ongoing)}
   .tl-seg.sweep{position:relative;overflow:hidden}
   .tl-seg.sweep::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.65),transparent);transform:translateX(-100%);animation:tl-sweep .6s ease forwards}
-  .tl-caption{margin:.4em 0 0;font-size:.85rem;color:var(--muted);min-height:1.3em}
+  .tl-caption{margin:.4em 0 0;font-size:.95rem;color:var(--muted);min-height:1.4em}
   @keyframes tl-sweep{to{transform:translateX(100%)}}
   @keyframes tl-pop{0%{transform:scale(.9);opacity:.3}100%{transform:scale(1);opacity:1}}
 
@@ -874,6 +874,19 @@
     el.summary.classList.toggle('hidden', which !== 'summary');
   }
 
+  // Default focus() scrolls the focused control into view, which on a new item can push the
+  // timeline above the viewport, hidden behind the sticky top nav (position:sticky, --sd-bar-h)
+  // at narrow widths. Scroll the item card just below the bar first, then focus without rescrolling.
+  function focusItemStart(btn){
+    if (!btn) return;
+    try {
+      var barH = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--sd-bar-h')) || 0;
+      var rect = el.play.getBoundingClientRect();
+      window.scrollTo(0, Math.max(0, window.scrollY + rect.top - barH));
+    } catch (e) {}
+    btn.focus({ preventScroll: true });
+  }
+
   // ---- timer (Med tid) ----
   var advanceTimer = null, activeKeyHandler = null, timerId = null, deadline = 0, onExpire = null;
   function stopTimer(){
@@ -1047,6 +1060,11 @@
         blank.setAttribute('aria-label', 'tomt felt');
         sent.appendChild(blank);
       }
+    });
+    // mode 6 (conditional) has 2 sequential blanks; number them so it's clear which slot is which
+    if (blanks.length > 1) blanks.forEach(function(b, i){
+      b.setAttribute('data-n', String(i + 1));
+      b.setAttribute('aria-label', 'tomt felt ' + (i + 1) + ' af ' + blanks.length);
     });
     target.appendChild(sent);
     var promptText = ((item.context || '') + ' ' + String(item.sentence).replace(/_{2,}/g, '…')).trim();
@@ -1296,7 +1314,7 @@
         conclude('timeout');
       });
       var firstTile = bank.querySelector('.tile');
-      if (firstTile) firstTile.focus();
+      focusItemStart(firstTile);
     }
 
     setKeyHandler(function(e){
@@ -1316,7 +1334,7 @@
       fillBlank(P.display, false);
       conclude('timeout');
     });
-    if (buttons[0]) buttons[0].focus();
+    focusItemStart(buttons[0]);
   }
 
   // ---- slots renderer (mode 6): one option group per blank, answered in sequence ----
@@ -1366,7 +1384,7 @@
         var k = parseInt(e.key, 10);
         if (k >= 1 && k <= buttons.length){ e.preventDefault(); choose(buttons[k - 1]); }
       });
-      if (buttons[0]) buttons[0].focus();
+      focusItemStart(buttons[0]);
     }
     function choose(btn){
       if (answered) return;

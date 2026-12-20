@@ -19,7 +19,8 @@
     "tal-og-tid",
     "laeseforstaaelse",
     "saetningsmaskinen",
-    "shared"
+    "shared",
+    "kort-og-vej"
   ],
   "artifacts": [
     {
@@ -475,6 +476,16 @@
         {
           "game": "tidsmaskinen",
           "id": "m8-rules"
+        }
+      ]
+    },
+    {
+      "path": "kort-og-vej/data.js",
+      "sha256": "e0f89c207093cd5f93b99024853bc027ce92117e46c05438c4bfb1fb481f438a",
+      "fragments": [
+        {
+          "game": "kort-og-vej",
+          "id": "dataset"
         }
       ]
     }

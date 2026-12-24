@@ -20,7 +20,13 @@
     "laeseforstaaelse",
     "saetningsmaskinen",
     "shared",
-    "kort-og-vej"
+    "kort-og-vej",
+    "sammensatte-ord",
+    "beskedjagten",
+    "faste-makkerpar",
+    "butikslisten",
+    "vaelg-et-svar",
+    "nutids-r-vaerksted"
   ],
   "artifacts": [
     {
@@ -485,6 +491,66 @@
       "fragments": [
         {
           "game": "kort-og-vej",
+          "id": "dataset"
+        }
+      ]
+    },
+    {
+      "path": "sammensatte-ord/data.js",
+      "sha256": "fc4fb523eb9cae24a8dc6a928ff01cc714c351ac0a763da907ec1f37c08bf8e7",
+      "fragments": [
+        {
+          "game": "sammensatte-ord",
+          "id": "dataset"
+        }
+      ]
+    },
+    {
+      "path": "beskedjagten/data.js",
+      "sha256": "a4aacd4ca938d5e0b7b4b3aa7371281b08836088693bd33922a5ef5c83d9f87a",
+      "fragments": [
+        {
+          "game": "beskedjagten",
+          "id": "dataset"
+        }
+      ]
+    },
+    {
+      "path": "faste-makkerpar/data.js",
+      "sha256": "840b34e361d435366ed133c177ba9f65235cd0b9dc3bd56c12853d275173baf2",
+      "fragments": [
+        {
+          "game": "faste-makkerpar",
+          "id": "dataset"
+        }
+      ]
+    },
+    {
+      "path": "butikslisten/data.js",
+      "sha256": "69c677368250bf73be90aef68820b8fdb92f8a980a457a545622a72aac29b0f3",
+      "fragments": [
+        {
+          "game": "butikslisten",
+          "id": "dataset"
+        }
+      ]
+    },
+    {
+      "path": "vaelg-et-svar/data.js",
+      "sha256": "b60fcb7d36d00e11a078cc6f409e4bdd3d62d0694d876b97248a74ab583a1cc8",
+      "fragments": [
+        {
+          "game": "vaelg-et-svar",
+          "id": "dataset"
+        }
+      ]
+    },
+    {
+      "path": "nutids-r-vaerksted/data.js",
+      "sha256": "f836238933b9f5aefaf3b5c0d1bd8d30e501ef75384e223ff0248a945c593d34",
+      "fragments": [
+        {
+          "game": "nutids-r-vaerksted",
           "id": "dataset"
         }
       ]

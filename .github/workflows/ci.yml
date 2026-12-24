@@ -36,6 +36,8 @@ jobs:
           node tests/seo-static.mjs
           node tests/blog-static.mjs
           node tests/pronomen-data-guard.mjs
+          node tests/sammensatte-ord-data.mjs
+          node tests/beskedjagten-data.mjs
       - name: Build and verify the release artifact
         run: |
           scripts/build-dist.sh
@@ -76,6 +78,18 @@ jobs:
           name: site-${{ github.sha }}
       - name: Test the actual release files
         run: CHROME_PATH="$(command -v google-chrome)" node tests/release-browser.mjs
+      - name: Test six newly integrated games on the same release artifact
+        run: |
+          export CHROME_PATH="$(command -v google-chrome)"
+          OW_SITE_ROOT=dist node tests/sammensatte-ord-browser.mjs
+          BJ_SITE_ROOT=dist node tests/beskedjagten-browser.mjs
+          node tests/butikslisten.mjs
+          node tests/faste-makkerpar.mjs
+          node tests/vaelg-et-svar.mjs
+          node tests/nutids-r.mjs
+          node tests/faste-makkerpar-theme.mjs
+          node tests/vaelg-theme.mjs
+          node tests/nutids-theme.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:

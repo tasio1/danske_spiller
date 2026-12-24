@@ -78,5 +78,14 @@ for (const u of arrayUrls) {
   for (const l of links) check(fs.existsSync(path.resolve(path.dirname(path.join(ROOT, rel)), l)), `"Øv videre" link resolves: ${rel} -> ${l}`);
 }
 
+// Production release: each listed game is indexable and discoverable, and catalogue links are unique.
+check(new Set(locs).size===locs.length,'sitemap URLs unique');
+check(new Set(arrayUrls).size===arrayUrls.length,'homepage game routes unique');
+const navRoutes=[...read('shared/sjovt.js').match(/var NAV_GAMES = \[[\s\S]*?\n  \];/)[0].matchAll(/u: "([^"]+)"/g)].map(m=>m[1]);
+check(new Set(navRoutes).size===navRoutes.length,'drawer destinations unique');
+check(navRoutes.length===arrayUrls.length && arrayUrls.every(u=>navRoutes.includes(u.replace(/^\.\//,''))),'drawer contains every home game');
+for(const u of arrayUrls){const rel=u.replace(/^\.\//,'');const html=read(rel);check(locs.includes(SITE+rel),'indexed catalog game: '+rel);check(!/<meta\b[^>]*name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(html),'production game permits indexing: '+rel);}
+const newRoutes=['sammensatte-ord','beskedjagten','faste-makkerpar','butikslisten','vaelg-et-svar','nutids-r-vaerksted'];
+const titles=new Set(),descs=new Set();for(const slug of newRoutes){const rel=slug+'/index.html',html=read(rel);const title=html.match(/<title>([^<]+)<\/title>/)?.[1];const desc=html.match(/<meta name="description" content="([^"]+)"/)?.[1];check(title&&desc&&!titles.has(title)&&!descs.has(desc),'distinct title and description: '+slug);titles.add(title);descs.add(desc);check((html.match(/<h1\b/g)||[]).length===1,'one H1: '+slug);check(html.includes('property="og:locale" content="da_DK"'),'Danish share locale: '+slug);check(read('en/index.html').includes('../'+rel),'English catalogue link: '+slug);check(read('llms.txt').includes(SITE+rel),'llms catalogue link: '+slug);}
 console.log(fails ? `\n${fails} failed` : '\nall passed');
 process.exit(fails ? 1 : 0);

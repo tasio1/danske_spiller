@@ -85,6 +85,30 @@ const navRoutes=[...read('shared/sjovt.js').match(/var NAV_GAMES = \[[\s\S]*?\n 
 check(new Set(navRoutes).size===navRoutes.length,'drawer destinations unique');
 check(navRoutes.length===arrayUrls.length && arrayUrls.every(u=>navRoutes.includes(u.replace(/^\.\//,''))),'drawer contains every home game');
 for(const u of arrayUrls){const rel=u.replace(/^\.\//,'');const html=read(rel);check(locs.includes(SITE+rel),'indexed catalog game: '+rel);check(!/<meta\b[^>]*name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(html),'production game permits indexing: '+rel);}
+// Whole-site SEO quality: all indexed URLs, including guides and English pages.
+const allTitles = new Map(), allDescriptions = new Map();
+const normalizeSeoText = s => s.normalize('NFC').replace(/\s+/g,' ').trim().toLowerCase();
+for (const loc of locs) {
+  const rel = loc.slice(SITE.length) || 'index.html';
+  if (!fs.existsSync(path.join(ROOT, rel))) continue;
+  const html = read(rel);
+  const title = [...html.matchAll(/<title\b[^>]*>([\s\S]*?)<\/title>/gi)];
+  const desc = [...html.matchAll(/<meta\s+name="description"\s+content="([^"]*)"[^>]*>/gi)];
+  const h1 = [...html.matchAll(/<h1\b/gi)];
+  const lang = html.match(/<html\b[^>]*lang="([^"]*)"/i)?.[1];
+  const ogLocale = html.match(/<meta\s+property="og:locale"\s+content="([^"]*)"/i)?.[1];
+  const expectedLocale = /^(?:en\/|blog\/)/.test(rel) ? ['en','en_GB'] : ['da','da_DK'];
+  for (const [label,matches,seen] of [['title',title,allTitles],['description',desc,allDescriptions]]) {
+    const value = matches.length === 1 ? normalizeSeoText(matches[0][1]) : '';
+    check(Boolean(value) && !seen.has(value), 'unique nonempty '+label+': '+rel+(seen.has(value)?' (duplicate of '+seen.get(value)+')':''));
+    if (value) seen.set(value,rel);
+  }
+  check(h1.length === 1, 'one H1: '+rel);
+  check(lang === expectedLocale[0] && ogLocale === expectedLocale[1], 'consistent language and share locale: '+rel);
+  check((html.match(/<link\s+rel="canonical"\s+href="[^"]+"/gi)||[]).length===1, 'one canonical: '+rel);
+  check(!/<meta\b[^>]*name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(html), 'sitemap page permits indexing: '+rel);
+}
+
 const newRoutes=['sammensatte-ord','beskedjagten','faste-makkerpar','butikslisten','vaelg-et-svar','nutids-r-vaerksted'];
 const titles=new Set(),descs=new Set();for(const slug of newRoutes){const rel=slug+'/index.html',html=read(rel);const title=html.match(/<title>([^<]+)<\/title>/)?.[1];const desc=html.match(/<meta name="description" content="([^"]+)"/)?.[1];check(title&&desc&&!titles.has(title)&&!descs.has(desc),'distinct title and description: '+slug);titles.add(title);descs.add(desc);check((html.match(/<h1\b/g)||[]).length===1,'one H1: '+slug);check(html.includes('property="og:locale" content="da_DK"'),'Danish share locale: '+slug);check(read('en/index.html').includes('../'+rel),'English catalogue link: '+slug);check(read('llms.txt').includes(SITE+rel),'llms catalogue link: '+slug);}
 console.log(fails ? `\n${fails} failed` : '\nall passed');

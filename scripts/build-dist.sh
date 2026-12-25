@@ -8,7 +8,7 @@ cd "$(dirname "$0")/.."
 DIRS=(
   "boejningsvaerkstedet" "danish_flashcards" "danske-phraser" "en-og-et" "forbindenor"
   "konjunktioner" "laeseforstaaelse" "ordstilling-detektiv" "pronomenmysteriet" "saetningsmaskinen"
-  "shared" "kort-og-vej" "sammensatte-ord" "beskedjagten" "faste-makkerpar" "butikslisten" "vaelg-et-svar" "nutids-r-vaerksted" "tal-og-tid" "tidsmaskinen" "blog" "en"
+  "shared" "kort-og-vej" "sammensatte-ord" "beskedjagten" "faste-makkerpar" "butikslisten" "vaelg-et-svar" "nutids-r-vaerksted" "falske-venner" "tal-og-tid" "tidsmaskinen" "blog" "en"
 )
 
 rm -rf dist dist.manifest
@@ -28,7 +28,7 @@ done
 # Import reviewed game content into an ephemeral SQLite catalog, then materialize
 # it back into the static artifact. Raw source remains playable on legacy Pages.
 python3 scripts/game-content-db.py --manifest db/game-content/manifest.json \
-  --seed db/game-content/seed.json --dist dist --materialized-input --expect-games 24
+  --seed db/game-content/seed.json --dist dist --materialized-input --expect-games 25
 
 [ -f dist/index.html ] || { echo "ERROR: dist/index.html missing" >&2; exit 1; }
 # dist/.htaccess (server redirects) is the only dotfile allowed.

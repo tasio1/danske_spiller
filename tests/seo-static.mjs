@@ -19,6 +19,22 @@ const gridHtml = home.match(/<div class="grid" id="games">([\s\S]*?)\n      <\/d
 const staticUrls = [...gridHtml.matchAll(/<a class="sd-card card" href="([^"]+)"/g)].map(m => m[1]);
 check(arrayUrls.length > 0 && JSON.stringify(arrayUrls) === JSON.stringify(staticUrls),
   `homepage static cards match games array (${staticUrls.length}/${arrayUrls.length})`);
+// CEFR ordering is by minimum starting level, then upper range (no invented levels).
+const CEFR = ['A1','A2','B1','B2','C1','C2'];
+const cefrRank = v => {
+  const match = /^([ABC][12])(?:[-\u2013]([ABC][12]))?$/.exec(v);
+  if (!match) return -1;
+  const lo = CEFR.indexOf(match[1]), hi = CEFR.indexOf(match[2] || match[1]);
+  return hi < lo ? -1 : lo * 10 + hi;
+};
+const dynamicLevels = [...home.match(/const games = \[[\s\S]*?\n\];/)[0].matchAll(/level: "([^"]+)"/g)].map(m=>m[1]);
+const staticLevels = [...gridHtml.matchAll(/<a class="sd-card card"[^>]*>[^\n]*?<span class="sd-badge">([ABC][12](?:[-\u2013][ABC][12])?)<\/span>/g)].map(m=>m[1]);
+const dynamicRanks = dynamicLevels.map(cefrRank);
+check(dynamicRanks.length === arrayUrls.length && dynamicRanks.every((v,i)=>v>=0 && (!i||v>=dynamicRanks[i-1])), 'dashboard game cards ascending CEFR');
+check(JSON.stringify(dynamicRanks)===JSON.stringify(staticLevels.map(cefrRank)), 'static and dynamic CEFR labels agree');
+const englishGameSection = read('en/index.html').match(/The games<\/h2>\s*<ul class="post-list">([\s\S]*?)<\/ul>/);
+const englishUrls = [...(englishGameSection?.[1]||'').matchAll(/href="\.\.\/([^"]+)"/g)].map(m=>'./'+m[1]);
+check(JSON.stringify(englishUrls)===JSON.stringify(arrayUrls),'English game catalogue follows dashboard order');
 for (const u of arrayUrls) check(fs.existsSync(path.join(ROOT, decodeURI(u))), `game link exists: ${u}`);
 check(arrayUrls.filter(u => u === "./saetningsmaskinen/index.html").length === 1,
   "Sætningsmaskinen has exactly one homepage card");

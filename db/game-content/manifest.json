@@ -26,7 +26,8 @@
     "faste-makkerpar",
     "butikslisten",
     "vaelg-et-svar",
-    "nutids-r-vaerksted"
+    "nutids-r-vaerksted",
+    "falske-venner"
   ],
   "artifacts": [
     {
@@ -551,6 +552,16 @@
       "fragments": [
         {
           "game": "nutids-r-vaerksted",
+          "id": "dataset"
+        }
+      ]
+    },
+    {
+      "path": "falske-venner/data.js",
+      "sha256": "21f3bb61d0cdd7b69fe2f2665eed4b90402028f98742e2a83953d15cc27af94f",
+      "fragments": [
+        {
+          "game": "falske-venner",
           "id": "dataset"
         }
       ]

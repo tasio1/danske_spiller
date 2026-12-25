@@ -86,6 +86,17 @@ try {
           await page.setJavaScriptEnabled(jsEnabled);
           await go('/preview/');
           await overflow(page);
+          const catalogue = await page.$$eval('#games a.sd-card',cards=>cards.map(a=>({href:a.getAttribute('href'),level:(a.querySelector('.lvl')||a.querySelector('.tags .sd-badge:last-child')).textContent.trim()})));
+          const rank=level=>{const m=level.match(/^([ABC][12])(?:[-\u2013]([ABC][12]))?$/);assert.ok(m,level);return ['A1','A2','B1','B2','C1','C2'].indexOf(m[1])*10+['A1','A2','B1','B2','C1','C2'].indexOf(m[2]||m[1]);};
+          const ranks=catalogue.map(x=>rank(x.level));
+          assert.ok(ranks.every((v,i)=>!i||v>=ranks[i-1]),'Dashboard is not in ascending CEFR order');
+          if(jsEnabled) {
+            await page.type('#search','dansk');
+            const filtered=await page.$$eval('#games a.sd-card',cs=>cs.map(a=>a.getAttribute('href')));
+            assert.ok(filtered.length>0&&filtered.every((v,i)=>!i||catalogue.findIndex(x=>x.href===v)>catalogue.findIndex(x=>x.href===filtered[i-1])),'Search results changed CEFR order');
+            await page.$eval('#search',e=>{e.value='';e.dispatchEvent(new Event('input',{bubbles:true}));});
+            assert.equal((await page.$$('#games a.sd-card')).length,catalogue.length);
+          }
           const card = '#games a.sd-card[href="./saetningsmaskinen/index.html"]';
           await page.waitForSelector(card, { visible: true });
           assert.equal((await page.$$(card)).length, 1, 'Expected one Sætningsmaskinen card');

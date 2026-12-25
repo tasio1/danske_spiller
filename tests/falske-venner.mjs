@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {pathToFileURL} from 'node:url';
 import {resolve} from 'node:path';
 import puppeteer from 'puppeteer-core';
-const fixtures=[['food','child','bath','married','garden','cheek'],['ball','clean','manager','factory','permanent','species'],['food','child','bath','garden','clean','fixed']];
+const fixtures=[['food','child','bath','married','garden','cheek'],['ball','clean','manager','factory','permanent','species'],['food','child','bath or shower','garden','clean','fixed']];
 const targets=[['mad','barn','bad','gift','have','kind'],['bold','rent','chef','fabrik','fast','art'],['mad','barn','bad','have','rent','fast']];
 const traps=[['mad (angry)','barn (farm building)','bad (not good)','gift (present)','have (own)','kind (nice)'],['bold (daring)','rent (payment)','chef (cook)','fabric (cloth)','fast (quick)','art (creative work)'],['mad (angry)','barn (farm building)','bad (not good)','have (own)','rent (payment)','fast (quick)']];
 const selectors=i=>`#choices button:nth-child(${i+1})`;
@@ -43,11 +43,12 @@ try {
         } else if(m===0&&i===1&&mode===0){await p.focus(selectors(target));await p.keyboard.press('Enter');}
         else {if(width===360)await p.tap(selectors(target));else await p.click(selectors(target));}
         const feedback=await get(p,'#feedback');
-        assert.ok(feedback.startsWith(mode===0?'Rigtigt!':'Ikke helt.'));
+        assert.ok(feedback.startsWith(mode===0?'Korrekt.':'Ikke helt.'));
         assert.ok(feedback.includes('Betydning her: '+expected));assert.ok(feedback.includes('Engelsk fælde: '+trap));
         assert.equal(await p.evaluate(()=>document.activeElement.id),'next');
         await p.$eval(selectors((target+1)%3),b=>b.click());assert.equal(await get(p,'#feedback'),feedback);
         assert.equal(await p.$eval('#feedback',e=>e.getAttribute('aria-live')),'polite');
+        assert.equal(await p.$eval('#next',e=>e.getAttribute('aria-describedby')),'feedback');
         assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
         await p.click('#next');total++;
       }

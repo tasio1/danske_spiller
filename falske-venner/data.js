@@ -61,7 +61,7 @@ window.FV_DATA = {
           "correct": "garden",
           "trap": "have (own)",
           "wrong": "garage",
-          "explanation": "En have er et område med planter. Engelsk have bruges fx om at eje eller have noget."
+          "explanation": "En have er et område med planter. Det engelske udsagnsord have kan betyde at eje noget."
         },
         {
           "id": "h6",
@@ -95,7 +95,7 @@ window.FV_DATA = {
         {
           "id": "a2",
           "lemma": "ren",
-          "setting": "I køkkenet",
+          "setting": "Efter rengøring",
           "before": "Jeg har lige vasket gulvet. Nu er det ",
           "target": "rent",
           "after": ".",
@@ -161,13 +161,13 @@ window.FV_DATA = {
           "id": "g1",
           "lemma": "mad",
           "setting": "I supermarkedet",
-          "before": "De køber ",
+          "before": "Vi har købt ",
           "target": "mad",
-          "after": " til hele familien: brød, ost og grøntsager.",
+          "after": " til turen; det ligger i køletasken.",
           "correct": "food",
           "trap": "mad (angry)",
           "wrong": "medicine",
-          "explanation": "Brød, ost og grøntsager er mad. Engelsk mad kan betyde vred."
+          "explanation": "Her handler mad om noget, man spiser på turen. Engelsk mad kan betyde vred."
         },
         {
           "id": "g2",
@@ -184,14 +184,14 @@ window.FV_DATA = {
         {
           "id": "g3",
           "lemma": "bad",
-          "setting": "I lejligheden",
-          "before": "Jeg fylder badekarret med vand, for jeg vil tage et ",
+          "setting": "Efter træning",
+          "before": "Efter løbeturen tager jeg et ",
           "target": "bad",
-          "after": ".",
-          "correct": "bath",
+          "after": " i omklædningsrummet.",
+          "correct": "bath or shower",
           "trap": "bad (not good)",
           "wrong": "nap",
-          "explanation": "Badekarret viser, at bad betyder bath. Engelsk bad betyder dårlig."
+          "explanation": "Her betyder et bad, at man vasker kroppen efter sport. Engelsk bad betyder dårlig."
         },
         {
           "id": "g4",
@@ -209,9 +209,9 @@ window.FV_DATA = {
           "id": "g5",
           "lemma": "ren",
           "setting": "På hospitalet",
-          "before": "Sygeplejersken lægger et ",
+          "before": "En gæst får et ",
           "target": "rent",
-          "after": " håndklæde på bordet, ikke et snavset.",
+          "after": " håndklæde på hotellet.",
           "correct": "clean",
           "trap": "rent (payment)",
           "wrong": "dirty",

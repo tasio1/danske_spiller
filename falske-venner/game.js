@@ -54,7 +54,7 @@
         const gloss=el('span',q.correct);gloss.lang='en';meaning.append(gloss);
         const trap=el('p','Engelsk fælde: ');
         const falseFriend=el('span',q.trap);falseFriend.lang='en';trap.append(falseFriend);
-        by('feedback').replaceChildren(el('p',item.correct?'Rigtigt!':'Ikke helt.'),meaning,trap,el('p',q.explanation));
+        by('feedback').replaceChildren(el('p',item.correct?'Korrekt.':'Ikke helt.'),meaning,trap,el('p',q.explanation));
         by('next').hidden=false;by('next').focus();
       });
       b.lang='en'; return b;

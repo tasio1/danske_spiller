@@ -558,7 +558,7 @@
     },
     {
       "path": "falske-venner/data.js",
-      "sha256": "21f3bb61d0cdd7b69fe2f2665eed4b90402028f98742e2a83953d15cc27af94f",
+      "sha256": "dc9519e141abedd456b451baf71dcdebaff873b56261775c50bfcb06d9832473",
       "fragments": [
         {
           "game": "falske-venner",

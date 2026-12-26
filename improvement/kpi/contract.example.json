@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "contractVersion": "example-7",
+  "synthetic": true,
+  "notice": "SYNTHETIC EXAMPLE. Every name and number here is invented. It is not a project policy.",
+  "optimization": {
+    "minRelativeImprovement": 0.3,
+    "minAbsoluteGain": 7,
+    "maxNonTargetRegression": 0.12,
+    "minRepeats": 4,
+    "guardedKinds": ["latency", "size"],
+    "budgetRequiredKinds": ["latency", "size"]
+  },
+  "defects": { "severities": ["S1", "S2", "S3"], "blocking": ["S1"] },
+  "metrics": [
+    { "id": "example.zero-defects", "title": "Example: no blocking defects", "kind": "defects", "critical": true, "hardGate": true, "release": true, "naAllowed": false },
+    { "id": "example.all-tests", "title": "Example: mandatory tests", "kind": "tests", "critical": true, "hardGate": true, "release": true, "naAllowed": false },
+    { "id": "example.gate.a", "title": "Example gate A", "kind": "ratio", "critical": true, "hardGate": true, "release": true, "naAllowed": false },
+    { "id": "example.gate.b", "title": "Example gate B", "kind": "ratio", "critical": true, "hardGate": true, "release": true, "naAllowed": false },
+    { "id": "example.gate.c", "title": "Example gate C", "kind": "ratio", "critical": true, "hardGate": true, "release": true, "naAllowed": false },
+    { "id": "example.gate.optional", "title": "Example gate that may not apply", "kind": "ratio", "critical": true, "hardGate": true, "release": true, "naAllowed": true },
+    { "id": "example.ratio.critical-a", "title": "Example critical ratio A", "kind": "ratio", "critical": true, "release": true, "naAllowed": true },
+    { "id": "example.ratio.critical-b", "title": "Example critical ratio B", "kind": "ratio", "critical": true, "release": true, "naAllowed": true },
+    { "id": "example.ratio.floor", "title": "Example ratio with a sample floor", "kind": "ratio", "minDenominator": 12, "critical": false, "release": true, "naAllowed": true },
+    { "id": "example.units.required", "title": "Example required units", "kind": "units", "requiredUnits": ["alpha", "beta", "gamma"], "critical": false, "release": true, "naAllowed": true },
+    { "id": "example.units.per-item", "title": "Example per-item checks", "kind": "units", "unitDenominator": 3, "critical": false, "release": true, "naAllowed": true },
+    { "id": "example.median", "title": "Example median", "kind": "aggregate", "stat": "median", "op": "lte", "target": 700, "minSamples": 5, "critical": false, "release": true, "naAllowed": true },
+    { "id": "example.percentile", "title": "Example percentile", "kind": "aggregate", "stat": "percentile", "percentile": 80, "op": "lte", "target": 340, "minSamples": 10, "critical": false, "release": true, "naAllowed": true },
+    { "id": "example.worst-high", "title": "Example maximum", "kind": "aggregate", "stat": "max", "op": "lte", "target": 13, "minSamples": 2, "critical": false, "release": true, "naAllowed": true },
+    { "id": "example.worst-low", "title": "Example minimum", "kind": "aggregate", "stat": "min", "op": "gte", "target": 17, "minSamples": 2, "critical": false, "release": true, "naAllowed": true },
+    { "id": "example.study", "title": "Example study outcome", "kind": "study", "critical": false, "release": false, "naAllowed": true },
+    { "id": "example.search", "title": "Example search outcome", "kind": "seo", "seo": { "windowDays": 14, "country": "XXX", "searchType": "example", "minBaselineImpressions": 400, "minImpressionGrowth": 0.6, "minClickGrowth": 0.45, "minCtr": 0.07 }, "critical": false, "release": false, "naAllowed": true },
+    { "id": "example.flow", "title": "Example cycle outcome", "kind": "cycle", "cycle": { "weeks": 3, "minCards": 7, "minReduction": 0.35 }, "critical": false, "release": false, "naAllowed": true }
+  ]
+}

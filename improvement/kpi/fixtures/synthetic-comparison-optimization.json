@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "contractVersion": "example-7",
+  "contractSha256": "a91de3381c1b9810e0cecf53afb783e28b7385d6286016a89024f5d0ef400753",
+  "synthetic": true,
+  "comparisonId": "SYNTHETIC-optimization",
+  "championCommit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "candidateCommit": "cccccccccccccccccccccccccccccccccccccccc",
+  "corpusSha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+  "scope": { "type": "targeted", "metricIds": ["example.ratio.critical-a"] },
+  "testInventory": {
+    "declaredDate": "2030-01-02",
+    "declaredBy": "synthetic-test-lead",
+    "mandatoryIds": ["synthetic-smoke", "synthetic-case-1"]
+  },
+  "hypothesis": "Synthetic: the candidate is faster by the declared margin.",
+  "lane": "optimization",
+  "optimization": {
+    "declaredDate": "2030-01-02",
+    "declaredBy": "synthetic-owner",
+    "targetId": "example-latency",
+    "minRelativeImprovement": 0.3,
+    "nonTargetIds": ["example-size"]
+  }
+}

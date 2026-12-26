@@ -46,6 +46,7 @@ jobs:
           node tests/explainer-localization-static.mjs
           node tests/locale-conjunction-static.mjs
           node tests/locale-magic-verbs-static.mjs
+          node --test tests/kpi.test.mjs
       - name: Build and verify the release artifact
         run: |
           scripts/build-dist.sh

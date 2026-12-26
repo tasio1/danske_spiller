@@ -90,6 +90,8 @@ jobs:
         run: CHROME_PATH="$(command -v google-chrome)" node tests/learner-blog-browser.mjs
       - name: Verify the four public learner guides on the actual release
         run: CHROME_PATH="$(command -v google-chrome)" node tests/learner-wiki-browser.mjs
+      - name: Verify the compact En/Et exercise on the actual release
+        run: CHROME_PATH="$(command -v google-chrome)" node tests/enet-compact-browser.mjs
       - name: Test six newly integrated games on the same release artifact
         run: |
           export CHROME_PATH="$(command -v google-chrome)"

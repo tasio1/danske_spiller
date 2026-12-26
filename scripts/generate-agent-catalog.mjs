@@ -86,6 +86,12 @@ const wikiRoute=l=>(l==='da'?'wiki/':l+'/wiki/')+'index.html';
 const blogRoute=l=>(l==='en'?'blog/':l+'/blog/')+'index.html';
 const guides=['en/en-or-et/index.html','en/danish-word-order/index.html','en/danish-prepositions/index.html','en/danish-verb-tenses/index.html','en/danish-pronouns/index.html'];
 const oldPosts=['blog/danish-inversion/index.html','blog/og-fordi-derfor/index.html','blog/ikke-in-subordinate-clauses/index.html','blog/sin-or-hans/index.html','blog/har-or-er-perfect/index.html'];
+const ARTICLE_TOPICS=['asking-directions','conversation-help','danish-compound-words','danish-english-false-friends','danish-inversion','danish-present-tense-r','danish-reading-comprehension','danish-shopping','danish-text-messages','danish-word-combinations','har-or-er-perfect','ikke-in-subordinate-clauses','og-fordi-derfor','sin-or-hans','telling-the-time'];
+// The only article that practises two games, and so is listed under both.
+const TWO_GAME_TOPIC='og-fordi-derfor';
+const TWO_GAME_URLS=[SITE+'forbindenor/Forbindenor.html',SITE+'konjunktioner/konjunktioner.html'];
+const TWO_GAME_IDS=['forbindeord','konjunktion-crush'];
+const TWO_GAME_ARTICLES=LANGS.map(l=>SITE+(l==='en'?'':l+'/')+'blog/'+TWO_GAME_TOPIC+'/index.html');
 const exactKeys=(obj,keys,label)=>{assert.ok(obj&&typeof obj==='object'&&!Array.isArray(obj),label);assert.deepEqual(Object.keys(obj).sort(),[...keys].sort(),label+' fields');};
 function cleanText(s){
   assert.equal(typeof s,'string');
@@ -207,7 +213,7 @@ function parseWiki(read,rel,locs,games){
 function describe(read,rel,locs,gameUrls){
   const p=pageInfo(read,rel,locs);
   const desc=p.html.match(/<meta name="description" content="([^"]+)"/)?.[1];
-  const cta=p.html.match(/<div class="cta">([\s\S]*?)<\/div>/);assert.ok(cta,'missing guide CTA '+rel);
+  const cta=p.html.match(/<div class="(?:learner-)?cta">([\s\S]*?)<\/div>/);assert.ok(cta,'missing guide CTA '+rel);
   const targets=[...cta[1].matchAll(/<a\b[^>]*href="([^"]+)"/g)].map(m=>hrefToCanonical(m[1],p.url,locs));
   assert.ok(targets.length&&targets.every(u=>gameUrls.has(u)),'guide CTA must link actual games: '+rel);
   return {url:p.url,title:p.title,description:cleanText(desc),gameUrls:targets};
@@ -253,22 +259,31 @@ export function generate(root=ROOT, overrides={}){
   // Only article metadata and the game CTA; never extract the answer section.
   for(const url of locs){
     const rel=pathForUrl(url,locs);
-    if(!/^(?:da\/|uk\/|pl\/)?blog\/[^/]+\/index\.html$/.test(rel)||oldPosts.includes(rel))continue;
+    if(!/^(?:da\/|uk\/|pl\/)?blog\/[^/]+\/index\.html$/.test(rel))continue;
     const p=pageInfo(read,rel,locs);
     const slug=rel.match(/blog\/([^/]+)\/index\.html$/)[1];
     const cta=p.html.match(/<div class="learner-cta">([\s\S]*?)<\/div>/);
     assert.ok(cta,'missing learner game CTA '+rel);
     const anchors=[...cta[1].matchAll(/<a href="([^"]+)" data-blog-locale="([^"]+)"/g)];
-    assert.equal(anchors.length,1,'one learner CTA '+rel);assert.equal(anchors[0][2],p.lang);
-    const gameUrl=hrefToCanonical(anchors[0][1],p.url,locs);assert.ok(infoByUrl.has(gameUrl));
-    (articles[slug]??=[]).push({...p,gameUrl});count++;
+    const expectedLinks=slug===TWO_GAME_TOPIC?2:1;
+    assert.equal(anchors.length,expectedLinks,'learner CTA link count '+rel);
+    assert.equal([...cta[1].matchAll(/<a\b/gi)].length,expectedLinks,'unexpected learner CTA link '+rel);
+    const gameUrls=anchors.map(a=>{
+      assert.equal(a[2],p.lang,'learner CTA locale '+rel);
+      const gameUrl=hrefToCanonical(a[1],p.url,locs);assert.ok(infoByUrl.has(gameUrl),'learner CTA must link an actual game: '+rel);
+      return gameUrl;
+    }).sort();
+    if(slug===TWO_GAME_TOPIC)assert.deepEqual(gameUrls,TWO_GAME_URLS,'conjunction article games '+rel);
+    (articles[slug]??=[]).push({...p,gameUrls});count++;
   }
-  assert.ok(count>=40&&count===4*Object.keys(articles).length,'complete four-language learner articles, at least the 40 released baseline');
+  assert.ok(ARTICLE_TOPICS.every(slug=>Object.hasOwn(articles,slug)),'missing baseline learner topic');
+  assert.ok(count>=60&&count===4*Object.keys(articles).length,'complete four-language learner articles, at least the 60 released baseline');
   const grouped=[];
   for(const [slug,infos] of Object.entries(articles).sort(([a],[b])=>a<b?-1:1)){
-    verifyLocalised(read,infos,locs);assert.equal(new Set(infos.map(x=>x.gameUrl)).size,1,'article game parity '+slug);
+    verifyLocalised(read,infos,locs);
+    for(const x of infos)assert.deepEqual(x.gameUrls,infos[0].gameUrls,'article game parity '+slug);
     const related=LANGS.map(lang=>{const p=infos.find(x=>x.lang===lang);return {lang,url:p.url,title:p.title};});
-    grouped.push({gameUrl:infos[0].gameUrl,related});
+    grouped.push({gameUrls:infos[0].gameUrls,related});
   }
   for(const g of games){
     const fetchField=(l,k)=>wiki.find(w=>w.lang===l).data[g.id][k];
@@ -278,7 +293,7 @@ export function generate(root=ROOT, overrides={}){
     assert.equal(createHash('sha256').update(g.howToPlay.en,'utf8').digest('hex'),MODE_REVIEW_SHA256[g.id],'review activity ledger for changed wiki how-to: '+g.id);
     g.teacherIdea=localised(l=>fetchField(l,'teacherIdea'));
     g.wikiLinks={...wikiLinks};
-    g.relatedArticles=grouped.filter(a=>a.gameUrl===g.url).flatMap(a=>a.related);
+    g.relatedArticles=grouped.filter(a=>a.gameUrls.includes(g.url)).flatMap(a=>a.related);
   }
   const catalog={schemaVersion:1,siteUrl:SITE,exerciseLanguage:'da',supportLanguages:[...LANGS],
     levelMeaning:'Recommended starting range; practice feedback is not a formal assessment.',
@@ -293,10 +308,9 @@ export function generate(root=ROOT, overrides={}){
     ...LANGS.map(l=>'- ['+({da:'Dansk',en:'English',uk:'Українська',pl:'Polski'})[l]+']('+wikiLinks[l]+'): learning goals, gameplay and practice ideas.'),
     '## Learner articles',
     ...LANGS.map(l=>'- ['+({da:'Dansk',en:'English',uk:'Українська',pl:'Polski'})[l]+']('+blogLinks[l]+')'),
+    ...grouped.flatMap(a=>a.related).map(x=>'- ['+x.title.replace(/\]/g,'')+']('+x.url+')'),
     '## English grammar guides',
     ...catalog.resources.englishGuides.map(x=>'- ['+x.title.replace(/\]/g,'')+']('+x.url+'): '+x.description),
-    '## Older English grammar posts',
-    ...catalog.resources.olderEnglishPosts.map(x=>'- ['+x.title.replace(/\]/g,'')+']('+x.url+'): '+x.description),
     '## Optional',
     '- [Machine-readable game catalogue]('+SITE+'catalog.json): versioned public metadata and links, no answer bank or learner data.',
     '- [Sitemap]('+SITE+'sitemap.xml): public HTML routes.'
@@ -311,7 +325,7 @@ export function validateCatalog(c,locs,expected){
   for(const k of ['wiki','blog']){exactKeys(c.resources[k],LANGS,k);for(const l of LANGS)pathForUrl(c.resources[k][l],locs);}
   for(const k of ['englishGuides','olderEnglishPosts']){assert.equal(c.resources[k].length,5);for(const x of c.resources[k]){exactKeys(x,['url','title','description','gameUrls'],k);pathForUrl(x.url,locs);cleanText(x.title);cleanText(x.description);assert.ok(x.gameUrls.length);for(const u of x.gameUrls)assert.ok(Object.hasOwn(GAME_IDS,pathForUrl(u,locs)));}}
   assert.equal(c.games.length,25);
-  const ids=new Set(),urls=new Set(),articleUrls=new Set();let articleCount=0;let previous=-1;
+  const ids=new Set(),urls=new Set(),articleGames=new Map();let articleCount=0;let previous=-1;
   for(const g of c.games){
     exactKeys(g,['id','url','title','description','category','cefr','exerciseLanguage','supportLanguages','free','activities','skill','overview','howToPlay','teacherIdea','wikiLinks','relatedArticles',...(g.id==='falske-venner'?['responseLanguage']:[])],'game');
     assert.equal(g.id,GAME_IDS[pathForUrl(g.url,locs)]);assert.ok(!ids.has(g.id)&&!urls.has(g.url));ids.add(g.id);urls.add(g.url);
@@ -323,11 +337,16 @@ export function validateCatalog(c,locs,expected){
     const lo=CEFR.indexOf(g.cefr.min),hi=CEFR.indexOf(g.cefr.max);assert.ok(lo>=0&&hi>=lo&&lo*10+hi>=previous);previous=lo*10+hi;
     assert.equal(g.cefr.label,lo===hi?g.cefr.min:g.cefr.min+'–'+g.cefr.max);
     exactKeys(g.wikiLinks,LANGS,'wiki links');assert.deepEqual(g.wikiLinks,c.resources.wiki);
+    const own=new Set();
     for(const a of g.relatedArticles){
-      exactKeys(a,['lang','url','title'],'article');assert.ok(LANGS.includes(a.lang));pathForUrl(a.url,locs);assert.ok(!articleUrls.has(a.url),'duplicate related article');articleUrls.add(a.url);cleanText(a.title);articleCount++;
+      exactKeys(a,['lang','url','title'],'article');assert.ok(LANGS.includes(a.lang));pathForUrl(a.url,locs);assert.ok(!own.has(a.url),'duplicate related article');own.add(a.url);cleanText(a.title);articleCount++;
+      if(!articleGames.has(a.url))articleGames.set(a.url,new Set());
+      articleGames.get(a.url).add(g.id);
     }
   }
-  assert.ok(articleCount>=40&&articleCount%4===0);
+  for(const [url,gameIds] of articleGames)if(!TWO_GAME_ARTICLES.includes(url))assert.equal(gameIds.size,1,'duplicate related article');
+  for(const url of TWO_GAME_ARTICLES)assert.deepEqual([...(articleGames.get(url)??[])].sort(),TWO_GAME_IDS,'conjunction article must be listed under both games');
+  assert.ok(articleGames.size>=60&&articleGames.size%4===0&&articleCount===articleGames.size+TWO_GAME_ARTICLES.length);
   if(expected)assert.deepEqual(c,expected,'catalog differs from authoritative public source');
 }
 export function serialized(c){return JSON.stringify(c,null,2)+'\n';}

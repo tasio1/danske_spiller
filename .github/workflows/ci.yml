@@ -35,6 +35,7 @@ jobs:
           node tests/speech.test.cjs
           node tests/seo-static.mjs
           node tests/blog-static.mjs
+          node tests/article-content-parity.mjs
           node tests/learner-wiki-static.mjs
           node scripts/generate-agent-catalog.mjs --check
           node tests/agent-catalog-static.mjs

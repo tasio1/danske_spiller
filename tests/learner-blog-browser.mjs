@@ -4,6 +4,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { createServer } from 'node:http';
 import { launch } from './lib/harness.mjs';
+import { legacySlugs, assertLocalAnswer, inspectLegacy } from './lib/approved-article-browser.mjs';
 const root=path.resolve(process.env.DIST || 'dist');
 const fixture=JSON.parse(await fs.readFile(new URL('./fixtures/learner-article-assessment.json',import.meta.url),'utf8'));
 const langs=['da','en','uk','pl'];
@@ -38,7 +39,8 @@ async function inspect(page,lang,i) {
  await summary.focus();await page.keyboard.press('Enter');
  assert.equal(await page.$eval('.learner-answers',e=>e.open),true,'keyboard opens answer');
  assert.ok(await page.$eval('.learner-local-answer',e=>e.getClientRects().length>0));
- const key=await page.$eval(lang==='da'?'.learner-local-answer':'.learner-original-answer',e=>e.textContent);
+ await assertLocalAnswer(page,lang,fixture.slugs[i]);
+ const key=await page.$eval('.learner-original-answer',e=>e.textContent);
  assert.equal(key,fixture.answers[i].replaceAll('**',''));
  await summary.focus();await page.keyboard.press('Space');assert.equal(await page.$eval('.learner-answers',e=>e.open),false,'keyboard closes answer');
  assert.equal(await page.$eval('.learner-cta a',e=>new URL(e.href).pathname),'/preview/'+fixture.games[i]+'/index.html');
@@ -67,11 +69,22 @@ try {
     assert.equal(await page.$eval('html',e=>e.lang),lang);
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+1));
     const links=await page.$$eval('.post-card',es=>es.map(e=>new URL(e.href).pathname));
-    assert.equal(links.length,lang==='en'?15:10);
+    assert.equal(links.length,15);
     for(const [i,slug] of fixture.slugs.entries()){
      assert.ok(links.includes(pathFor(lang,slug)));
      await go(page,pathFor(lang,slug));await inspect(page,lang,i);
     }
+    // Five legacy articles: archive link, interactive quizzes (wrong answers at 1440 px).
+    for(const [i,slug] of legacySlugs.entries()){
+     assert.ok(links.includes(pathFor(lang,slug)),lang+' legacy archive link '+slug);
+     await go(page,pathFor(lang,slug));await inspectLegacy(page,lang,i,{wrong:width===1440});
+    }
+    // Same-slug locale switch from the last legacy article, then back to a regular article.
+    const legacyDest=langs[(langs.indexOf(lang)+1)%langs.length];
+    const legacyClick=page.waitForNavigation({waitUntil:'load'});await page.click('.blog-languages a[lang="'+legacyDest+'"]');await legacyClick;
+    assert.equal(new URL(page.url()).pathname,pathFor(legacyDest,legacySlugs[4]));
+    assert.equal(await page.evaluate(()=>localStorage.getItem('sd.locale.v1')),legacyDest);
+    await go(page,pathFor(lang,fixture.slugs[9]));
     // Same locale article/archives remain crawlable and switch to the exact same topic.
     const dest=langs[(langs.indexOf(lang)+1)%langs.length];
     const click=page.waitForNavigation({waitUntil:'load'});await page.click('.blog-languages a[lang="'+dest+'"]');await click;
@@ -82,7 +95,7 @@ try {
     assert.equal(await page.$eval('.sd-drawer-section:last-child a',e=>new URL(e.href).pathname),pathFor(dest));
     await page.keyboard.press('Escape');
    });
-   console.log('PASS',width,theme,lang,'archive, all 10 articles, keyboard and locale/drawer');
+   console.log('PASS',width,theme,lang,'archive, 10 regular + 5 legacy articles, keyboard, quizzes and locale/drawer');
   }
  }
  // Smallest supported size; real no-JS link/answer flow and blocked storage.
@@ -90,6 +103,10 @@ try {
   await withPage(360,'dark',async page=>{
    await go(page,pathFor(lang,fixture.slugs[9]));
    await inspect(page,lang,9);
+  },false);
+  await withPage(360,'dark',async page=>{
+   await go(page,pathFor(lang,legacySlugs[0]));
+   await inspectLegacy(page,lang,0,{js:false});
   },false);
   await withPage(360,'light',async page=>{
    await go(page,pathFor(lang,fixture.slugs[3]));
@@ -122,5 +139,5 @@ try {
   assert.equal((await page.$$('.home-blog-locales a')).length,4);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+1));
  },false);
- console.log('PASS',total,'browser scenarios, 80 article render/answer checks, 4 locale archives, smallest viewport, blocked storage and no-JS');
+ console.log('PASS',total,'browser scenarios, 120 article visits, 80 regular native reveals, 120 interactive legacy quiz checks, 4 locale archives, smallest viewport, blocked storage and no-JS');
 }finally{await browser.close();await new Promise(resolve=>server.close(resolve));}

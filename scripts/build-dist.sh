@@ -11,10 +11,12 @@ DIRS=(
   "shared" "kort-og-vej" "sammensatte-ord" "beskedjagten" "faste-makkerpar" "butikslisten" "vaelg-et-svar" "nutids-r-vaerksted" "falske-venner" "tal-og-tid" "tidsmaskinen" "blog" "en" "da/blog" "uk/blog" "pl/blog" "wiki" "uk/wiki" "pl/wiki"
 )
 
+node scripts/generate-agent-catalog.mjs --check
+
 rm -rf dist dist.manifest
 mkdir dist
 
-cp ./*.html robots.txt sitemap.xml llms.txt .htaccess dist/
+cp ./*.html robots.txt sitemap.xml llms.txt catalog.json .htaccess dist/
 for d in "${DIRS[@]}"; do
   [ -d "$d" ] || { echo "ERROR: expected directory '$d' is missing" >&2; exit 1; }
   mkdir -p "dist/$d"

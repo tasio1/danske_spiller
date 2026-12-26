@@ -61,6 +61,10 @@ try{
     // Native jump navigation and keyboard activation.
     await page.$eval('.wiki-jump a:last-child',e=>e.focus());await page.keyboard.press('Enter');
     assert.equal(new URL(page.url()).hash,'#level-b2');
+    assert.ok(await page.evaluate(()=>document.getElementById('level-b2').getBoundingClientRect().top>=document.querySelector('.sd-bar').getBoundingClientRect().bottom-1),'jump heading visible below sticky bar');
+    await page.$eval('.wiki-jump a:nth-child(2)',e=>e.focus());await page.keyboard.press('Enter');
+    assert.equal(new URL(page.url()).hash,'#level-a2');
+    assert.ok(await page.evaluate(()=>document.getElementById('level-a2').getBoundingClientRect().top>=document.querySelector('.sd-bar').getBoundingClientRect().bottom-1),'mid-guide jump heading visible below sticky bar');
     const dest=langs[(langs.indexOf(lang)+1)%langs.length];
     const clicked=page.waitForNavigation({waitUntil:'load'});await page.click('.blog-languages a[lang="'+dest+'"]');await clicked;
     assert.equal(new URL(page.url()).pathname,wiki(dest,prefix));assert.equal(await page.evaluate(()=>localStorage.getItem('sd.locale.v1')),dest);

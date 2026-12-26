@@ -112,7 +112,7 @@ html:not(.blog-js) .quiz .opts button { cursor: default; }
 .wiki-jump a {display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:8px 12px;background:var(--sd-panel);color:var(--sd-text);border:2px solid var(--sd-line);font-weight:700;text-decoration:none;}
 .wiki-jump a:focus-visible,.wiki-game-link:focus-visible {outline:3px solid var(--sd-orange);outline-offset:3px;}
 .wiki-group {margin-top:32px;}
-.wiki-group h2 {scroll-margin-top:16px;border-bottom:3px solid var(--sd-line);padding:0 0 10px;}
+.wiki-group h2 {scroll-margin-top:calc(var(--sd-bar-h, 56px) + 20px);border-bottom:3px solid var(--sd-line);padding:0 0 10px;}
 .wiki-game {background:var(--sd-panel);color:var(--sd-text);box-shadow:var(--sd-box);margin:0 4px 24px;padding:18px 20px;min-width:0;}
 .wiki-game h3 {font-family:var(--sd-font-display);font-size:clamp(18px,4.2vw,24px);line-height:1.35;margin:0 0 10px;}
 .wiki-game p {margin:8px 0 12px;}

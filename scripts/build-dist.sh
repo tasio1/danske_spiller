@@ -8,7 +8,7 @@ cd "$(dirname "$0")/.."
 DIRS=(
   "boejningsvaerkstedet" "danish_flashcards" "danske-phraser" "en-og-et" "forbindenor"
   "konjunktioner" "laeseforstaaelse" "ordstilling-detektiv" "pronomenmysteriet" "saetningsmaskinen"
-  "shared" "kort-og-vej" "sammensatte-ord" "beskedjagten" "faste-makkerpar" "butikslisten" "vaelg-et-svar" "nutids-r-vaerksted" "falske-venner" "tal-og-tid" "tidsmaskinen" "blog" "en"
+  "shared" "kort-og-vej" "sammensatte-ord" "beskedjagten" "faste-makkerpar" "butikslisten" "vaelg-et-svar" "nutids-r-vaerksted" "falske-venner" "tal-og-tid" "tidsmaskinen" "blog" "en" "da/blog" "uk/blog" "pl/blog"
 )
 
 rm -rf dist dist.manifest

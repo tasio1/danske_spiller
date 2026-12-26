@@ -1,0 +1,17 @@
+# Sjovt Dansk multilingual private pilot
+
+Scope: approved DA/EN/UK support locale only. Source baseline 5c20b11fa7db4f6667faeece72f1d6ce892bf1cd, `feature/private-localization-pilot`. No PR, push, deployment, external runtime request or model/provider spend.
+
+## Design
+- `Sjovt.locale` in shared runtime validates danish/en/uk and uses independent `sd.locale.v1` browser preference, default Danish, blocked storage remains in-memory. Native language selector in the drawer and pilot header, no flag icons. Untranslated pages explicitly indicate not translated in English/Ukrainian; existing game and SEO URLs remain intact.
+- `faste-makkerpar/locale.js` contains curated English/Ukrainian UI and 18 post-answer explanations by stable IDs. The Danish dictionary provides fallback; `game.js` has a sealed Danish fallback when script unavailable. No exercise prompt, distractor, correct answer, grading, progress, data/seed/manifest, or Danish TTS changed. Locale change refreshes text only (no new round, no answer reordering or unlocking). `html lang=da`, Danish utterance/options/chunk tagged `da`; localized content tagged `en` or `uk`. Existing canonical routes unchanged.
+- Ukrainian text uses existing locally available system fallback glyphs (no unverified font file, no font CDN). Existing colors and fonts stay unchanged. Current scope only localizes the pilot game, not sitewide catalogue, guides or every game. This is not a full Ukrainian translation release. Human Ukrainian linguistic review remains recommended before publishing.
+
+## Private validation
+- Exact published content root validated against remote master; 161 public files, 156 identical Git blob bytes; only shared/sjovt.js, shared/sjovt.css, faste-makkerpar/index.html, faste-makkerpar/game.js and new locale.js differ. 34 SQLite artifacts validated; release parity pass. Build required an LF Git archive (`git -c core.autocrlf=false archive`), because Windows default checkout converts to CRLF and existing byte guards reject it.
+- `tests/localization-pilot.mjs` 486 locale/answer checks (all 18 items, 3 locales, 360/390/1440; before and after answers, score/lock/choice order, mistake replay, storage persistence and blocked storage, missing dictionary, no external requests or errors). Corpus keys complete and Danish data unchanged. Screenshot visually inspected on mobile; Cyrillic glyphs render.
+- Offline portable review: `tests/localization-portable.mjs` passes 360 and 1440 across all locales with noindex; no external HTTP requests or page errors. The portable omits cross-game navigation and uses existing embedded licensed Latin fonts + system Cyrillic fallback; browser-full artifact retains shared drawer/theme.
+- Windows Python baseline and pilot each 15/18 passed; identical native symlink privilege (2) and CRLF marker (1) failures on master and candidate; no Python file changed. These do not imply green Linux CI. Linux verification separately pending. Static JS/SEO/speech (63/63)/content tests and release-browser matrix passed; dedicated game regression completion recorded separately.
+
+## Private preview
+Build using existing scripts/build-dist.sh in LF checkout, then `python docs/localization-pilot/prepare-portable.py <build root> <private preview html>`. Do not deploy from this branch. Promotion, further translation batches and native-human review require separate explicit decisions.

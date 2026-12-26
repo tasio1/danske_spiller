@@ -9,14 +9,14 @@ const home=await fs.readFile(resolve(root,'index.html'),'utf8');
 const box={window:{}};vm.runInNewContext(await fs.readFile(resolve(root,'shared/home-locale.js'),'utf8'),box);
 const catalog=JSON.parse(JSON.stringify(box.window.SjovtHomeLocale));
 const urls=[...home.matchAll(/url: "([^"]+)"/g)].map(m=>m[1]);assert.equal(urls.length,25);
-for(const code of ['en','uk'])assert.deepEqual(Object.keys(catalog[code].descriptions).sort(),urls.slice().sort());
+for(const code of ['en','uk','pl'])assert.deepEqual(Object.keys(catalog[code].descriptions).sort(),urls.slice().sort());
 const mime={'.html':'text/html;charset=utf-8','.js':'text/javascript;charset=utf-8','.css':'text/css;charset=utf-8','.woff2':'font/woff2','.svg':'image/svg+xml','.png':'image/png'};
 const server=createServer(async(req,res)=>{
  try{let pathname=new URL(req.url,'http://127.0.0.1').pathname;if(pathname.endsWith('/'))pathname+='index.html';const file=resolve(root,'.'+decodeURIComponent(pathname));if(!file.startsWith(root+sep))throw Error('path');const bytes=await fs.readFile(file);res.writeHead(200,{'Content-Type':mime[extname(file)]||'application/octet-stream'});res.end(bytes);}catch{res.writeHead(404);res.end();}
 });
 await new Promise(r=>server.listen(0,'127.0.0.1',r));const origin='http://127.0.0.1:'+server.address().port;
 const browser=await puppeteer.launch({executablePath:process.env.CHROME_PATH,headless:true,args:['--no-sandbox']});
-const codes=['da','uk','en'];let checks=0;
+const codes=['da','uk','en','pl'];let checks=0;
 const read=(p,s)=>p.$eval(s,e=>e.textContent.trim());
 const selected=p=>p.$eval('.sd-flags-wide [aria-pressed=true]',e=>e.dataset.locale);
 async function visible(p,s){return p.$eval(s,e=>{const r=e.getBoundingClientRect();return r.width>=44&&r.height>=44&&r.top>=0&&r.left>=0&&r.right<=innerWidth+.5&&r.bottom<=innerHeight+.5;});}
@@ -28,7 +28,7 @@ async function inspectFlags(p,width){
   for(const code of codes)assert.ok(await visible(p,'.sd-flags-panel [data-locale="'+code+'"]'));
   await p.keyboard.press('Escape');
  }else for(const code of codes)assert.ok(await visible(p,'.sd-flags-wide [data-locale="'+code+'"]'));
- assert.deepEqual(await p.$$eval('.sd-flags-wide button',bs=>bs.map(b=>[b.dataset.locale,b.lang,b.getAttribute('aria-label'),Boolean(b.querySelector('svg')),b.querySelector('.sd-flag-art').getAttribute('aria-hidden')])),[['da','da','Dansk',true,'true'],['uk','uk','Українська',true,'true'],['en','en','English',true,'true']]);
+ assert.deepEqual(await p.$$eval('.sd-flags-wide button',bs=>bs.map(b=>[b.dataset.locale,b.lang,b.getAttribute('aria-label'),Boolean(b.querySelector('svg')),b.querySelector('.sd-flag-art').getAttribute('aria-hidden')])),[['da','da','Dansk',true,'true'],['uk','uk','Українська',true,'true'],['en','en','English',true,'true'],['pl','pl','Polski',true,'true']]);
  assert.equal(await p.$$eval('.sd-flags-wide [aria-pressed=true]',a=>a.length),1);
 }
 async function select(p,width,code,keyboard=false){
@@ -46,7 +46,7 @@ try{
   await p.emulateMediaFeatures([{name:'prefers-color-scheme',value:mode},{name:'prefers-reduced-motion',value:'reduce'}]);
   await go(p,'/');assert.equal(await selected(p),'da');assert.equal(await read(p,'#spil h2'),'Vælg en spiltype');await inspectFlags(p,width);
   const original=await p.$$eval('#games .card',cards=>cards.map(c=>[c.getAttribute('href'),c.querySelector('h3').textContent]));
-  for(const code of ['uk','en','da']){
+  for(const code of ['uk','en','pl','da']){
    await select(p,width,code,true);
    const desc=code==='da'?'Vælg en spiltype':catalog[code].gameType;
    assert.equal(await read(p,'#spil h2'),desc);const displayed=await p.$$eval('#games .card',cards=>cards.map(c=>[c.getAttribute('href'),c.querySelector('h3').textContent,c.querySelector('h3').lang]));

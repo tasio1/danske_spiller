@@ -132,7 +132,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        group: [catalogue-and-modular, grammar-banks, legacy, reading-and-verbs]
+        group: [catalogue-and-modular, grammar-banks, legacy, reading-and-verbs, polish-shared-modular, polish-reading, polish-legacy, polish-grammar, polish-legacy-two]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -173,5 +173,26 @@ jobs:
               node tests/locale-conjunction-browser.mjs
               node tests/locale-magic-verbs-browser.mjs
               node tests/locale-enet-flashcards.mjs
+              ;;
+            polish-shared-modular)
+              node tests/locale-polish-shared.mjs
+              node tests/localization-polish-batch1.mjs
+              ;;
+            polish-reading)
+              node tests/locale-polish-sentence-builder.mjs
+              node tests/locale-polish-ordstilling.mjs
+              node tests/locale-polish-reading.mjs
+              ;;
+            polish-legacy)
+              node tests/locale-polish-adverbs.mjs
+              node tests/locale-polish-antonyms.mjs
+              node tests/locale-polish-legacy-batch2.mjs
+              ;;
+            polish-grammar)
+              node tests/locale-polish-batch3.mjs
+              ;;
+            polish-legacy-two)
+              node tests/localization-polish-legacy-two.mjs
+              node tests/locale-polish-idiom.mjs
               ;;
           esac

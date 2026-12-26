@@ -38,6 +38,10 @@ jobs:
           node tests/pronomen-data-guard.mjs
           node tests/sammensatte-ord-data.mjs
           node tests/beskedjagten-data.mjs
+          node tests/game-locale.test.mjs
+          node tests/explainer-localization-static.mjs
+          node tests/locale-conjunction-static.mjs
+          node tests/locale-magic-verbs-static.mjs
       - name: Build and verify the release artifact
         run: |
           scripts/build-dist.sh
@@ -106,14 +110,68 @@ jobs:
 
   gate:
     name: Gate
-    needs: [build, browser]
+    needs: [build, browser, localization]
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 2
     env:
       BUILD: ${{ needs.build.result }}
       BROWSER: ${{ needs.browser.result }}
+      LOCALIZATION: ${{ needs.localization.result }}
     steps:
       - run: |
-          printf 'Build: %s\nBrowser: %s\n' "$BUILD" "$BROWSER"
-          test "$BUILD" = success && test "$BROWSER" = success
+          printf 'Build: %s\nBrowser: %s\nLocalization: %s\n' "$BUILD" "$BROWSER" "$LOCALIZATION"
+          test "$BUILD" = success && test "$BROWSER" = success && test "$LOCALIZATION" = success
+
+
+  localization:
+    name: Localization regression (${{ matrix.group }})
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [catalogue-and-modular, grammar-banks, legacy, reading-and-verbs]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --prefix tests --ignore-scripts
+      - uses: actions/download-artifact@v4
+        with:
+          name: site-${{ github.sha }}
+      - name: Test full localized release artifact
+        run: |
+          export CHROME_PATH="$(command -v google-chrome)"
+          case "${{ matrix.group }}" in
+            catalogue-and-modular)
+              node tests/localization-all-games.mjs
+              node tests/locale-theme-captions.mjs
+              node tests/localization-batch1.mjs
+              ;;
+            grammar-banks)
+              node tests/locale-batch3-tal.cjs
+              node tests/locale-batch3-other.cjs
+              node tests/locale-batch3-boej.cjs
+              node tests/locale-batch3-cache.cjs
+              ;;
+            legacy)
+              node tests/locale-adverbs.mjs
+              node tests/locale-antonyms.mjs
+              node tests/locale-forbindeord.mjs
+              node tests/idiom-localization.mjs
+              node tests/localization-legacy-two.mjs
+              ;;
+            reading-and-verbs)
+              node tests/locale-sentence-builder.mjs
+              node tests/locale-ordstilling.mjs
+              node tests/locale-reading.mjs
+              node tests/locale-conjunction-browser.mjs
+              node tests/locale-magic-verbs-browser.mjs
+              node tests/locale-enet-flashcards.mjs
+              ;;
+          esac

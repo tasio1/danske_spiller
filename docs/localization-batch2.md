@@ -1,0 +1,25 @@
+# Private Batch 2 localization validation
+
+Base: `88f811f26f5f911b97f47dd70ef27559ac665777` (verified logo release). Branch: `feature/complete-locales-batch2`. This is a private integration batch, not a release approval. No push, staging or production deployment.
+
+## Coverage and invariants
+
+| Game | Localized support | Assessed corpus preserved |
+|---|---|---|
+| Sætningsmaskinen / Sentence Builder | Title, all seven mode labels (four are playable; three remain intentionally disabled), controls, instructions and role labels, 99 stable-ID grammar notes, feedback, score/summary/retry, theme and TTS labels, FAQ and related links, explicit stale-dictionary fallback. | `saetningsmaskinen/data.js` exact source SHA-256 `70e5d636e6150f61e662baae4887d41a1181362f40185ad6532fa52e356f6e78`; Danish tokens, accepted orders, item IDs and SRS/progress keys unchanged. |
+| Læseforståelse / Reading Comprehension | Title, all four exercise modes, paper/size/sound settings, instructions, task/navigation labels, all 73 stable-ID feedback notes, results/retry, accessibility labels and missing-catalog warning available during play. | 10 original texts across skim/MC/insert/cloze. Danish passages, questions, distractors, answer strings, correct indexes, gaps/blocks, source links, timers, drafts and progress storage unchanged. All five data JS source blobs unchanged from base. |
+| Ordstillingsdetektiven / Word Order Detective | Title, case map, 12 case titles/focus/story/grammar tips, ranks, levels, weak/final modes, instructions, buttons, feedback and results; 97 message keys. Mixed-cache unavailable-catalog notice present. | 304 original Danish/English cue/accepted sentences unchanged; exact normalized LF CASES fragment SHA-256 `6ec927f3dea4396214bd8d93992930815bdb7e54fd01e919bb57761a3c67cef6`; data object hash `7b4f169c67981d4ae0f6918516978106cde44d794925b0ae1dc51b2143df95c1`. English translation cues that are part of assessment remain English. |
+
+Each game uses explicit locale-keyed support copy and stable item/case IDs. `sd:localechange` paints only designated labels/notes rather than re-running assessment rendering. No changes were made to shared runtime, homepage, CI, grading algorithms or assessed content files. The original Danish fallback remains available if a translation catalog is missing. Existing URLs and initial Danish crawler metadata remain unchanged.
+
+## Dedicated private test evidence
+
+- `tests/locale-sentence-builder.mjs`: PASS 99 stable notes, 4 playable modes × 3 widths (360/390/1440) × 2 schemes (light/dark) = 24 cases; keyboard flags, partial tile/order preservation, score/storage invariance; full wrong-answer round and localized summary/retry; missing dictionary explicit warning with continued play; localized accessible TTS label after voice-refresh event; no external requests, page errors or horizontal overflow in tested cases.
+- `tests/locale-reading.mjs`: PASS 73 stable IDs, 4 modes × same 3 widths and 2 schemes = 24 cases; EN/UK/DA translation, unchanged reading headings, options and typed draft, localized post-answer notes; explicit missing catalog warning during gameplay; no external browser requests, JS errors or overflow. A separate local MC summary switch verified score/accuracy/actions. Existing Danish baseline regression completed: 193 pass, 0 fail, 0 not verified (grep/data/boot/round/persist/keyboard/layout/reader/theme/content).
+- `tests/locale-ordstilling.mjs`: PASS 12 case labels/story/tips and 97 messages; exact source fragment hash; 6 viewport/theme combinations, map/rank, keyboard partial tile and remaining-pool preservation, storage/stats unchanged, grammar feedback; weak/final modes and actual failed-result screen after three wrong answers survive locale changes. Missing dictionary warning implemented but that scenario has not received the same dedicated browser regression.
+
+## Integration gates (must resolve before calling all-game localization complete)
+
+1. Shared Explainer modal and scenes for Word Order Detective (`v2-ordstilling`, `ikke-placering`, `adverbier-placering`, `modalverber`, `foernutid-har`, `konjunktioner`) still need the centrally owned DA/EN/UK localization. Do not mark the entire game complete until these support surfaces pass the combined tests.
+2. The central game-content manifest pins the full Ordstilling HTML source hash. Update the source hash entry for `ordstilling-detektiv/index.html` only after checking its immutable CASES fragment and existing seed are unchanged; new exact file SHA-256 is `f4119cbedc8af357ececab382c2a4e99d23ddd1ca01661e4719e59a9f97188e9`. The separate Sætningsmaskinen/Reading data source hashes remain unchanged.
+3. Root integration owns homepage coverage status, shared fallback messaging and CI addition of the three dedicated tests. Validate the built LF artifact, existing game and SEO/parity gates, all 25 games' known-complete coverage, and stage/production only after the user's single-release approval. No claim of production readiness from a local game pass alone.

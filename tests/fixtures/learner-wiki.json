@@ -1,0 +1,166 @@
+{
+  "games": [
+    {
+      "number": 1,
+      "name": "Dansk Mester",
+      "level": "A1–A2",
+      "link": "danske-phraser/dansk-mester.html"
+    },
+    {
+      "number": 2,
+      "name": "En/Et-træner",
+      "level": "A1–A2",
+      "link": "en-og-et/index.html"
+    },
+    {
+      "number": 3,
+      "name": "Kort og vej",
+      "level": "A1–A2",
+      "link": "kort-og-vej/index.html"
+    },
+    {
+      "number": 4,
+      "name": "Beskedjagten",
+      "level": "A1–A2",
+      "link": "beskedjagten/index.html"
+    },
+    {
+      "number": 5,
+      "name": "Butikslisten",
+      "level": "A1–A2",
+      "link": "butikslisten/index.html"
+    },
+    {
+      "number": 6,
+      "name": "Tal og tid",
+      "level": "A1–B1",
+      "link": "tal-og-tid/index.html"
+    },
+    {
+      "number": 7,
+      "name": "Bøjningsværkstedet",
+      "level": "A1–B2",
+      "link": "boejningsvaerkstedet/index.html"
+    },
+    {
+      "number": 8,
+      "name": "Vælg et svar",
+      "level": "A2",
+      "link": "vaelg-et-svar/index.html"
+    },
+    {
+      "number": 9,
+      "name": "Verb-glosekort",
+      "level": "A2–B1",
+      "link": "danish_flashcards/danish_flashcards_game/index.html"
+    },
+    {
+      "number": 10,
+      "name": "Magiske Verber",
+      "level": "A2–B1",
+      "link": "magiske_verber.html"
+    },
+    {
+      "number": 11,
+      "name": "Præpositionsmester",
+      "level": "A2–B1",
+      "link": "dansk-praepositioner.html"
+    },
+    {
+      "number": 12,
+      "name": "Sammensatte ord",
+      "level": "A2–B1",
+      "link": "sammensatte-ord/index.html"
+    },
+    {
+      "number": 13,
+      "name": "Faste makkerpar",
+      "level": "A2–B1",
+      "link": "faste-makkerpar/index.html"
+    },
+    {
+      "number": 14,
+      "name": "Nutids-r-værksted",
+      "level": "A2–B1",
+      "link": "nutids-r-vaerksted/index.html"
+    },
+    {
+      "number": 15,
+      "name": "Falske venner",
+      "level": "A2–B1",
+      "link": "falske-venner/index.html"
+    },
+    {
+      "number": 16,
+      "name": "Pronomenmysteriet",
+      "level": "A2–B2",
+      "link": "pronomenmysteriet/index.html"
+    },
+    {
+      "number": 17,
+      "name": "Tidsmaskinen",
+      "level": "A2–C1",
+      "link": "tidsmaskinen/index.html"
+    },
+    {
+      "number": 18,
+      "name": "Sætningsmaskinen",
+      "level": "A2–C1",
+      "link": "saetningsmaskinen/index.html"
+    },
+    {
+      "number": 19,
+      "name": "Konjunktion Crush",
+      "level": "B1",
+      "link": "konjunktioner/konjunktioner.html"
+    },
+    {
+      "number": 20,
+      "name": "Forbindeord",
+      "level": "B1",
+      "link": "forbindenor/Forbindenor.html"
+    },
+    {
+      "number": 21,
+      "name": "Danske Antonymer",
+      "level": "B1–B2",
+      "link": "danish-antonyms-game.html"
+    },
+    {
+      "number": 22,
+      "name": "Ordstillingsdetektiven",
+      "level": "B1–B2",
+      "link": "ordstilling-detektiv/index.html"
+    },
+    {
+      "number": 23,
+      "name": "Adverbier og bindeord",
+      "level": "B1–B2",
+      "link": "adverbs.html"
+    },
+    {
+      "number": 24,
+      "name": "Læseforståelse",
+      "level": "B1–B2",
+      "link": "laeseforstaaelse/index.html"
+    },
+    {
+      "number": 25,
+      "name": "Idiomjægeren",
+      "level": "B2",
+      "link": "idiomjaeger.html"
+    }
+  ],
+  "hashes": {
+    "da": "6af04c219c80e6e6573ac07bdb3c0ec3b0b7d869cc92d7e2fc25fae002043df5",
+    "en": "9943b8795b2d43492cf67c8447c35a0d97a8d09fc632b81822cb4a9ad0cfff1c",
+    "uk": "b62d8d1a6611bf39acd3b6ad420124f3a564264847ecec0b55fe94cbe48f58f9",
+    "pl": "a5a842d18ed9118df5e89a47c11b0e885b4c1860ae08198968fc35b965a516e8"
+  },
+  "titles": {
+    "da": "Sjovt Dansk – Spilguide",
+    "en": "Sjovt Dansk: Game guide",
+    "uk": "Sjovt Dansk: посібник з навчальних ігор",
+    "pl": "Sjovt Dansk: przewodnik po grach do nauki duńskiego"
+  }
+}

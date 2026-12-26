@@ -14,7 +14,7 @@ const unesc = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"');
 for (const section of ['blog', 'en', 'da/blog', 'uk/blog', 'pl/blog']) {
 const BLOG = path.join(ROOT, section);
 const posts = fs.readdirSync(BLOG, { withFileTypes: true })
-  .filter(d => d.isDirectory() && fs.existsSync(path.join(BLOG, d.name, 'index.html'))).map(d => d.name);
+  .filter(d => d.isDirectory() && !(section === 'en' && d.name === 'wiki') && fs.existsSync(path.join(BLOG, d.name, 'index.html'))).map(d => d.name);
 const pages = ['index.html', ...posts.map(p => `${p}/index.html`)];
 total += pages.length;
 

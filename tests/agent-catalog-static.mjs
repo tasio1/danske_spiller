@@ -14,7 +14,11 @@ assert.equal(read('llms.txt'),first.llms,'llms generation drift');
 const c=JSON.parse(read('catalog.json'));
 validateCatalog(c,first.locs,first.catalog);
 assert.equal(c.games.length,25);
-assert.equal(c.games.reduce((n,g)=>n+g.relatedArticles.length,0),40,'released baseline articles');
+assert.equal(c.games.reduce((n,g)=>n+g.relatedArticles.length,0),64,'released baseline associations');
+assert.equal(new Set(c.games.flatMap(g=>g.relatedArticles.map(a=>a.url))).size,60,'released unique articles');
+// The conjunction article is listed under both conjunction games in all four locales.
+const ogFordiUrls=['da','en','uk','pl'].map(l=>'https://sjovtdansk.dk/'+(l==='en'?'':l+'/')+'blog/og-fordi-derfor/index.html');
+for(const url of ogFordiUrls)for(const id of ['forbindeord','konjunktion-crush'])assert.ok(c.games.find(g=>g.id===id).relatedArticles.some(a=>a.url===url),'dual link '+id+' '+url);
 assert.equal(new Set(c.games.map(g=>g.id)).size,25);
 assert.equal(new Set(c.games.map(g=>g.url)).size,25);
 assert.ok(c.games.every(g=>JSON.stringify(g.supportLanguages)===JSON.stringify(['da','en','uk','pl'])));
@@ -42,6 +46,8 @@ mutated('incorrect related article link',x=>x.games.find(g=>g.relatedArticles.le
 mutated('duplicate related article',x=>{const a=x.games.find(g=>g.relatedArticles.length).relatedArticles;a[1]=a[0];});
 mutated('coming-soon sentence-builder activity',x=>x.games.find(g=>g.id==='saetningsmaskinen').activities.push('Relative clauses'));
 mutated('Danish–English exercise incorrectly returned Danish',x=>x.games.find(g=>g.id==='falske-venner').responseLanguage='da');
+mutated('missing conjunction relation',x=>{const g=x.games.find(g=>g.id==='konjunktion-crush');g.relatedArticles=g.relatedArticles.filter(a=>a.url!==ogFordiUrls[2]);});
+mutated('wrong third game duplicate',x=>x.games.find(g=>g.id==='kort-og-vej').relatedArticles.push({lang:'uk',url:ogFordiUrls[2],title:'Duplicate'}));
 function sourceMutation(label,rel,change){
  const original=read(rel),replacement=change(original);assert.notEqual(original,replacement,label+' actually changed source');
  assert.throws(()=>generate(ROOT,{[rel]:replacement}),/./,label);
@@ -61,6 +67,7 @@ sourceMutation('edited mode summary must be reviewed','en/wiki/index.html',s=>s.
 sourceMutation('missing localized name','shared/sjovt.js',s=>s.replace('pl: "Mistrz duńskiego"','pl: ""'));
 sourceMutation('missing support declaration','shared/home-locale.js',s=>s.replace('All 25 games offer support','Games may offer support'));
 sourceMutation('missing reciprocal alternate','pl/wiki/index.html',s=>s.replace('hreflang="uk" href="https://sjovtdansk.dk/uk/wiki/index.html"','hreflang="zz" href="https://sjovtdansk.dk/uk/wiki/index.html"'));
+sourceMutation('og-fordi CTA URL replaced in one locale','uk/blog/og-fordi-derfor/index.html',s=>s.replace(/(<div class="learner-cta">[\s\S]*?)konjunktioner\/konjunktioner\.html/,'$1kort-og-vej/index.html'));
 // A consumer can find tasks without fetching a game, storing state or solving an exercise.
 function candidate(goal,min,lang){
  return c.games.find(g=>g.cefr.min===min&&g.supportLanguages.includes(lang)&&
@@ -93,4 +100,4 @@ if(process.argv.includes('--dist')){
   assert.deepEqual(packaged.catalog,c,'dist source metadata parity');
   console.log('PASS exact staged public metadata and manifest, no private data');
 }
-console.log('PASS deterministic 25-game/40-article catalogue, 4 languages, closed fields, safe links, source mutation and consumer tasks');
+console.log('PASS deterministic 25-game/60-article/64-link catalogue, 4 languages, closed fields, safe links, source mutation and consumer tasks');

@@ -23,9 +23,18 @@ await new Promise(r=>server.listen(0,'127.0.0.1',r));
 const origin='http://127.0.0.1:'+server.address().port;
 const browser=await puppeteer.launch({executablePath:process.env.CHROME_PATH,headless:true,args:['--no-sandbox']});
 const codes=['da','uk','en'];let checks=0;
-const selector='#locale-picker select';
+const selector='.sd-flags';
+const selected=p=>p.$eval('.sd-flags-wide [aria-pressed=true]',e=>e.dataset.locale);
+const flagPicker=p=>p.evaluate(()=>getComputedStyle(document.querySelector('.sd-flags-compact')).display!=='none'?'.sd-flag-trigger':'.sd-flags-wide [aria-pressed=true]');
 const txt=(p,s)=>p.$eval(s,e=>e.textContent);
-const change=async(p,id)=>{await p.select(selector,id);assert.equal(await p.$eval(selector,e=>e.value),id);};
+const change=async(p,id)=>{
+ if(await selected(p)!==id){
+  if(await flagPicker(p)==='.sd-flag-trigger'){
+   await p.click('.sd-flag-trigger');await p.click('.sd-flags-panel [data-locale="'+id+'"]');
+  }else await p.click('.sd-flags-wide [data-locale="'+id+'"]');
+ }
+ assert.equal(await selected(p),id);assert.equal(await p.$eval('.sd-flags-panel [aria-pressed=true]',e=>e.dataset.locale),id);
+};
 const choices=p=>p.$$eval('#choices button',es=>es.map(e=>({text:e.textContent,lang:e.lang,disabled:e.getAttribute('aria-disabled')})));
 async function setup(ctx,width,blocked=false,missing=false){
  const p=await ctx.newPage(),errors=[],remote=[];
@@ -42,7 +51,7 @@ try{
  await fs.mkdir('test-output',{recursive:true});
  for(const width of [360,390,1440]){
   const ctx=await browser.createBrowserContext();const {p,errors,remote}=await setup(ctx,width);
-  assert.equal(await p.$eval('html',e=>e.lang),'da');assert.equal(await p.$eval(selector,e=>e.value),'da');
+  assert.equal(await p.$eval('html',e=>e.lang),'da');assert.equal(await selected(p),'da');
   for(const initial of codes){
    for(const [ri,r] of rounds.entries()){
     await change(p,initial);assert.equal(await txt(p,'#intro-title'),catalog[initial].title);
@@ -57,7 +66,7 @@ try{
      await p.click('#choices button:nth-child('+(target+1)+')');
      for(const code of codes){
       await change(p,code);const feedback=await txt(p,'#feedback');assert.ok(feedback.startsWith(catalog[code][wrong?'wrong':'right']));assert.ok(feedback.includes(q.complete)&&feedback.includes(q.chunk));const why=code==='da'?q.explanation:catalog.explanations[code][q.id];assert.ok(feedback.includes(why));assert.equal(await p.$eval('#feedback p:last-child',e=>e.lang),code);assert.deepEqual((await choices(p)).map(x=>x.text),before.map(x=>x.text));assert.ok((await choices(p)).every(x=>x.disabled==='true'));
-      assert.ok(await p.evaluate(()=>{const sel=document.querySelector('#locale-picker select').getBoundingClientRect();return document.documentElement.scrollWidth<=innerWidth&&sel.height>=44&&sel.width>=44;}));
+      assert.ok(await p.evaluate(()=>{const sel=document.querySelector(getComputedStyle(document.querySelector('.sd-flags-compact')).display!=='none'?'.sd-flag-trigger':'.sd-flags-wide [aria-pressed=true]').getBoundingClientRect();return document.documentElement.scrollWidth<=innerWidth&&sel.height>=44&&sel.width>=44;}));
       checks++;
      }
      if(initial==='uk'&&ri===0&&qi===0){await change(p,'uk');await p.screenshot({path:'test-output/localization-uk-'+width+'.png'});}
@@ -67,8 +76,8 @@ try{
     await p.click('#retry');assert.equal(await txt(p,'#utterance'),r.items[2].sentence);await p.click('#back');
    }
   }
-  await change(p,'uk');await p.reload({waitUntil:'networkidle0'});assert.equal(await p.$eval(selector,e=>e.value),'uk');
-  await p.goto(origin+'/',{waitUntil:'networkidle0'});assert.equal(await p.$eval('#sd-drawer select',e=>e.value),'uk');assert.match(await txt(p,'#sd-drawer .sd-locale-notice'),/ще не перекладено/);
+  await change(p,'uk');await p.reload({waitUntil:'networkidle0'});assert.equal(await selected(p),'uk');
+  await p.goto(origin+'/',{waitUntil:'networkidle0'});assert.equal(await p.$eval('#sd-drawer select',e=>e.value),'uk');assert.match(await txt(p,'#sd-drawer .sd-locale-notice'),/Faste makkerpar/);
   assert.deepEqual(errors,[]);assert.deepEqual(remote,[]);await ctx.close();
  }
  for(const config of [{blocked:true},{missing:true}]){

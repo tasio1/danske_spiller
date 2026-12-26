@@ -89,6 +89,7 @@ jobs:
           node tests/nutids-r.mjs
           node tests/faste-makkerpar-theme.mjs
           node tests/localization-pilot.mjs
+          node tests/localization-mixed-cache.mjs
           node tests/vaelg-theme.mjs
           node tests/nutids-theme.mjs
           node tests/falske-venner.mjs

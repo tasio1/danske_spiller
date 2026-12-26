@@ -35,7 +35,9 @@
     document.querySelector('.sd-next').setAttribute('aria-label',text('related').value);
     document.querySelector('.sd-next').lang=code();
   };
-  if(support){support.bindSelect(by('locale-picker'),true);}
+  const picker=by('locale-picker');
+  // Cached pre-pilot HTML may not yet have the locale picker.
+  if(support&&picker){support.bindSelect(picker,true);}
   setIntro();
   const data = window.MAKKER_DATA?.rounds;
   const nonempty = s => typeof s === 'string' && s.trim() === s && s.length > 0;

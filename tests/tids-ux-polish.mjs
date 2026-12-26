@@ -64,7 +64,8 @@ const measure = () => {
   const tl = document.querySelector('#item-host .tl'); const tr = tl ? tl.getBoundingClientRect() : null;
   const play = document.getElementById('play-screen').getBoundingClientRect();
   const a = document.activeElement; const ar = a.getBoundingClientRect();
-  const first = document.querySelector('#item-host .options .opt') || document.querySelector('#item-host .tile');
+  // mode-3 build step keeps the answered choice step's .opt buttons in the DOM, so prefer the tile bank's first tile when tiles exist
+  const first = document.querySelector('#item-host .tile') ? document.querySelector('#item-host .tile') : document.querySelector('#item-host .options .opt');
   return { barPos: bar ? getComputedStyle(bar).position : null, barBottom: Math.round(br.bottom), barVar: getComputedStyle(document.documentElement).getPropertyValue('--sd-bar-h').trim(),
     tlTop: tr ? Math.round(tr.top) : null, playTop: Math.round(play.top), scrollY: Math.round(scrollY), innerH: innerHeight,
     docH: document.documentElement.scrollHeight,

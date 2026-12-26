@@ -607,12 +607,20 @@
     ['Tidsudtryk som', R_PAST], ['En afsluttet handling', R_PAST], ['I en fortælling om afsluttede', R_PAST], ['Vaner, der hørte til en afsluttet', R_PAST],
     ['Det, der foregår nu', R_NOW], ['Vaner, der stadig gælder', R_NOW], ['Når noget gælder stadig', R_NOW],
     ['Generelle sandheder', { lit:['present'], cap:'Nu (gælder altid)' }],
-    ['Nutid kan bruges til at gøre en historisk', { lit:[], cap:'Nutid bruges om fortiden' }]
+    ['Nutid kan bruges til at gøre en historisk', { lit:[], cap:'Nutid bruges om fortiden' }],
+    ['Inden for samme tidsramme skal verberne have samme tid', R_NOW]
   ];
   TL_MODELS.present_vs_preterite = function(item, P){ return modelFrom(byNote(item, M1_RULES), P, P.display); };
   var M4_RULES = [
     ['Faste planer', R_FUT], ['Kommer til at bruges', R_FUT], ['Skal udtrykker en aftale', R_FUT], ['Bliver bruges om tilstande, der indtræder i fremtiden', R_FUT],
-    ['Har tænkt mig at', R_FUT], ['Planlagte fremtidige', R_FUT]
+    ['Har tænkt mig at', R_FUT], ['Planlagte fremtidige', R_FUT],
+    ['Er ved at udtrykker', { lit:['future'], cap:'Fremtid (lige ved at ske)' }],
+    ['Skal ikke udtrykker en pligt til at lade være', { lit:['future'], cap:'Fremtid (forbud)' }],
+    ['Skal nok udtrykker et løfte', { lit:['future'], cap:'Fremtid (løfte)' }],
+    ['Skal udtrykker pligt eller et krav fra en anden', { lit:['future'], cap:'Fremtid (pligt)' }],
+    ['Vil gerne er den almindelige måde', { lit:['future'], cap:'Fremtid (ønske/tilbud)' }],
+    ['Vil ikke udtrykker, at man nægter', { lit:['future'], cap:'Fremtid (nægtelse)' }],
+    ['Vil udtrykker egen vilje eller beslutning', { lit:['future'], cap:'Fremtid (vilje)' }]
   ];
   TL_MODELS.future = function(item, P){ return modelFrom(byNote(item, M4_RULES), P, P.display); };
   TL_MODELS.modal = function(item, P){
@@ -627,9 +635,20 @@
     ['Noget, der ikke skete i fortiden', { lit:['past'], cap:'Datid (det skete ikke)' }],
     ['Følgen af en betingelse, der ikke blev opfyldt i fortiden', { lit:['past'], cap:'Datid (det skete ikke)' }],
     ['Kontrafaktisk fortid', { lit:['past'], cap:'Datid (det skete ikke)' }],
-    ['Når betingelsen hører til fortiden, men følgen gælder nu', { lit:['past', 'present'], cap:'Datid og Nu (betingelse i fortiden, følge nu)' }]
+    ['Når betingelsen hører til fortiden, men følgen gælder nu', { lit:['past', 'present'], cap:'Datid og Nu (betingelse i fortiden, følge nu)' }],
+    ['I høflige forespørgsler bruges hvis du ville/kunne', { lit:['present'], cap:'Nu (tænkt situation)' }],
+    ['"Hvis" bruges om noget uvist, "når" om noget, der helt sikkert sker', { lit:['present', 'future'], cap:'Nu og Fremtid (åben betingelse)' }],
+    ['"Medmindre" betyder "hvis ikke"', { lit:['present', 'future'], cap:'Nu og Fremtid (åben betingelse)' }]
   ];
-  TL_MODELS.conditional = function(item, P){ return modelFrom(byNote(item, M6_RULES), P, fullText(item, P)); };
+  TL_MODELS.conditional = function(item, P){
+    var r = byNote(item, M6_RULES);
+    // "Uden hvis" inversion covers both present-hypothetical (ville + infinitiv) and past-counterfactual
+    // (var/havde + participium) under one note text; the consequence clause tells them apart.
+    if (!r && /^Uden "hvis" kan betingelsen/.test(item.note || '')){
+      r = / ville /.test(item.sentence || '') ? { lit:['present'], cap:'Nu (tænkt situation)' } : { lit:['past'], cap:'Datid (det skete ikke)' };
+    }
+    return modelFrom(r, P, fullText(item, P));
+  };
   var INF_ZONES = [
     { k:'ingen-at', name:'Ingen at', col:'past' }, { k:'at', name:'At', col:'present' }, { k:'for-at', name:'For at', col:'future' },
     { k:'ved-at', name:'Ved at', col:'past' }, { k:'til-at', name:'Til at', col:'present' }, { k:'andre', name:'Andre', col:'future' }

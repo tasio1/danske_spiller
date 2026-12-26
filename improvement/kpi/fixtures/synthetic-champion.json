@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "contractVersion": "example-7",
+  "contractSha256": "a91de3381c1b9810e0cecf53afb783e28b7385d6286016a89024f5d0ef400753",
+  "synthetic": true,
+  "scorecardId": "SYNTHETIC-champion",
+  "role": "champion",
+  "provenance": {
+    "sourceCommit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "candidateCommit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "observedCommit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "artifactSha256": "1111111111111111111111111111111111111111111111111111111111111111",
+    "corpusSha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "date": "2030-01-01",
+    "version": "synthetic-champion",
+    "owner": "synthetic-owner",
+    "device": { "name": "synthetic-device", "profile": "synthetic-profile" },
+    "settings": "synthetic-settings"
+  },
+  "defects": { "evidenceId": "SYNTHETIC-champ-defects", "items": [] },
+  "tests": [
+    { "id": "synthetic-smoke", "mandatory": true, "critical": true, "result": "pass", "evidenceId": "SYNTHETIC-champ-smoke" },
+    { "id": "synthetic-case-1", "mandatory": true, "critical": false, "result": "fail", "evidenceId": "SYNTHETIC-champ-case" }
+  ],
+  "metrics": [
+    { "metricId": "example.gate.a", "evidenceId": "SYNTHETIC-champ-gate-a", "numerator": 4, "denominator": 4, "sampleScope": "synthetic sample" },
+    { "metricId": "example.gate.b", "evidenceId": "SYNTHETIC-champ-gate-b", "numerator": 2, "denominator": 2, "sampleScope": "synthetic sample" },
+    { "metricId": "example.gate.c", "evidenceId": "SYNTHETIC-champ-gate-c", "numerator": 3, "denominator": 3, "sampleScope": "synthetic sample" },
+    { "metricId": "example.gate.optional", "evidenceId": "SYNTHETIC-champ-gate-optional", "numerator": 1, "denominator": 1, "sampleScope": "synthetic sample" },
+    { "metricId": "example.ratio.critical-a", "evidenceId": "SYNTHETIC-champ-critical-a", "numerator": 10, "denominator": 10, "sampleScope": "synthetic sample" }
+  ],
+  "measurements": [
+    { "id": "example-latency", "kind": "latency", "samples": [1000, 1000, 1000, 1000], "budget": 1200, "evidenceId": "SYNTHETIC-champ-latency", "sampleScope": "synthetic sample" },
+    { "id": "example-size", "kind": "size", "samples": [1000, 1000, 1000, 1000], "budget": 1150, "evidenceId": "SYNTHETIC-champ-size", "sampleScope": "synthetic sample" }
+  ]
+}

@@ -113,7 +113,7 @@ for (const loc of locs) {
   const h1 = [...html.matchAll(/<h1\b/gi)];
   const lang = html.match(/<html\b[^>]*lang="([^"]*)"/i)?.[1];
   const ogLocale = html.match(/<meta\s+property="og:locale"\s+content="([^"]*)"/i)?.[1];
-  const expectedLocale = /^(?:en\/|blog\/)/.test(rel) ? ['en','en_GB'] : ['da','da_DK'];
+  const expectedLocale = /^uk\/blog\//.test(rel) ? ['uk','uk_UA'] : /^pl\/blog\//.test(rel) ? ['pl','pl_PL'] : /^(?:en\/|blog\/)/.test(rel) ? ['en','en_GB'] : ['da','da_DK'];
   for (const [label,matches,seen] of [['title',title,allTitles],['description',desc,allDescriptions]]) {
     const value = matches.length === 1 ? normalizeSeoText(matches[0][1]) : '';
     check(Boolean(value) && !seen.has(value), 'unique nonempty '+label+': '+rel+(seen.has(value)?' (duplicate of '+seen.get(value)+')':''));

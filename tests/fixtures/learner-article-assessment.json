@@ -1,0 +1,159 @@
+{
+  "slugs": [
+    "telling-the-time",
+    "danish-shopping",
+    "asking-directions",
+    "danish-text-messages",
+    "conversation-help",
+    "danish-compound-words",
+    "danish-present-tense-r",
+    "danish-word-combinations",
+    "danish-english-false-friends",
+    "danish-reading-comprehension"
+  ],
+  "games": [
+    "tal-og-tid",
+    "butikslisten",
+    "kort-og-vej",
+    "beskedjagten",
+    "vaelg-et-svar",
+    "sammensatte-ord",
+    "nutids-r-vaerksted",
+    "faste-makkerpar",
+    "falske-venner",
+    "laeseforstaaelse"
+  ],
+  "questions": [
+    [
+      "Hvornår begynder undervisningen?",
+      "En ven kommer klokken 9.30. Hvilken aktivitet falder sammen med vennens ankomst?",
+      "Hvor længe før klokken 12 kører bussen?"
+    ],
+    [
+      "Hvor mange gram kartofler skal du købe, hvis du ønsker et halvt kilo?",
+      "Hvad skal du betale for to agurker til 8 kr. pr. stk.?",
+      "Hvad betyder det, at du skal købe 1 l mælk – vægt eller rumfang?"
+    ],
+    [
+      "Hvor skal du dreje, når du kommer til lyskrydset?",
+      "Hvilken bygning skal du passere på vejen til stationen?",
+      "Er stationen til højre eller til venstre, når du går mod øst?"
+    ],
+    [
+      "Hvornår skal du møde efter ændringen, kl. 9 eller kl. 10?",
+      "Hvilket lokale skal du gå til?",
+      "Skal du tage computeren med, eller gælder den del ikke længere?"
+    ],
+    [
+      "Du hørte ikke det sidste ord. Vil du bede om gentagelse eller en forklaring af betydningen?",
+      "Du hørte hele sætningen, men forstod ikke ét nyt ord. Hvilket af de fire eksempler passer bedst?",
+      "Du tror, at aftalen er i morgen. Hvordan kan du sikre dig?"
+    ],
+    [
+      "Hvordan skriver du ordet for en kage med chokolade?",
+      "Skal varm kaffe skrives sammen?",
+      "Hvordan skriver du betegnelsen for en pause ved frokosttid?"
+    ],
+    [
+      "Vi skal høre/hører radio om morgenen.",
+      "Min ven prøve/prøver at bage et brød.",
+      "Jeg elsker at danse/danser."
+    ],
+    [
+      "Vi skal ___ en beslutning om turen. (træffe / spise)",
+      "Efter to timers arbejde vil jeg ___ en pause. (tage / læse)",
+      "Under undervisningen må du gerne ___ et spørgsmål. (stille / køre)"
+    ],
+    [
+      "“Vi kan eventuelt ringe i morgen.” Er opkaldet en mulighed eller en sikker aftale?",
+      "Hvilket dansk ord passer til engelsk gift i betydningen present?",
+      "Hvad betyder aktuel i “en aktuel debat” – relevant nu eller nødvendigvis sand?"
+    ],
+    [
+      "Hvad er tekstens hovedidé? Vælg mellem en vejrmelding, en ændret aftale mellem venner eller en beskrivelse af et bibliotek.",
+      "Hvor og hvornår skal vennerne begynde at mødes?",
+      "Hvad er den mest sandsynlige grund til, at Nora foreslår biblioteket frem for parken? Find den information, der støtter dit svar."
+    ]
+  ],
+  "answers": [
+    "**Svar:** 1. Klokken 8.15, fordi kvart over betyder 15 minutter efter. 2. Pausen: halv ti betyder 9.30. 3. 15 minutter før, altså 11.45.",
+    "**Svar:** 1. 500 g, fordi et kilo er 1.000 g. 2. 16 kr., fordi prisen gælder hvert stykke. 3. Rumfang: liter er en enhed for, hvor meget noget fylder.",
+    "**Svar:** 1. Til højre, fordi det er den angivne bevægelse ved krydset. 2. Biblioteket, fordi forbi betyder, at du skal passere det på din vej. 3. Til venstre, fordi stationen ligger på nordsiden af vejen.",
+    "**Svar:** 1. Kl. 10, fordi der står i stedet i den nyeste besked. 2. Lokale 5, fordi stedet også er ændret. 3. Ja, fordi stadig viser, at den tidligere instruktion fortsat gælder.",
+    "**Svar:** 1. Bed om gentagelse, fordi det ukendte er, hvad der blev sagt. 2. “Hvad betyder det ord?” fordi problemet er ordets betydning. 3. Brug spørgsmålet med mener du, så den anden kan bekræfte eller rette tidspunktet.",
+    "**Svar:** 1. Chokoladekage. Chokolade er første led i en sammensætning med kage. 2. Varm kaffe. Varm er et tillægsord, der beskriver kaffen, så vi beholder mellemrummet. 3. Frokostpause. Det er én type pause.",
+    "**Svar:** 1. Høre. Vi skal spise er muligt, mens vi skal spiser ikke er det. 2. Prøver. Min ven spiser – det er det bøjede verbum. 3. Danse. Efter at i netop denne konstruktion bruger vi infinitiv: jeg elsker at spise.",
+    "**Svar:** 1. Træffe, fordi det beskriver handlingen at vælge eller beslutte noget. 2. Tage, fordi tage en pause er en naturlig forbindelse. 3. Stille, fordi vi bruger stille et spørgsmål, når vi beder om et svar.",
+    "**Svar:** 1. En mulighed. Eventuelt gør forslaget betinget eller åbent. 2. Gave. Det er ordet for noget, du giver til en anden. 3. Relevant nu. Aktuel fortæller ikke i sig selv, om alle påstande i debatten er sande.",
+    "**Svar:** 1. En ændret aftale mellem venner. Vejret og biblioteket er dele af den større fortælling. 2. På biblioteket klokken 14. Amir kommer først senere, klokken 15. 3. Der ventes regn og kraftig vind, så et indendørs arrangement virker som et oplagt alternativ. Det er en rimelig fortolkning af teksten, ikke en direkte udtalelse om Noras tanker."
+  ],
+  "examples": [
+    [
+      "Klokken er kvart over to. (14.15)",
+      "Klokken er halv tre. (14.30)",
+      "Klokken er kvart i tre. (14.45)",
+      "Klokken er tre. (15.00)"
+    ],
+    [
+      "500 g kartofler",
+      "1 l mælk",
+      "2 stk. agurker",
+      "1 pakke pasta"
+    ],
+    [
+      "Gå ligeud til lyskrydset.",
+      "Drej til højre ved bageren.",
+      "Fortsæt forbi biblioteket.",
+      "Stationen ligger på venstre hånd."
+    ],
+    [
+      "Vi mødes kl. 10 i lokale 4.",
+      "Mødet er rykket til kl. 11.",
+      "Træningen er aflyst i dag.",
+      "Husk at give besked senest fredag."
+    ],
+    [
+      "Undskyld, kan du sige det igen?",
+      "Kan du tale lidt langsommere?",
+      "Hvad betyder det ord?",
+      "Mener du, at vi skal mødes i morgen?"
+    ],
+    [
+      "cykel + hjelm → cykelhjelm",
+      "mad + pakke → madpakke",
+      "kaffe + kop → kaffekop",
+      "fødselsdag + s + kage → fødselsdagskage"
+    ],
+    [
+      "Jeg vil lære dansk. (infinitiv)",
+      "Jeg lærer dansk hver dag. (nutid)",
+      "Du skal køre forsigtigt. (infinitiv)",
+      "Du kører forsigtigt. (nutid)"
+    ],
+    [
+      "Vi træffer en beslutning på fredag. (vælger, hvad vi vil gøre)",
+      "Jeg tager en pause efter mødet. (holder en kort pause)",
+      "Hun holder sin aftale. (gør det, hun har aftalt)",
+      "Vi stiller et spørgsmål til læreren. (beder om information)"
+    ],
+    [
+      "Vi kan eventuelt mødes på onsdag.",
+      "Det er et aktuelt emne på arbejdet.",
+      "Min søster er gift.",
+      "Jeg købte en gave til min ven."
+    ],
+    []
+  ],
+  "levels": [
+    "A1–A2",
+    "A1–A2",
+    "A1–A2",
+    "A1–A2",
+    "A2",
+    "A2–B1",
+    "A2–B1",
+    "A2–B1",
+    "A2–B1",
+    "B1–B2"
+  ]
+}

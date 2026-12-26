@@ -82,6 +82,8 @@ jobs:
           name: site-${{ github.sha }}
       - name: Test the actual release files
         run: CHROME_PATH="$(command -v google-chrome)" node tests/release-browser.mjs
+      - name: Verify all four learner blog editions on the actual release
+        run: CHROME_PATH="$(command -v google-chrome)" node tests/learner-blog-browser.mjs
       - name: Test six newly integrated games on the same release artifact
         run: |
           export CHROME_PATH="$(command -v google-chrome)"

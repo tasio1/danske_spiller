@@ -227,6 +227,11 @@ html.sd-page #game:has(#timerPill:not(.hidden)) #progress-bar { display: none; }
 html.sd-page #game:has(#timerPill:not(.hidden)) .score-progress { flex: 0 1 auto; }
 html.sd-page #game .hint { margin: 2px 0 6px; min-height: 0; font-size: 14px; }
 html.sd-page #game .hint strong { font-weight: 700; color: var(--sd-text); }
+html.sd-page #game .hint .cue-lemma {
+  display: block; font-family: var(--sd-font-display); font-size: clamp(28px, 7vw, 34px);
+  line-height: 1.15; margin: 0 0 5px; overflow-wrap: anywhere;
+}
+html.sd-page #game .hint .cue-form { display: block; }
 html.sd-page #game #trans:empty { display: none; }
 html.sd-page #game:has(#flashCard:not(.hidden)) .word-row,
 html.sd-page #game:has(#matchBox:not(.hidden)) .word-row { display: none; }

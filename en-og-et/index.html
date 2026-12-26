@@ -1051,8 +1051,17 @@ const progressLabels={da:"Fremskridt",en:"Progress",uk:"Прогрес",pl:"Post
 function paintFormCue(form,lemma){
   const label=localeCode()==="uk"?compactUkForms[form]||tr(form):tr(form);
   hintEl.replaceChildren();
-  if(lemma){const word=document.createElement("strong");word.lang="da";word.textContent=lemma;hintEl.append(word," · ");}
-  hintEl.append(label);
+  const wordRow=wordEl.parentElement;
+  if(lemma){
+    // In a sentence task the Danish lemma is the focal word, followed by its form and context.
+    if(hintEl.nextElementSibling!==wordRow)wordRow.before(hintEl);
+    const word=document.createElement("strong");word.className="cue-lemma";word.lang="da";word.textContent=lemma;
+    const formLabel=document.createElement("span");formLabel.className="cue-form";formLabel.textContent=label;
+    hintEl.append(word," ",formLabel);
+  }else{
+    if(wordRow.nextElementSibling!==hintEl)wordRow.after(hintEl);
+    hintEl.append(label);
+  }
 }
 function setProgress(done,total){
   progressEl.style.width=(total?done/total*100:0)+"%";
@@ -1184,6 +1193,8 @@ function startMode(m){
 }
 
 function hideAllInputs(){
+  // Other modes show their assessed word first; reset the sentence-specific reading order.
+  wordEl.parentElement.after(hintEl);
   enetButtons.classList.add("hidden");typeRow.classList.add("hidden");
   optionsBox.classList.add("hidden");flashCard.classList.add("hidden");
   flashTip.classList.add("hidden");matchBox.classList.add("hidden");

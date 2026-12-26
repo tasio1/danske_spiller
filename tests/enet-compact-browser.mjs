@@ -20,6 +20,8 @@ const forms={
 const score={da:'Point: ',en:'Score: ',uk:'Бали: ',pl:'Punkty: '};
 const streak={da:'Serie: ',en:'Streak: ',uk:'Серія: ',pl:'Seria: '};
 const progress={da:'Fremskridt',en:'Progress',uk:'Прогрес',pl:'Postęp'};
+const placeholders={da:'Svar',en:'Answer',uk:'Відповідь',pl:'Odpowiedź'};
+const inputNames={da:'Skriv her...',en:'Type here...',uk:'Напишіть тут...',pl:'Wpisz tutaj...'};
 const lang=async(p,l)=>{await p.evaluate(l=>Sjovt.locale.set(l),l);assert.equal(await p.evaluate(()=>localeCode()),l);};
 const click=async(p,s)=>{await p.waitForSelector(s,{visible:true});await p.$eval(s,e=>e.click());};
 const text=(p,s)=>p.$eval(s,e=>e.textContent.trim());
@@ -59,6 +61,9 @@ async function hud(p,l,done,correct,streakValue,total=12){
  assert.ok(Math.abs(h.fill-done/total*100)<0.001,'actual completed-question fill');assert.ok(!h.overflow,'horizontal overflow');
 }
 async function cue(p,l){
+ await p.evaluate(()=>document.fonts.ready);
+ const inputGeometry=await p.evaluate(()=>{const i=document.querySelector('#answerInput'),s=getComputedStyle(i,'::placeholder'),cs=getComputedStyle(i),measure=document.createElement('canvas').getContext('2d'),button=document.querySelector('#submitBtn');measure.font=s.fontWeight+' '+s.fontSize+' '+s.fontFamily;return {placeholder:i.placeholder,name:i.getAttribute('aria-label'),available:i.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight),text:measure.measureText(i.placeholder).width,input:i.getBoundingClientRect().height,button:button.getBoundingClientRect().height,typedFont:parseFloat(cs.fontSize)};});
+ assert.equal(inputGeometry.placeholder,placeholders[l]);assert.equal(inputGeometry.name,inputNames[l]);assert(inputGeometry.available>=inputGeometry.text&&inputGeometry.input>=44&&inputGeometry.button>=44&&inputGeometry.typedFont>=20,'complete visible short placeholder and sufficiently large input/submit with readable typed answer');
  const c=await p.evaluate(()=>{const w=document.querySelector('#word'),h=document.querySelector('#hint'),i=document.querySelector('#answerInput');return {form:current.form,lemma:current.lemma,word:w.textContent,raw:current.s.replace('___',''),hint:h.textContent.trim(),lemmaLang:h.querySelector('strong')?.lang,desc:i.getAttribute('aria-describedby'),order:h.getBoundingClientRect().bottom<=w.getBoundingClientRect().top+1&&h.nextElementSibling===w.parentElement,wordSize:parseFloat(getComputedStyle(w).fontSize),lemmaSize:parseFloat(getComputedStyle(h.querySelector('.cue-lemma')).fontSize),cueSize:parseFloat(getComputedStyle(h.querySelector('.cue-form')).fontSize),gap:w.querySelector('.sd-gap')!==null};});
  assert.equal(c.hint,c.lemma+' '+forms[l][c.form]);assert.equal(c.lemmaLang,'da');assert.equal(c.desc,'hint');assert(c.order&&c.lemmaSize>=28&&c.lemmaSize>c.wordSize&&c.wordSize>c.cueSize&&c.gap,'prominent Danish lemma first, concise form then contextual sentence in visual and reading order');
  assert.equal(c.word.replace(/\s+/g,' ').trim(),c.raw.replace(/\s+/g,' ').trim());

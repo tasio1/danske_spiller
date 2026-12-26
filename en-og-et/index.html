@@ -422,7 +422,7 @@
       </div>
 
       <div class="answer-row hidden" id="typeRow">
-        <input type="text" id="answerInput" lang="da" aria-label="Skriv her..." aria-describedby="hint" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Skriv her...">
+        <input type="text" id="answerInput" lang="da" aria-label="Skriv her..." aria-describedby="hint" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Svar">
         <button id="submitBtn">Svar</button>
       </div>
 
@@ -1048,6 +1048,7 @@ function tr(key,values={}){
 // Standalone Ukrainian form labels use the nominative rather than the old imperative's accusative.
 const compactUkForms={"ubestemt ental":"неозначена форма однини","bestemt ental":"означена форма однини","ubestemt flertal":"неозначена форма множини","bestemt flertal":"означена форма множини"};
 const progressLabels={da:"Fremskridt",en:"Progress",uk:"Прогрес",pl:"Postęp"};
+const answerPlaceholders={da:"Svar",en:"Answer",uk:"Відповідь",pl:"Odpowiedź"};
 function paintFormCue(form,lemma){
   const label=localeCode()==="uk"?compactUkForms[form]||tr(form):tr(form);
   hintEl.replaceChildren();
@@ -1105,7 +1106,7 @@ function paintLocale(){
   const countStr=tr("{n} navneord · 100 modsætninger · 100 synonymer",{n:'<span id="wordCount">'+WORDS.length+'</span>'});
   document.querySelector(".count-note").innerHTML=countStr;
   const icon=document.querySelector("[data-label]");if(icon){icon.dataset.label=tr("Ikon");icon.setAttribute("aria-label",tr("Ikon"));}
-  progressBar.setAttribute("aria-label",progressLabels[loc]||progressLabels.da);answerInput.placeholder=tr("Skriv her...");answerInput.setAttribute("aria-label",tr("Skriv her..."));
+  progressBar.setAttribute("aria-label",progressLabels[loc]||progressLabels.da);answerInput.placeholder=answerPlaceholders[loc]||answerPlaceholders.da;answerInput.setAttribute("aria-label",tr("Skriv her..."));
   flashCard.setAttribute("aria-label",tr("Vend kortet"));document.querySelector(".sd-next").setAttribute("aria-label",tr("Øv videre"));
   // Shared chrome owns its own locale. Game controls and optional glosses carry their correct language.
   document.querySelectorAll(".book .dc-tts-button").forEach(b=>{b.title=tr("Lyt");b.setAttribute("aria-label",tr("Lyt"));b.lang=loc;});

@@ -232,6 +232,11 @@ html.sd-page #game .hint .cue-lemma {
   line-height: 1.15; margin: 0 0 5px; overflow-wrap: anywhere;
 }
 html.sd-page #game .hint .cue-form { display: block; }
+/* Keep room for a learner's typed answer even with longer translated submit labels. */
+@media(max-width:480px) {
+  html.sd-page #game .answer-row input { padding-inline: 8px; }
+  html.sd-page #game .answer-row button { padding-inline: 12px; font-size: 18px; }
+}
 html.sd-page #game #trans:empty { display: none; }
 html.sd-page #game:has(#flashCard:not(.hidden)) .word-row,
 html.sd-page #game:has(#matchBox:not(.hidden)) .word-row { display: none; }

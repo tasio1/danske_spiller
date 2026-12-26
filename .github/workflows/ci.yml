@@ -91,6 +91,7 @@ jobs:
           node tests/localization-pilot.mjs
           node tests/localization-mixed-cache.mjs
           node tests/visible-language-flags.mjs
+          node tests/selected-logo.mjs
           node tests/vaelg-theme.mjs
           node tests/nutids-theme.mjs
           node tests/falske-venner.mjs

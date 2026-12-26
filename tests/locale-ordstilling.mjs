@@ -41,9 +41,24 @@ try{
   const {page:r,issues:resultIssues}=await openGame(b,game,{viewport:'mobile',reducedMotion:true,init:()=>{localStorage.removeItem('dwod_progress_v1');localStorage.setItem('sd.locale.v1','en');}});
   await r.click('#mapGrid button');
   for(let i=0;i<3;i++){
-    await r.evaluate(()=>{const buttons=[...document.querySelectorAll('#pool .tile')];[...cur.correct].reverse().forEach(t=>buttons.find(n=>n.textContent===t&&!n.classList.contains('used')).click());document.querySelector('#checkBtn').click();});
-    await r.click('#nextBtn');
+    const before=await r.evaluate(()=>G.lives);
+    await r.evaluate(()=>{
+      const norm=a=>a.join(' ').toLowerCase();
+      const accepted=[cur.correct,...(cur.item.alt||[]).map(a=>Array.isArray(a)?a:a.split(' '))].map(norm);
+      const original=cur.correct.slice();
+      const candidates=[original.slice().reverse(),...original.map((_,j)=>original.slice(j).concat(original.slice(0,j))),...original.slice(0,-1).map((_,j)=>{const copy=original.slice();[copy[j],copy[j+1]]=[copy[j+1],copy[j]];return copy;})];
+      const wrong=candidates.find(a=>!accepted.includes(norm(a)));
+      if(!wrong)throw new Error('No genuinely wrong permutation for this case');
+      const buttons=[...document.querySelectorAll('#pool .tile')];
+      wrong.forEach(t=>{const tile=buttons.find(n=>n.textContent===t&&!n.classList.contains('used'));if(!tile)throw new Error('Missing matching tile');tile.click();});
+      const check=document.querySelector('#checkBtn');if(check.disabled)throw new Error('Incomplete wrong permutation');check.click();
+    });
+    assert.equal(await r.evaluate(()=>G.lives),before-1,'wrong answer must consume precisely one life');
+    assert.ok(await r.$eval('#answer',e=>e.classList.contains('no')),'wrong assessment feedback');
+    await r.waitForSelector('#nextBtn',{visible:true});
+    await r.$eval('#nextBtn',e=>e.click());
   }
+  await r.waitForSelector('#completeArea .bigstamp',{visible:true});
   assert.equal(await read(r,'#completeArea .bigstamp'),cat.en.messages.reopen);const result=await snapshot(r);await select(r,'uk');assert.equal(await read(r,'#completeArea .bigstamp'),cat.uk.messages.reopen);assert.equal(await read(r,'#completeArea h2'),cat.uk.cases['1'].title);assert.deepEqual(await snapshot(r),result);assert.deepEqual(resultIssues.filter(x=>x.startsWith('pageerror:')),[]);await r.close();
   console.log('PASS 12 cases + weak/final mode + failed case result; 304 exact assessed sentences, complete bilingual support catalog');
 } finally { await b.close(); }

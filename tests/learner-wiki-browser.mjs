@@ -58,13 +58,29 @@ try{
    await withPage(width,theme,async page=>{
     const prefix=width===390?'/':'/preview/';
     await go(page,wiki(lang,prefix));await inspect(page,lang,prefix);
-    // Native jump navigation and keyboard activation.
-    await page.$eval('.wiki-jump a:last-child',e=>e.focus());await page.keyboard.press('Enter');
-    assert.equal(new URL(page.url()).hash,'#level-b2');
-    assert.ok(await page.evaluate(()=>document.getElementById('level-b2').getBoundingClientRect().top>=document.querySelector('.sd-bar').getBoundingClientRect().bottom-1),'jump heading visible below sticky bar');
-    await page.$eval('.wiki-jump a:nth-child(2)',e=>e.focus());await page.keyboard.press('Enter');
-    assert.equal(new URL(page.url()).hash,'#level-a2');
-    assert.ok(await page.evaluate(()=>document.getElementById('level-a2').getBoundingClientRect().top>=document.querySelector('.sd-bar').getBoundingClientRect().bottom-1),'mid-guide jump heading visible below sticky bar');
+    // Native keyboard activation may complete before Chromium sends its same-document
+    // navigation event to Puppeteer. Arm the navigation waiter before Enter, then
+    // require the real DOM fragment and the target heading's settled visible position.
+    // No repeat activation: an unfocused link, wrong fragment or obscured heading fails.
+    async function jumpTo(id) {
+     const href='#'+id,selector='.wiki-jump a[href="'+href+'"]';
+     await page.$eval(selector,e=>e.focus());
+     assert.equal(await page.evaluate(()=>document.activeElement?.getAttribute('href')),href,'focused intended jump link');
+     await Promise.all([page.waitForNavigation({waitUntil:'domcontentloaded',timeout:5000}),page.keyboard.press('Enter')]);
+     await page.waitForFunction(target=>{
+      const heading=document.getElementById(target),bar=document.querySelector('.sd-bar');
+      if(!heading||!bar||location.hash!=='#'+target)return false;
+      const rect=heading.getBoundingClientRect();
+      return rect.top>=bar.getBoundingClientRect().bottom-1&&rect.bottom<=innerHeight+1;
+     },{timeout:5000},id);
+     assert.equal(new URL(page.url()).hash,href,'jump reaches intended fragment');
+     assert.ok(await page.evaluate(target=>{
+      const rect=document.getElementById(target).getBoundingClientRect();
+      return rect.top>=document.querySelector('.sd-bar').getBoundingClientRect().bottom-1&&rect.bottom<=innerHeight+1;
+     },id),'jump heading visible below sticky bar');
+    }
+    await jumpTo('level-b2');
+    await jumpTo('level-a2');
     const dest=langs[(langs.indexOf(lang)+1)%langs.length];
     const clicked=page.waitForNavigation({waitUntil:'load'});await page.click('.blog-languages a[lang="'+dest+'"]');await clicked;
     assert.equal(new URL(page.url()).pathname,wiki(dest,prefix));assert.equal(await page.evaluate(()=>localStorage.getItem('sd.locale.v1')),dest);

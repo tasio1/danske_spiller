@@ -63,7 +63,7 @@
     sections[0].querySelector("h2").textContent=copy.games;
     sections[1].querySelector("h2").textContent=copy.more;
     links[0].textContent=copy.blog;links[0].lang=locale;links[0].hreflang=locale;links[0].setAttribute("data-blog-locale",locale);
-    links[1].textContent=copy.guides;links[1].lang=locale;
+    links[1].textContent=copy.guides;links[1].lang=locale;links[1].hreflang="en";
     drawer.querySelector(".sd-drawer-close").setAttribute("aria-label",copy.close);
 
     var btn = doc.createElement("button");

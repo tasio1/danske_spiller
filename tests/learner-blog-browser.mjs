@@ -106,6 +106,8 @@ try {
    await page.evaluate(l=>window.Sjovt.locale.set(l),lang);
    assert.equal(await page.$eval('[data-learner-blog]',e=>new URL(e.href).pathname),pathFor(lang));
    assert.equal(await page.$eval('[data-learner-blog]',e=>e.lang),lang);
+   assert.equal(await page.$eval('.sd-panel--hl a[href="en/index.html"]',e=>e.lang),lang==='da'?'en':lang);
+   assert.equal(await page.$eval('.sd-drawer-section:last-child a:last-child',e=>e.hreflang),'en');
    assert.equal(await page.$eval('.sd-drawer-section:last-child a',e=>new URL(e.href).pathname),pathFor(lang));
   }
   await go(page,pathFor('uk',fixture.slugs[0]));

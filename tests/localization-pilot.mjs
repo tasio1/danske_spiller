@@ -13,6 +13,8 @@ assert.deepEqual(Object.keys(catalog.en).sort(),keys);assert.deepEqual(Object.ke
 const ids=rounds.flatMap(r=>r.items.map(q=>q.id)).sort();
 for(const code of ['en','uk'])assert.deepEqual(Object.keys(catalog.explanations[code]).sort(),ids);
 assert.ok(catalog.uk.title.includes('Слова'));assert.ok(catalog.explanations.uk.H1.includes('щіткою'));
+assert.equal(catalog.explanations.uk.A2,'Повідомляють когось, коли цій людині потрібно отримати інформацію.');
+assert.equal(catalog.uk.retry,'Опрацювати помилки');
 const mime={'.html':'text/html;charset=utf-8','.js':'text/javascript;charset=utf-8','.css':'text/css;charset=utf-8','.woff2':'font/woff2','.svg':'image/svg+xml','.png':'image/png'};
 const server=createServer(async(req,res)=>{
  try{let pathname=new URL(req.url,'http://127.0.0.1').pathname;if(pathname.endsWith('/'))pathname+='index.html';const file=resolve(root,'.'+decodeURIComponent(pathname));if(!file.startsWith(root+sep))throw Error('path');res.writeHead(200,{'Content-Type':mime[extname(file)]||'application/octet-stream'});res.end(await fs.readFile(file));}catch{res.writeHead(404);res.end();}

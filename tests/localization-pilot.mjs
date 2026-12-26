@@ -77,7 +77,7 @@ try{
    }
   }
   await change(p,'uk');await p.reload({waitUntil:'networkidle0'});assert.equal(await selected(p),'uk');
-  await p.goto(origin+'/',{waitUntil:'networkidle0'});assert.equal(await p.$eval('#sd-drawer select',e=>e.value),'uk');assert.match(await txt(p,'#sd-drawer .sd-locale-notice'),/Faste makkerpar/);
+  await p.goto(origin+'/',{waitUntil:'networkidle0'});assert.equal(await p.$eval('#sd-drawer select',e=>e.value),'uk');assert.match(await txt(p,'#sd-drawer .sd-locale-notice'),/Усі 25 ігор/);
   assert.deepEqual(errors,[]);assert.deepEqual(remote,[]);await ctx.close();
  }
  for(const config of [{blocked:true},{missing:true}]){

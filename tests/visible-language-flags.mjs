@@ -49,9 +49,16 @@ try{
   for(const code of ['uk','en','da']){
    await select(p,width,code,true);
    const desc=code==='da'?'Vælg en spiltype':catalog[code].gameType;
-   assert.equal(await read(p,'#spil h2'),desc);assert.deepEqual(await p.$$eval('#games .card',cards=>cards.map(c=>[c.getAttribute('href'),c.querySelector('h3').textContent])),original);
+   assert.equal(await read(p,'#spil h2'),desc);const displayed=await p.$$eval('#games .card',cards=>cards.map(c=>[c.getAttribute('href'),c.querySelector('h3').textContent,c.querySelector('h3').lang]));
+   assert.deepEqual(displayed.map(x=>x[0]),original.map(x=>x[0]));
+   if(code==='da')assert.deepEqual(displayed.map(x=>x.slice(0,2)),original);
+   else assert.ok(displayed.every((x,i)=>x[2]===code&&x[1]!==original[i][1]),'25 titles localized for '+code);
+   await p.click('.sd-menu-btn');
+   const drawerTitles=await p.$$eval('.sd-drawer-section:first-of-type a',as=>as.map(a=>[a.textContent,a.lang]));
+   assert.equal(drawerTitles.length,25);assert.ok(drawerTitles.every(x=>x[1]===code));
+   await p.click('.sd-drawer-close');
    const labels=await p.$$eval('#games .sd-card-support',es=>es.map(e=>e.textContent));
-   if(code==='da')assert.equal(labels.length,0);else{assert.equal(await read(p,'.hero-text p'),catalog[code].heroText);assert.equal(labels.filter(x=>x===catalog[code].legacy).length,24);assert.equal(labels.filter(x=>x===catalog[code].pilot).length,1);assert.equal(await read(p,'#games .card:first-child .desc'),catalog[code].descriptions[urls[0]]);assert.equal(await read(p,'#games .card:first-child .tags .sd-badge'),catalog[code].types.Vendinger||catalog[code].types['Vendinger']);}
+   if(code==='da')assert.equal(labels.length,0);else{assert.equal(await read(p,'.hero-text p'),catalog[code].heroText);assert.equal(labels.filter(x=>x===catalog[code].legacy).length,0);assert.equal(labels.filter(x=>x===catalog[code].pilot).length,25);assert.equal(await read(p,'#games .card:first-child .desc'),catalog[code].descriptions[urls[0]]);assert.equal(await read(p,'#games .card:first-child .tags .sd-badge'),catalog[code].types.Vendinger||catalog[code].types['Vendinger']);}
    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
   }
   await select(p,width,'uk');await p.screenshot({path:'test-output/flags-home-uk-'+width+'-'+mode+'.png'});
@@ -67,7 +74,7 @@ try{
   await p.screenshot({path:'test-output/flags-pilot-uk-'+width+'-'+mode+'.png'});
   await p.click('#next');await select(p,width,'da');assert.match(await read(p,'#counter'),/2 af 6/);
   await p.reload({waitUntil:'networkidle0'});assert.equal(await selected(p),'da');await select(p,width,'en');await go(p,'/');assert.equal(await selected(p),'en');assert.equal(await read(p,'#spil h2'),catalog.en.gameType);
-  await go(p,'/falske-venner/index.html');await inspectFlags(p,width);await select(p,width,'uk');await p.click('.sd-menu-btn');assert.match(await read(p,'#sd-drawer .sd-locale-notice'),/ще не перекладено/);await p.click('.sd-drawer-close');
+  await go(p,'/falske-venner/index.html');await inspectFlags(p,width);await select(p,width,'uk');await p.click('.sd-menu-btn');assert.match(await read(p,'#sd-drawer .sd-locale-notice'),/Завдання данською/);await p.click('.sd-drawer-close');
   assert.equal(await p.$eval('html',e=>e.lang),'da');assert.deepEqual(errors,[]);assert.deepEqual(external,[]);await ctx.close();
  }
  // Stale styles: exact former CSS bytes minus only the new appended flag rules.
@@ -78,5 +85,5 @@ try{
  await go(p,'/faste-makkerpar/index.html');assert.equal((await p.$$('.sd-flags')).length,0);assert.equal((await p.$$('#locale-picker select')).length,1);await p.select('#locale-picker select','uk');assert.match(await read(p,'#intro-title'),/Слова/);assert.deepEqual(errors,[]);await ctx.close();
  // No JavaScript: canonical static Danish cards and links still available.
  const nojs=await browser.newPage();await nojs.setJavaScriptEnabled(false);await nojs.goto(origin+'/',{waitUntil:'load'});assert.equal((await nojs.$$('#games .card')).length,25);assert.equal(await read(nojs,'#spil h2'),'Vælg en spiltype');await nojs.close();
- console.log('PASS '+checks+' visible flag language switches, 6 viewport/theme combinations, 25 catalogue descriptions/availability links, keyboard states, homepage↔pilot persistence, Danish answer integrity, legacy notice, stale CSS/native fallback, no-JS static homepage');
+ console.log('PASS '+checks+' visible flag language switches, 6 viewport/theme combinations, 25 catalogue descriptions/availability links, keyboard states, homepage↔pilot persistence, Danish answer integrity, fully localized notice, stale CSS/native fallback, no-JS static homepage');
 }finally{await browser.close();await new Promise(r=>server.close(r));}

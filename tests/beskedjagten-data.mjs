@@ -24,7 +24,7 @@ for (const row of pack) {
   assert.notEqual(format(row,row.old),format(row,row.new));
 }
 const file = readFileSync(new URL('index.html',folder),'utf8');
-for (const label of ['lang="da"','<link rel="canonical" href="https://sjovtdansk.dk/beskedjagten/index.html">','<h1 class="sd-h1">Beskedjagten</h1>'])
+for (const label of ['lang="da"','<link rel="canonical" href="https://sjovtdansk.dk/beskedjagten/index.html">','<h1 class="sd-h1" data-i18n="title">Beskedjagten</h1>'])
   assert.ok(file.includes(label),label);
 assert.ok(!/name="robots"[^>]*noindex/i.test(file));
 assert.equal((file.match(/<h1\b/g)||[]).length,1);

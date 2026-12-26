@@ -136,11 +136,34 @@ function hrefToCanonical(href,base,locs){
   pathForUrl(url,locs);
   return url;
 }
+// Respect generic and named search-crawler noindex/none, regardless of
+// attribute ordering, case, quoting or entities. Do not inspect JS strings.
+function indexable(html){
+  const head=html.match(/<head\b[^>]*>([\s\S]*?)<\/head\s*>/i)?.[1];
+  assert.ok(head,'missing HTML head');
+  const metadata=head.replace(/<!--[\s\S]*?-->/g,'').replace(/<(?:script|style)\b[^>]*>[\s\S]*?<\/(?:script|style)\s*>/gi,'');
+  const tags=metadata.matchAll(/<meta\b(?:[^"'<>]|"[^"]*"|'[^']*')*>/gi);
+  for(const [tag] of tags){
+    const attrs=new Map();
+    const raw=tag.replace(/^<meta\b/i,'').replace(/\/?>$/,'');
+    for(const m of raw.matchAll(/([^\s"'<>/=]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'=<>\x60]+)))?/g)){
+      const key=m[1].toLowerCase();
+      const value=m[2]??m[3]??m[4]??'';
+      const decoded=value.replace(/&#(x[0-9a-f]+|\d+);/gi,(_,n)=>String.fromCodePoint(n[0].toLowerCase()==='x'?parseInt(n.slice(1),16):Number(n)));
+      if(!attrs.has(key))attrs.set(key,[]);
+      attrs.get(key).push(decoded.toLowerCase().trim());
+    }
+    const names=attrs.get('name')||[];
+    if(!names.some(n=>['robots','googlebot','googlebot-news','bingbot','oai-searchbot','chatgpt-user'].includes(n)))continue;
+    if((attrs.get('content')||[]).some(v=>v.split(/[\s,]+/).some(t=>t==='noindex'||t==='none')))return false;
+  }
+  return true;
+}
 function pageInfo(read,rel,locs){
   const html=read(rel);const url=SITE+rel;
   assert.equal(canonical(html),url,'canonical '+rel);
   pathForUrl(url,locs);
-  assert.ok(!/<meta\b[^>]*name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(html),'noindex '+rel);
+  assert.ok(indexable(html),'noindex '+rel);
   const lang=html.match(/<html\b[^>]*lang="([^"]+)"/i)?.[1];
   assert.ok(LANGS.includes(lang),'unknown language');
   const title=cleanText(html.match(/<title>([\s\S]*?)<\/title>/i)?.[1]);

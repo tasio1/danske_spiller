@@ -48,6 +48,11 @@ function sourceMutation(label,rel,change){
  console.log('PASS reject source '+label);
 }
 sourceMutation('noindex canonical game','kort-og-vej/index.html',s=>s.replace('<head>','<head><meta name="robots" content="noindex">'));
+sourceMutation('reversed attribute order generic noindex','kort-og-vej/index.html',s=>s.replace('<head>','<head><meta content="noindex, follow" name="robots">'));
+sourceMutation('named Googlebot noindex','kort-og-vej/index.html',s=>s.replace('<head>','<head><meta content="noindex" name="googlebot">'));
+sourceMutation('named OAI search none and mixed-case attributes','kort-og-vej/index.html',s=>s.replace('<head>',"<head><META CONTENT='none' NAME='OAI-SearchBot'>"));
+sourceMutation('unquoted relevant crawler noindex','kort-og-vej/index.html',s=>s.replace('<head>','<head><meta content=noindex name=bingbot>'));
+sourceMutation('encoded noindex directive','kort-og-vej/index.html',s=>s.replace('<head>','<head><meta content="no&#105;ndex" name="robots">'));
 sourceMutation('private sitemap route','sitemap.xml',s=>s.replace('</urlset>','<url><loc>https://sjovtdansk.dk/private/draft.html</loc></url></urlset>'));
 sourceMutation('wrong wiki level','wiki/index.html',s=>s.replace('data-level="A1–A2"','data-level="B1–B2"'));
 sourceMutation('wrong article language','uk/blog/telling-the-time/index.html',s=>s.replace('<html lang="uk"','<html lang="pl"'));

@@ -19,18 +19,21 @@ const fixtures=[
  ['laeseforstaaelse/index.html','lf-fb-box','::before','Not correct','Неправильно']
 ];
 try{
- for(const [route,cls,pseudo,en,uk] of fixtures){
+ const polish=['POPRAWNIE','WYBRANO','NIEPOPRAWNIE','POPRAWNIE','Wybierz poniżej słowa we właściwej kolejności.','NIEPOPRAWNIE','AKTA SPRAWY','WERDYKT','POPRAW CZAS','poprawnie','CZAS','Niepoprawnie'];
+ for(const [i,[route,cls,pseudo,en,uk]] of fixtures.entries()){
   const p=await browser.newPage();await p.goto(pathToFileURL(resolve(root,route)).href,{waitUntil:'load'});
   assert.ok(await p.evaluate(()=>document.documentElement.hasAttribute('data-sd-locale-ready')),route+' not ready');
   const actual=await p.evaluate(({cls,pseudo})=>{
    const probe=document.createElement('span');probe.className=cls;document.body.appendChild(probe);
    Sjovt.locale.set('en');const en=getComputedStyle(probe,pseudo).content;
    Sjovt.locale.set('uk');const uk=getComputedStyle(probe,pseudo).content;
-   probe.remove();return {en,uk};
+   Sjovt.locale.set('pl');const pl=getComputedStyle(probe,pseudo).content;
+   probe.remove();return {en,uk,pl};
   },{cls,pseudo});
   assert.ok(actual.en.includes(en),route+' '+cls+' '+actual.en);
   assert.ok(actual.uk.includes(uk),route+' '+cls+' '+actual.uk);
+  assert.ok(actual.pl.includes(polish[i]),route+' '+cls+' '+actual.pl);
   await p.close();
  }
- console.log('PASS',fixtures.length,'theme-generated captions in English and Ukrainian');
+ console.log('PASS',fixtures.length,'theme-generated captions in English, Ukrainian and Polish');
 }finally{await browser.close();}

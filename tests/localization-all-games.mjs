@@ -16,9 +16,10 @@ try{
   const p=await browser.newPage(),errors=errorsFor(p);await p.setViewport({width,height:900});await p.emulateMediaFeatures([{name:'prefers-reduced-motion',value:'reduce'}]);await go(p,u);
   assert.ok(await p.evaluate(()=>document.documentElement.hasAttribute('data-sd-locale-ready')),u+': game runtime did not register complete catalog');
   const titles={};
-  for(const code of ['da','en','uk']){
+  for(const code of ['da','en','uk','pl']){
    await p.evaluate(c=>Sjovt.locale.set(c),code);
    assert.equal(await p.evaluate(()=>Sjovt.locale.get()),code);
+   assert.equal(await p.evaluate(c=>Sjovt.locale.isReady(c),code),true,u+': no complete '+code+' catalog');
    assert.equal(await p.$eval('html',e=>e.dataset.sdUiLocale),code,u+': generated captions do not follow the locale');
    if(width===390)assert.ok(await p.$eval('.sd-flags',e=>e.getBoundingClientRect().left>innerWidth/2),u+': language chooser not at right edge');
    assert.equal(await p.$eval('.sd-game-locale-unavailable',e=>e.hidden),true,u+': unexpectedly unavailable');
@@ -27,9 +28,10 @@ try{
    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),u+' horizontal overflow at '+width+' '+code);
    titles[code]=await p.evaluate(()=>document.querySelector('h1')?.textContent.trim()||'');
   }
-  assert.ok(titles.da&&titles.en&&titles.uk,u+': missing title');
+  assert.ok(titles.da&&titles.en&&titles.uk&&titles.pl,u+': missing title');
   assert.notEqual(titles.uk,titles.da,u+': Ukrainian game title is not localized');
   assert.notEqual(titles.en,titles.da,u+': English game title is not localized');
+  assert.notEqual(titles.pl,titles.da,u+': Polish game title is not localized');
   assert.deepEqual(errors,[],u+': page exceptions');checks++;await p.close();
  }
  // Stale assets must not advertise a translated game or break Danish practice.
@@ -45,6 +47,11 @@ try{
    assert.equal(await p.evaluate(()=>document.documentElement.hasAttribute('data-sd-locale-ready')),false,u+': falsely advertised missing catalog');
    assert.equal(await p.$eval('.sd-game-locale-unavailable',e=>e.hidden),false);
    assert.match(await p.$eval('.sd-game-locale-unavailable',e=>e.textContent),/Переклад.*недоступний/);
+   await p.evaluate(()=>Sjovt.locale.set('pl'));
+   assert.equal(await p.evaluate(()=>Sjovt.locale.isReady('pl')),false,u+': falsely advertised missing PL catalog');
+   assert.equal(await p.$eval('.sd-game-locale-unavailable',e=>e.hidden),false);
+   assert.equal(await p.$eval('.sd-game-locale-unavailable',e=>e.lang),'pl');
+   assert.equal(await p.$eval('html',e=>e.dataset.sdUiLocale),'da');
    assert.deepEqual(errors,[],u+': missing asset crashes game');
    await p.close();checks++;
  }
@@ -55,6 +62,6 @@ try{
  await go(stale,'./faste-makkerpar/index.html');await stale.evaluate(()=>Sjovt.locale.set('uk'));
  assert.equal(await stale.evaluate(()=>document.documentElement.hasAttribute('data-sd-locale-ready')),false);
  assert.equal(await stale.$eval('.sd-game-locale-unavailable',e=>e.hidden),false);
- assert.deepEqual(staleErrors,[]);await stale.close();checks++;
+ await stale.evaluate(()=>Sjovt.locale.set('pl'));assert.equal(await stale.evaluate(()=>Sjovt.locale.isReady('pl')),false);assert.equal(await stale.$eval('.sd-game-locale-unavailable',e=>e.hidden),false);assert.deepEqual(staleErrors,[]);await stale.close();checks++;
  console.log('PASS',checks,'combined artifact game readiness, titles, flags, viewport and mixed-cache checks');
 }finally{await browser.close();}

@@ -42,6 +42,7 @@ jobs:
           node tests/pronomen-data-guard.mjs
           node tests/sammensatte-ord-data.mjs
           node tests/beskedjagten-data.mjs
+          node tests/dansk-mester-glosses-static.mjs
           node tests/game-locale.test.mjs
           node tests/explainer-localization-static.mjs
           node tests/locale-conjunction-static.mjs
@@ -179,6 +180,7 @@ jobs:
               node tests/locale-forbindeord.mjs
               node tests/idiom-localization.mjs
               node tests/localization-legacy-two.mjs
+              node tests/dansk-mester-answer-meanings.mjs
               ;;
             reading-and-verbs)
               node tests/locale-sentence-builder.mjs

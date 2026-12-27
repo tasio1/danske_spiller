@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {generate,serialized,validateCatalog} from '../scripts/generate-agent-catalog.mjs';
+import {runSchemaStatic} from './schema-static.mjs';
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=p=>fs.readFileSync(path.join(ROOT,p),'utf8').replace(/\r\n/g,'\n');
 const first=generate(ROOT),second=generate(ROOT);
@@ -100,4 +101,5 @@ if(process.argv.includes('--dist')){
   assert.deepEqual(packaged.catalog,c,'dist source metadata parity');
   console.log('PASS exact staged public metadata and manifest, no private data');
 }
+runSchemaStatic(ROOT,{dist:process.argv.includes('--dist')});
 console.log('PASS deterministic 25-game/60-article/64-link catalogue, 4 languages, closed fields, safe links, source mutation and consumer tasks');

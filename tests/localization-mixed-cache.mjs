@@ -7,7 +7,9 @@ import puppeteer from 'puppeteer-core';
 
 const root=resolve('dist');
 const current=await fs.readFile(resolve(root,'faste-makkerpar/index.html'),'utf8');
-const old=current.replace(' data-sd-locale-pilot','')
+// The 5c20b11 page predates the head LearningResource block.
+const old=current.replace(/<script type="application\/ld\+json">\r?\n[\s\S]*?\r?\n<\/script>\r?\n/,'')
+ .replace(' data-sd-locale-pilot','')
  .replace('<script defer src="locale.js"></script>','')
  .replace('<div id="locale-picker"></div>','')
  .replace('<p id="utterance" lang="da">','<p id="utterance">');

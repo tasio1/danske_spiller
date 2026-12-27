@@ -1,0 +1,436 @@
+fe-dobbelt-01 [B1]
+  ORIG: Det store huset ligger ved stranden.
+  FIX : Det store hus ligger ved stranden.
+  NOTE: Nar der star et foranstillet "den/det/de" plus adjektiv, skal navneordet sta i ubestemt form; derfor rettes "huset" til "hus".
+fe-dobbelt-02 [B1]
+  ORIG: Den gamle bilen holder foran skolen.
+  FIX : Den gamle bil holder foran skolen.
+  NOTE: Nar der star et foranstillet "den/det/de" plus adjektiv, skal navneordet sta i ubestemt form; derfor rettes "bilen" til "bil".
+fe-dobbelt-03 [B1]
+  ORIG: De nye bøgerne står på hylden.
+  FIX : De nye bøger står på hylden.
+  NOTE: Nar der star et foranstillet "den/det/de" plus adjektiv, skal navneordet sta i ubestemt form; derfor rettes "bøgerne" til "bøger".
+fe-dobbelt-04 [B1]
+  ORIG: Det lille vinduet var åbent hele natten.
+  FIX : Det lille vindue var åbent hele natten.
+  NOTE: Nar der star et foranstillet "den/det/de" plus adjektiv, skal navneordet sta i ubestemt form; derfor rettes "vinduet" til "vindue".
+fe-dobbelt-05 [B1]
+  ORIG: Den smukke byen ligger ved kysten.
+  FIX : Den smukke by ligger ved kysten.
+  NOTE: Nar der star et foranstillet "den/det/de" plus adjektiv, skal navneordet sta i ubestemt form; derfor rettes "byen" til "by".
+fe-dobbelt-06 [B1]
+  ORIG: Det søde barnet legede i haven.
+  FIX : Det søde barn legede i haven.
+  NOTE: Nar der star et foranstillet "den/det/de" plus adjektiv, skal navneordet sta i ubestemt form; derfor rettes "barnet" til "barn".
+fe-dobbelt-07 [B1]
+  ORIG: De røde blomsterne dufter dejligt.
+  FIX : De røde blomster dufter dejligt.
+  NOTE: Nar der star et foranstillet "den/det/de" plus adjektiv, skal navneordet sta i ubestemt form; derfor rettes "blomsterne" til "blomster".
+fe-dobbelt-08 [B1]
+  ORIG: De modne æblerne faldt fra træet.
+  FIX : De modne æbler faldt fra træet.
+  NOTE: Nar der star et foranstillet "den/det/de" plus adjektiv, skal navneordet sta i ubestemt form; derfor rettes "æblerne" til "æbler".
+fe-dobbelt-09 [B1]
+  ORIG: Den nye skolen ligger langt væk.
+  FIX : Den nye skole ligger langt væk.
+  NOTE: Nar der star et foranstillet "den/det/de" plus adjektiv, skal navneordet sta i ubestemt form; derfor rettes "skolen" til "skole".
+fe-dobbelt-10 [B1]
+  ORIG: Det store problemet skal løses i dag.
+  FIX : Det store problem skal løses i dag.
+  NOTE: Nar der star et foranstillet "den/det/de" plus adjektiv, skal navneordet sta i ubestemt form; derfor rettes "problemet" til "problem".
+fe-dobbelt-11 [B2]
+  ORIG: Det lange brevet lå på bordet.
+  FIX : Det lange brev lå på bordet.
+  NOTE: Nar der star et foranstillet "den/det/de" plus adjektiv, skal navneordet sta i ubestemt form; derfor rettes "brevet" til "brev".
+fe-dobbelt-12 [B2]
+  ORIG: Den gamle haven er fuld af ukrudt.
+  FIX : Den gamle have er fuld af ukrudt.
+  NOTE: Nar der star et foranstillet "den/det/de" plus adjektiv, skal navneordet sta i ubestemt form; derfor rettes "haven" til "have".
+fe-dobbelt-13 [B2]
+  ORIG: Den sorte katten sover på sofaen.
+  FIX : Den sorte kat sover på sofaen.
+  NOTE: Nar der star et foranstillet "den/det/de" plus adjektiv, skal navneordet sta i ubestemt form; derfor rettes "katten" til "kat".
+fe-dobbelt-14 [B2]
+  ORIG: De store hundene løb i parken.
+  FIX : De store hunde løb i parken.
+  NOTE: Nar der star et foranstillet "den/det/de" plus adjektiv, skal navneordet sta i ubestemt form; derfor rettes "hundene" til "hunde".
+fe-adj-01 [B1]
+  ORIG: Det er et stor hus.
+  FIX : Det er et stort hus.
+  NOTE: Foranstillet adjektiv foran et intetkønsord i ental ubestemt form skal have endelsen -t.
+fe-adj-02 [B1]
+  ORIG: Vi så et gammel slot på turen.
+  FIX : Vi så et gammelt slot på turen.
+  NOTE: "Slot" er et intetkønsord, så adjektivet i ubestemt ental skal have endelsen -t.
+fe-adj-03 [B1]
+  ORIG: Det var en dyrt rejse.
+  FIX : Det var en dyr rejse.
+  NOTE: "Rejse" er et fælleskønsord (en-ord), så adjektivet i ubestemt ental skal stå uden endelse.
+fe-adj-04 [B1]
+  ORIG: Hun har en hurtigt bil.
+  FIX : Hun har en hurtig bil.
+  NOTE: "Bil" er et fælleskønsord, så adjektivet skal stå i grundform uden -t.
+fe-adj-05 [B1]
+  ORIG: Vi mangler mange god idéer.
+  FIX : Vi mangler mange gode idéer.
+  NOTE: Adjektivet foran et navneord i flertal skal have endelsen -e.
+fe-adj-06 [B1]
+  ORIG: Der var mange glad børn til festen.
+  FIX : Der var mange glade børn til festen.
+  NOTE: Adjektivet foran et flertalsnavneord skal have endelsen -e.
+fe-adj-07 [B2]
+  ORIG: Han havde to lille børn.
+  FIX : Han havde to små børn.
+  NOTE: "Lille" har en uregelmæssig flertalsform: i flertal hedder det "små", ikke "lille".
+fe-adj-08 [B2]
+  ORIG: Kollegerne er meget dygtig.
+  FIX : Kollegerne er meget dygtige.
+  NOTE: Adjektivet står i udsagnsled (prædikativt) til et flertalssubjekt og skal derfor have endelsen -e.
+fe-adj-09 [B1]
+  ORIG: Bilerne var rød.
+  FIX : Bilerne var røde.
+  NOTE: Adjektivet står prædikativt til flertalssubjektet "bilerne" og skal derfor have endelsen -e.
+fe-adj-10 [B2]
+  ORIG: Vi købte et billigt bord og to billig stole.
+  FIX : Vi købte et billigt bord og to billige stole.
+  NOTE: Adjektivet foran et flertalsnavneord ("stole") skal have endelsen -e.
+fe-adj-11 [B2]
+  ORIG: Hendes nye kjole er smuk, men dyrt.
+  FIX : Hendes nye kjole er smuk, men dyr.
+  NOTE: "Kjole" er et fælleskønsord, så det prædikative adjektiv skal stå uden -t.
+fe-adj-12 [B2]
+  ORIG: Æblerne i haven er modent.
+  FIX : Æblerne i haven er modne.
+  NOTE: Adjektivet står prædikativt til flertalssubjektet "æblerne" og skal derfor stå i flertalsform.
+fe-adj-13 [B1]
+  ORIG: Det var et spændende og lærerig foredrag.
+  FIX : Det var et spændende og lærerigt foredrag.
+  NOTE: "Foredrag" er et intetkønsord, så adjektivet i ubestemt ental skal have endelsen -t.
+fe-adj-14 [B1]
+  ORIG: Vores nabo har tre sød katte.
+  FIX : Vores nabo har tre søde katte.
+  NOTE: Adjektivet foran et flertalsnavneord skal have endelsen -e.
+fe-tense-01 [B1]
+  ORIG: I går spiser jeg morgenmad klokken syv.
+  FIX : I går spiste jeg morgenmad klokken syv.
+  NOTE: Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes "spiser" til "spiste".
+fe-tense-04 [B1]
+  ORIG: Da jeg var barn, bor jeg i Aarhus.
+  FIX : Da jeg var barn, boede jeg i Aarhus.
+  NOTE: Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes "bor" til "boede".
+fe-tense-05 [B1]
+  ORIG: Hun arbejdede på kontoret og laver kaffe til alle.
+  FIX : Hun arbejdede på kontoret og lavede kaffe til alle.
+  NOTE: Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes "laver" til "lavede".
+fe-tense-06 [B1]
+  ORIG: I morges stod jeg tidligt op og spiser en banan.
+  FIX : I morges stod jeg tidligt op og spiste en banan.
+  NOTE: Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes "spiser" til "spiste".
+fe-tense-07 [B1]
+  ORIG: Vi gik en tur, og bagefter spiller vi kort.
+  FIX : Vi gik en tur, og bagefter spillede vi kort.
+  NOTE: Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes "spiller" til "spillede".
+fe-tense-09 [B2]
+  ORIG: Sidste sommer rejste vi til Italien og besøger mange museer.
+  FIX : Sidste sommer rejste vi til Italien og besøgte mange museer.
+  NOTE: Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes "besøger" til "besøgte".
+fe-tense-10 [B2]
+  ORIG: Min far arbejdede som lærer i tyve år, før han bliver pensioneret.
+  FIX : Min far arbejdede som lærer i tyve år, før han blev pensioneret.
+  NOTE: Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes "bliver" til "blev".
+fe-tense-11 [B1]
+  ORIG: Da bussen endelig kom, stiger alle passagerer på.
+  FIX : Da bussen endelig kom, steg alle passagerer på.
+  NOTE: Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes "stiger" til "steg".
+fe-tense-12 [B2]
+  ORIG: I 1990'erne flyttede mange danskere til byerne og finder nyt arbejde.
+  FIX : I 1990'erne flyttede mange danskere til byerne og fandt nyt arbejde.
+  NOTE: Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes "finder" til "fandt".
+fe-tense-13 [B2]
+  ORIG: Han studerede jura i fem år og arbejder derefter som advokat i ti år.
+  FIX : Han studerede jura i fem år og arbejdede derefter som advokat i ti år.
+  NOTE: Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes "arbejder" til "arbejdede".
+fe-tense-14 [B1]
+  ORIG: Vi havde travlt hele ugen, så vi glemmer at ringe til dig.
+  FIX : Vi havde travlt hele ugen, så vi glemte at ringe til dig.
+  NOTE: Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes "glemmer" til "glemte".
+fe-tense-15 [B2]
+  ORIG: Efter krigen vendte mange soldater hjem og begynder et nyt liv.
+  FIX : Efter krigen vendte mange soldater hjem og begyndte et nyt liv.
+  NOTE: Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes "begynder" til "begyndte".
+fe-tense-02 [B2]
+  ORIG: Jeg har besøgt min bedstemor i sidste uge.
+  FIX : Jeg besøgte min bedstemor i sidste uge.
+  NOTE: Et bestemt tidspunkt i fortiden ("i sidste uge") kræver datid, ikke førnutid.
+fe-tense-03 [B2]
+  ORIG: Vi har boet i Odense for to år siden.
+  FIX : Vi boede i Odense for to år siden.
+  NOTE: Et bestemt tidspunkt i fortiden ("for to år siden") kræver datid, ikke førnutid.
+fe-tense-08 [C1]
+  ORIG: Han sagde, at han kommer for sent i går.
+  FIX : Han sagde, at han kom for sent i går.
+  NOTE: I genfortalt tale om en afsluttet handling med et fortidsmarkør ("i går") skal verbet stå i datid.
+fe-wo-01 [B1]
+  ORIG: Jeg tror, at han kommer ikke i dag.
+  FIX : Jeg tror, at han ikke kommer i dag.
+  NOTE: I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes "kommer ikke" til "ikke kommer".
+fe-wo-02 [B2]
+  ORIG: Hun sagde, at hun har aldrig set filmen.
+  FIX : Hun sagde, at hun aldrig har set filmen.
+  NOTE: I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes "har aldrig" til "aldrig har".
+fe-wo-03 [B2]
+  ORIG: Fordi det regner altid om vinteren her, tager jeg altid en paraply med.
+  FIX : Fordi det altid regner om vinteren her, tager jeg altid en paraply med.
+  NOTE: I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes "regner altid" til "altid regner".
+fe-wo-04 [B1]
+  ORIG: Han spurgte, om jeg kunne ikke komme til festen.
+  FIX : Han spurgte, om jeg ikke kunne komme til festen.
+  NOTE: I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes "kunne ikke" til "ikke kunne".
+fe-wo-05 [B1]
+  ORIG: Jeg er ked af, at du kan ikke komme.
+  FIX : Jeg er ked af, at du ikke kan komme.
+  NOTE: I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes "kan ikke" til "ikke kan".
+fe-wo-06 [B1]
+  ORIG: Han ved godt, at hun vil ikke acceptere det.
+  FIX : Han ved godt, at hun ikke vil acceptere det.
+  NOTE: I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes "vil ikke" til "ikke vil".
+fe-wo-07 [B2]
+  ORIG: Fordi vejret var altid dårligt den vinter, tog vi bussen i stedet for cyklen.
+  FIX : Fordi vejret altid var dårligt den vinter, tog vi bussen i stedet for cyklen.
+  NOTE: I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes "var altid" til "altid var".
+fe-wo-08 [B1]
+  ORIG: Hun fortalte, at børnene spiste aldrig grøntsager uden protest.
+  FIX : Hun fortalte, at børnene aldrig spiste grøntsager uden protest.
+  NOTE: I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes "spiste aldrig" til "aldrig spiste".
+fe-wo-09 [B1]
+  ORIG: Lærerne undrede sig over, at eleverne forstod ikke opgaven.
+  FIX : Lærerne undrede sig over, at eleverne ikke forstod opgaven.
+  NOTE: I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes "forstod ikke" til "ikke forstod".
+fe-wo-10 [B1]
+  ORIG: Jeg er bange for, at vi kommer for sent, hvis bussen kører ikke nu.
+  FIX : Jeg er bange for, at vi kommer for sent, hvis bussen ikke kører nu.
+  NOTE: I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes "kører ikke" til "ikke kører".
+fe-wo-11 [B2]
+  ORIG: Det er rart, at du vil gerne hjælpe mig med flytningen.
+  FIX : Det er rart, at du gerne vil hjælpe mig med flytningen.
+  NOTE: I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes "vil gerne" til "gerne vil".
+fe-wo-12 [B1]
+  ORIG: Chefen bemærkede, at projektet gik ikke som planlagt.
+  FIX : Chefen bemærkede, at projektet ikke gik som planlagt.
+  NOTE: I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes "gik ikke" til "ikke gik".
+fe-wo-13 [B2]
+  ORIG: Hun indrømmede, at hun havde jo ret hele tiden.
+  FIX : Hun indrømmede, at hun jo havde ret hele tiden.
+  NOTE: I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes "havde jo" til "jo havde".
+fe-wo-14 [B1]
+  ORIG: Vi var overraskede over, at toget ankom ikke til tiden.
+  FIX : Vi var overraskede over, at toget ikke ankom til tiden.
+  NOTE: I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes "ankom ikke" til "ikke ankom".
+fe-wo-15 [B1]
+  ORIG: Det undrer mig, at han svarede ikke på mine beskeder.
+  FIX : Det undrer mig, at han ikke svarede på mine beskeder.
+  NOTE: I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes "svarede ikke" til "ikke svarede".
+fe-wo-16 [B1]
+  ORIG: Han forklarede, at kunderne kunne ikke lide den nye emballage.
+  FIX : Han forklarede, at kunderne ikke kunne lide den nye emballage.
+  NOTE: I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes "kunne ikke" til "ikke kunne".
+fe-inf-01 [B1]
+  ORIG: Jeg vil at rejse til Spanien næste år.
+  FIX : Jeg vil rejse til Spanien næste år.
+  NOTE: Efter et modalverbum (kan/skal/vil/må/bør) bruges bar infinitiv uden "at"; derfor rettes "vil at rejse" til "vil rejse".
+fe-inf-02 [B1]
+  ORIG: Hun glemte ringe til sin mor.
+  FIX : Hun glemte at ringe til sin mor.
+  NOTE: Efter dette udtryk kræves infinitivmærket "at" foran det følgende udsagnsord; derfor rettes "glemte ringe" til "glemte at ringe".
+fe-inf-03 [B1]
+  ORIG: Vi skal at mødes klokken ti.
+  FIX : Vi skal mødes klokken ti.
+  NOTE: Efter et modalverbum (kan/skal/vil/må/bør) bruges bar infinitiv uden "at"; derfor rettes "skal at mødes" til "skal mødes".
+fe-inf-04 [B1]
+  ORIG: Han prøvede finde et nyt job i flere måneder.
+  FIX : Han prøvede at finde et nyt job i flere måneder.
+  NOTE: Efter dette udtryk kræves infinitivmærket "at" foran det følgende udsagnsord; derfor rettes "prøvede finde" til "prøvede at finde".
+fe-inf-05 [B2]
+  ORIG: De håber kunne besøge os til sommer.
+  FIX : De håber at kunne besøge os til sommer.
+  NOTE: Efter dette udtryk kræves infinitivmærket "at" foran det følgende udsagnsord; derfor rettes "håber kunne" til "håber at kunne".
+fe-inf-06 [B1]
+  ORIG: Jeg er nødt til gå nu.
+  FIX : Jeg er nødt til at gå nu.
+  NOTE: Efter dette udtryk kræves infinitivmærket "at" foran det følgende udsagnsord; derfor rettes "nødt til gå" til "nødt til at gå".
+fe-inf-07 [B1]
+  ORIG: Hun har lyst til se den nye film.
+  FIX : Hun har lyst til at se den nye film.
+  NOTE: Efter dette udtryk kræves infinitivmærket "at" foran det følgende udsagnsord; derfor rettes "lyst til se" til "lyst til at se".
+fe-inf-08 [B1]
+  ORIG: Vi kan at svømme i søen om sommeren.
+  FIX : Vi kan svømme i søen om sommeren.
+  NOTE: Efter et modalverbum (kan/skal/vil/må/bør) bruges bar infinitiv uden "at"; derfor rettes "kan at svømme" til "kan svømme".
+fe-inf-09 [B1]
+  ORIG: Han besluttede rejse alene.
+  FIX : Han besluttede at rejse alene.
+  NOTE: Efter dette udtryk kræves infinitivmærket "at" foran det følgende udsagnsord; derfor rettes "besluttede rejse" til "besluttede at rejse".
+fe-inf-10 [B1]
+  ORIG: Må jeg at låne din bog?
+  FIX : Må jeg låne din bog?
+  NOTE: Efter et modalverbum (kan/skal/vil/må/bør) bruges bar infinitiv uden "at"; derfor rettes "at låne" til "låne".
+fe-inf-11 [B2]
+  ORIG: De plejer spise morgenmad sammen hver søndag.
+  FIX : De plejer at spise morgenmad sammen hver søndag.
+  NOTE: Efter dette udtryk kræves infinitivmærket "at" foran det følgende udsagnsord; derfor rettes "plejer spise" til "plejer at spise".
+fe-inf-12 [B1]
+  ORIG: Vi bør at tjekke vejret, før vi tager afsted.
+  FIX : Vi bør tjekke vejret, før vi tager afsted.
+  NOTE: Efter et modalverbum (kan/skal/vil/må/bør) bruges bar infinitiv uden "at"; derfor rettes "bør at tjekke" til "bør tjekke".
+fe-pass-01 [B2]
+  ORIG: Huset bygges i 1950.
+  FIX : Huset blev bygget i 1950.
+  NOTE: Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes "bygges" til "blev bygget".
+fe-pass-02 [B2]
+  ORIG: Broen åbnes i 1935 efter fem års arbejde.
+  FIX : Broen blev åbnet i 1935 efter fem års arbejde.
+  NOTE: Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes "åbnes" til "blev åbnet".
+fe-pass-03 [B2]
+  ORIG: Maleriet stjæles fra museet i 1972 og er aldrig fundet igen.
+  FIX : Maleriet blev stjålet fra museet i 1972 og er aldrig fundet igen.
+  NOTE: Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes "stjæles" til "blev stjålet".
+fe-pass-04 [B2]
+  ORIG: Skolen grundlægges i 1890 af en lokal købmand.
+  FIX : Skolen blev grundlagt i 1890 af en lokal købmand.
+  NOTE: Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes "grundlægges" til "blev grundlagt".
+fe-pass-05 [C1]
+  ORIG: Loven vedtages i 2005 efter lang debat i Folketinget.
+  FIX : Loven blev vedtaget i 2005 efter lang debat i Folketinget.
+  NOTE: Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes "vedtages" til "blev vedtaget".
+fe-pass-06 [B2]
+  ORIG: Fabrikken lukkes i 1998, og mange mistede deres arbejde.
+  FIX : Fabrikken blev lukket i 1998, og mange mistede deres arbejde.
+  NOTE: Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes "lukkes" til "blev lukket".
+fe-pass-07 [B2]
+  ORIG: Bogen oversættes til dansk i 1963 for første gang.
+  FIX : Bogen blev oversat til dansk i 1963 for første gang.
+  NOTE: Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes "oversættes" til "blev oversat".
+fe-pass-08 [B2]
+  ORIG: Slottet renoveres i 1920'erne efter en brand.
+  FIX : Slottet blev renoveret i 1920'erne efter en brand.
+  NOTE: Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes "renoveres" til "blev renoveret".
+fe-pass-09 [C1]
+  ORIG: Kirken indvies i 1888 i overværelse af kongen.
+  FIX : Kirken blev indviet i 1888 i overværelse af kongen.
+  NOTE: Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes "indvies" til "blev indviet".
+fe-pass-10 [B2]
+  ORIG: Virksomheden grundlægges i 1947 af to brødre.
+  FIX : Virksomheden blev grundlagt i 1947 af to brødre.
+  NOTE: Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes "grundlægges" til "blev grundlagt".
+fe-pass-11 [C1]
+  ORIG: Jernbanen anlægges i 1870'erne gennem hele landet.
+  FIX : Jernbanen blev anlagt i 1870'erne gennem hele landet.
+  NOTE: Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes "anlægges" til "blev anlagt".
+fe-pass-12 [B2]
+  ORIG: Statuen rejses i 1910 til minde om krigens ofre.
+  FIX : Statuen blev rejst i 1910 til minde om krigens ofre.
+  NOTE: Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes "rejses" til "blev rejst".
+fe-quant-01 [B1]
+  ORIG: Der var meget mennesker til koncerten i går.
+  FIX : Der var mange mennesker til koncerten i går.
+  NOTE: "meget" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være "mange".
+fe-quant-02 [B1]
+  ORIG: Jeg har lidt venner her i byen.
+  FIX : Jeg har få venner her i byen.
+  NOTE: "lidt" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være "få".
+fe-quant-03 [B1]
+  ORIG: Hun drak meget kopper kaffe i morges.
+  FIX : Hun drak mange kopper kaffe i morges.
+  NOTE: "meget" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være "mange".
+fe-quant-04 [B1]
+  ORIG: Vi har kun lidt problemer med den nye maskine.
+  FIX : Vi har kun få problemer med den nye maskine.
+  NOTE: "lidt" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være "få".
+fe-quant-05 [B1]
+  ORIG: Der er meget biler på vejen i dag.
+  FIX : Der er mange biler på vejen i dag.
+  NOTE: "meget" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være "mange".
+fe-quant-06 [B1]
+  ORIG: Han har lidt erfaringer inden for faget.
+  FIX : Han har få erfaringer inden for faget.
+  NOTE: "lidt" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være "få".
+fe-quant-07 [B1]
+  ORIG: Der blev solgt meget billetter til showet.
+  FIX : Der blev solgt mange billetter til showet.
+  NOTE: "meget" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være "mange".
+fe-quant-08 [B1]
+  ORIG: Vi mødte lidt mennesker, som kunne hjælpe os.
+  FIX : Vi mødte få mennesker, som kunne hjælpe os.
+  NOTE: "lidt" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være "få".
+fe-quant-09 [B1]
+  ORIG: Byen har meget indbyggere sammenlignet med nabobyen.
+  FIX : Byen har mange indbyggere sammenlignet med nabobyen.
+  NOTE: "meget" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være "mange".
+fe-quant-10 [B1]
+  ORIG: Der er desværre lidt muligheder for at parkere her.
+  FIX : Der er desværre få muligheder for at parkere her.
+  NOTE: "lidt" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være "få".
+fe-quant-11 [B1]
+  ORIG: Virksomheden ansatte meget medarbejdere sidste år.
+  FIX : Virksomheden ansatte mange medarbejdere sidste år.
+  NOTE: "meget" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være "mange".
+fe-quant-12 [B1]
+  ORIG: Der kom lidt gæster til festen, end vi havde ventet.
+  FIX : Der kom få gæster til festen, end vi havde ventet.
+  NOTE: "lidt" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være "få".
+fe-pron-01 [B1]
+  ORIG: Det er en hemmelighed mellem du og jeg.
+  FIX : Det er en hemmelighed mellem dig og mig.
+  NOTE: Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes "du og jeg" til "dig og mig".
+fe-pron-02 [B1]
+  ORIG: Hun gav gaven til hun og jeg.
+  FIX : Hun gav gaven til hende og mig.
+  NOTE: Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes "hun og jeg" til "hende og mig".
+fe-pron-03 [B1]
+  ORIG: Kan du komme med mig og han i morgen?
+  FIX : Kan du komme med mig og ham i morgen?
+  NOTE: Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes "mig og han" til "mig og ham".
+fe-pron-04 [B2]
+  ORIG: Dem og vi skal mødes på torsdag.
+  FIX : De og vi skal mødes på torsdag.
+  NOTE: Pronomenet er en del af sætningens subjekt og skal derfor stå i grundform; derfor rettes "Dem og vi" til "De og vi".
+fe-pron-05 [B1]
+  ORIG: Vi så frem til at rejse med de på ferien.
+  FIX : Vi så frem til at rejse med dem på ferien.
+  NOTE: Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes "med de" til "med dem".
+fe-pron-06 [B1]
+  ORIG: Lærerne roste han for sin indsats.
+  FIX : Lærerne roste ham for sin indsats.
+  NOTE: Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes "roste han" til "roste ham".
+fe-pron-07 [B1]
+  ORIG: Chefen bad hun om at blive lidt længere.
+  FIX : Chefen bad hende om at blive lidt længere.
+  NOTE: Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes "bad hun" til "bad hende".
+fe-pron-08 [B1]
+  ORIG: Naboerne inviterede vi til deres fest i weekenden.
+  FIX : Naboerne inviterede os til deres fest i weekenden.
+  NOTE: Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes "inviterede vi" til "inviterede os".
+fe-punct-01 [B2]
+  ORIG: "Jeg kommer snart" sagde hun.
+  FIX : "Jeg kommer snart," sagde hun.
+  NOTE: Når en direkte tale efterfølges af en omtaleled som "sagde hun", skal der stå komma før det afsluttende anførselstegn; derfor rettes "snart"" til "snart,"".
+fe-punct-02 [B2]
+  ORIG: "Kom nu" råbte han utålmodigt.
+  FIX : "Kom nu," råbte han utålmodigt.
+  NOTE: Når en direkte tale efterfølges af en omtaleled som "sagde hun", skal der stå komma før det afsluttende anførselstegn; derfor rettes "nu"" til "nu,"".
+fe-punct-03 [B2]
+  ORIG: "Vi skal mødes i morgen" skrev hun i beskeden.
+  FIX : "Vi skal mødes i morgen," skrev hun i beskeden.
+  NOTE: Når en direkte tale efterfølges af en omtaleled som "sagde hun", skal der stå komma før det afsluttende anførselstegn; derfor rettes "morgen"" til "morgen,"".
+fe-punct-04 [B2]
+  ORIG: "Det er ikke sandt" protesterede drengen.
+  FIX : "Det er ikke sandt," protesterede drengen.
+  NOTE: Når en direkte tale efterfølges af en omtaleled som "sagde hun", skal der stå komma før det afsluttende anførselstegn; derfor rettes "sandt"" til "sandt,"".
+fe-punct-05 [B2]
+  ORIG: "Jeg elsker denne by" sagde turisten begejstret.
+  FIX : "Jeg elsker denne by," sagde turisten begejstret.
+  NOTE: Når en direkte tale efterfølges af en omtaleled som "sagde hun", skal der stå komma før det afsluttende anførselstegn; derfor rettes "by"" til "by,"".
+fe-punct-06 [B2]
+  ORIG: "Vent lidt" bad hun stille.
+  FIX : "Vent lidt," bad hun stille.
+  NOTE: Når en direkte tale efterfølges af en omtaleled som "sagde hun", skal der stå komma før det afsluttende anførselstegn; derfor rettes "lidt"" til "lidt,"".

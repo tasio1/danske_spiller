@@ -7207,6 +7207,2841 @@
         ]
       },
       "note": "Kommaet foran \"selvom\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-indtil-01",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Vi ventede indtil bussen kom",
+      "accepted": {
+        "start_comma": [
+          "Vi ventede, indtil bussen kom."
+        ],
+        "no_start_comma": [
+          "Vi ventede indtil bussen kom."
+        ]
+      },
+      "note": "Kommaet foran \"indtil\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-indtil-02",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Hun blev siddende indtil filmen sluttede",
+      "accepted": {
+        "start_comma": [
+          "Hun blev siddende, indtil filmen sluttede."
+        ],
+        "no_start_comma": [
+          "Hun blev siddende indtil filmen sluttede."
+        ]
+      },
+      "note": "Kommaet foran \"indtil\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-indtil-03",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Børnene legede indtil det blev mørkt",
+      "accepted": {
+        "start_comma": [
+          "Børnene legede, indtil det blev mørkt."
+        ],
+        "no_start_comma": [
+          "Børnene legede indtil det blev mørkt."
+        ]
+      },
+      "note": "Kommaet foran \"indtil\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-indtil-04",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Jeg arbejdede indtil chefen sagde farvel",
+      "accepted": {
+        "start_comma": [
+          "Jeg arbejdede, indtil chefen sagde farvel."
+        ],
+        "no_start_comma": [
+          "Jeg arbejdede indtil chefen sagde farvel."
+        ]
+      },
+      "note": "Kommaet foran \"indtil\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-indtil-05",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "De spillede kort indtil toget ankom",
+      "accepted": {
+        "start_comma": [
+          "De spillede kort, indtil toget ankom."
+        ],
+        "no_start_comma": [
+          "De spillede kort indtil toget ankom."
+        ]
+      },
+      "note": "Kommaet foran \"indtil\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-indtil-06",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Han ventede på apoteket indtil hans navn blev råbt op",
+      "accepted": {
+        "start_comma": [
+          "Han ventede på apoteket, indtil hans navn blev råbt op."
+        ],
+        "no_start_comma": [
+          "Han ventede på apoteket indtil hans navn blev råbt op."
+        ]
+      },
+      "note": "Kommaet foran \"indtil\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-indtil-07",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Vi blev i sommerhuset indtil efterårsferien sluttede",
+      "accepted": {
+        "start_comma": [
+          "Vi blev i sommerhuset, indtil efterårsferien sluttede."
+        ],
+        "no_start_comma": [
+          "Vi blev i sommerhuset indtil efterårsferien sluttede."
+        ]
+      },
+      "note": "Kommaet foran \"indtil\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-indtil-08",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Hun læste bogen indtil hun faldt i søvn",
+      "accepted": {
+        "start_comma": [
+          "Hun læste bogen, indtil hun faldt i søvn."
+        ],
+        "no_start_comma": [
+          "Hun læste bogen indtil hun faldt i søvn."
+        ]
+      },
+      "note": "Kommaet foran \"indtil\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-indtil-09",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Vi fortsatte mødet indtil alle spørgsmål var besvaret",
+      "accepted": {
+        "start_comma": [
+          "Vi fortsatte mødet, indtil alle spørgsmål var besvaret."
+        ],
+        "no_start_comma": [
+          "Vi fortsatte mødet indtil alle spørgsmål var besvaret."
+        ]
+      },
+      "note": "Kommaet foran \"indtil\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-indtil-10",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Han trænede hver dag indtil skaden heledes",
+      "accepted": {
+        "start_comma": [
+          "Han trænede hver dag, indtil skaden heledes."
+        ],
+        "no_start_comma": [
+          "Han trænede hver dag indtil skaden heledes."
+        ]
+      },
+      "note": "Kommaet foran \"indtil\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-indtil-11",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Vi gemte os indtil faren var drevet over",
+      "accepted": {
+        "start_comma": [
+          "Vi gemte os, indtil faren var drevet over."
+        ],
+        "no_start_comma": [
+          "Vi gemte os indtil faren var drevet over."
+        ]
+      },
+      "note": "Kommaet foran \"indtil\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-indtil-12",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Hun sparede op indtil hun havde nok til billetten",
+      "accepted": {
+        "start_comma": [
+          "Hun sparede op, indtil hun havde nok til billetten."
+        ],
+        "no_start_comma": [
+          "Hun sparede op indtil hun havde nok til billetten."
+        ]
+      },
+      "note": "Kommaet foran \"indtil\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-indtil-13",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "De blev ved med at ringe indtil nogen svarede",
+      "accepted": {
+        "start_comma": [
+          "De blev ved med at ringe, indtil nogen svarede."
+        ],
+        "no_start_comma": [
+          "De blev ved med at ringe indtil nogen svarede."
+        ]
+      },
+      "note": "Kommaet foran \"indtil\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-indtil-14",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Jeg holdt vejret indtil bilen var kørt forbi",
+      "accepted": {
+        "start_comma": [
+          "Jeg holdt vejret, indtil bilen var kørt forbi."
+        ],
+        "no_start_comma": [
+          "Jeg holdt vejret indtil bilen var kørt forbi."
+        ]
+      },
+      "note": "Kommaet foran \"indtil\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-indtil-15",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Vi stod i kø indtil butikken åbnede",
+      "accepted": {
+        "start_comma": [
+          "Vi stod i kø, indtil butikken åbnede."
+        ],
+        "no_start_comma": [
+          "Vi stod i kø indtil butikken åbnede."
+        ]
+      },
+      "note": "Kommaet foran \"indtil\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-indtil-16",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Han blev på hospitalet indtil feberen forsvandt",
+      "accepted": {
+        "start_comma": [
+          "Han blev på hospitalet, indtil feberen forsvandt."
+        ],
+        "no_start_comma": [
+          "Han blev på hospitalet indtil feberen forsvandt."
+        ]
+      },
+      "note": "Kommaet foran \"indtil\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-indtil-17",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Vi diskuterede sagen indtil vi nåede til enighed",
+      "accepted": {
+        "start_comma": [
+          "Vi diskuterede sagen, indtil vi nåede til enighed."
+        ],
+        "no_start_comma": [
+          "Vi diskuterede sagen indtil vi nåede til enighed."
+        ]
+      },
+      "note": "Kommaet foran \"indtil\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-indtil-18",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Hun passede børnene indtil forældrene kom hjem",
+      "accepted": {
+        "start_comma": [
+          "Hun passede børnene, indtil forældrene kom hjem."
+        ],
+        "no_start_comma": [
+          "Hun passede børnene indtil forældrene kom hjem."
+        ]
+      },
+      "note": "Kommaet foran \"indtil\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-indtil-19",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "De arbejdede på projektet indtil deadline var overskredet",
+      "accepted": {
+        "start_comma": [
+          "De arbejdede på projektet, indtil deadline var overskredet."
+        ],
+        "no_start_comma": [
+          "De arbejdede på projektet indtil deadline var overskredet."
+        ]
+      },
+      "note": "Kommaet foran \"indtil\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-medmindre-01",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Vi tager til stranden medmindre det regner",
+      "accepted": {
+        "start_comma": [
+          "Vi tager til stranden, medmindre det regner."
+        ],
+        "no_start_comma": [
+          "Vi tager til stranden medmindre det regner."
+        ]
+      },
+      "note": "Kommaet foran \"medmindre\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-medmindre-02",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Hun kommer til festen medmindre hun bliver syg",
+      "accepted": {
+        "start_comma": [
+          "Hun kommer til festen, medmindre hun bliver syg."
+        ],
+        "no_start_comma": [
+          "Hun kommer til festen medmindre hun bliver syg."
+        ]
+      },
+      "note": "Kommaet foran \"medmindre\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-medmindre-03",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Jeg spiser ude medmindre køleskabet er fyldt",
+      "accepted": {
+        "start_comma": [
+          "Jeg spiser ude, medmindre køleskabet er fyldt."
+        ],
+        "no_start_comma": [
+          "Jeg spiser ude medmindre køleskabet er fyldt."
+        ]
+      },
+      "note": "Kommaet foran \"medmindre\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-medmindre-04",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Vi aflyser turen medmindre vejret bliver bedre",
+      "accepted": {
+        "start_comma": [
+          "Vi aflyser turen, medmindre vejret bliver bedre."
+        ],
+        "no_start_comma": [
+          "Vi aflyser turen medmindre vejret bliver bedre."
+        ]
+      },
+      "note": "Kommaet foran \"medmindre\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-medmindre-05",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Han låner bilen medmindre hans bror skal bruge den",
+      "accepted": {
+        "start_comma": [
+          "Han låner bilen, medmindre hans bror skal bruge den."
+        ],
+        "no_start_comma": [
+          "Han låner bilen medmindre hans bror skal bruge den."
+        ]
+      },
+      "note": "Kommaet foran \"medmindre\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-medmindre-06",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Vi flytter mødet medmindre alle kan komme i dag",
+      "accepted": {
+        "start_comma": [
+          "Vi flytter mødet, medmindre alle kan komme i dag."
+        ],
+        "no_start_comma": [
+          "Vi flytter mødet medmindre alle kan komme i dag."
+        ]
+      },
+      "note": "Kommaet foran \"medmindre\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-medmindre-07",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Hun siger op medmindre arbejdsforholdene forbedres",
+      "accepted": {
+        "start_comma": [
+          "Hun siger op, medmindre arbejdsforholdene forbedres."
+        ],
+        "no_start_comma": [
+          "Hun siger op medmindre arbejdsforholdene forbedres."
+        ]
+      },
+      "note": "Kommaet foran \"medmindre\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-medmindre-08",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Jeg stoler på ham medmindre han lyver igen",
+      "accepted": {
+        "start_comma": [
+          "Jeg stoler på ham, medmindre han lyver igen."
+        ],
+        "no_start_comma": [
+          "Jeg stoler på ham medmindre han lyver igen."
+        ]
+      },
+      "note": "Kommaet foran \"medmindre\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-medmindre-09",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Vi bygger terrassen i år medmindre prisen stiger",
+      "accepted": {
+        "start_comma": [
+          "Vi bygger terrassen i år, medmindre prisen stiger."
+        ],
+        "no_start_comma": [
+          "Vi bygger terrassen i år medmindre prisen stiger."
+        ]
+      },
+      "note": "Kommaet foran \"medmindre\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-medmindre-10",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "De flytter til udlandet medmindre jobbet falder på plads her",
+      "accepted": {
+        "start_comma": [
+          "De flytter til udlandet, medmindre jobbet falder på plads her."
+        ],
+        "no_start_comma": [
+          "De flytter til udlandet medmindre jobbet falder på plads her."
+        ]
+      },
+      "note": "Kommaet foran \"medmindre\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-medmindre-11",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Hun fortsætter uddannelsen medmindre hun finder et bedre tilbud",
+      "accepted": {
+        "start_comma": [
+          "Hun fortsætter uddannelsen, medmindre hun finder et bedre tilbud."
+        ],
+        "no_start_comma": [
+          "Hun fortsætter uddannelsen medmindre hun finder et bedre tilbud."
+        ]
+      },
+      "note": "Kommaet foran \"medmindre\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-medmindre-12",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Vi betaler regningen i dag medmindre banken har lukket",
+      "accepted": {
+        "start_comma": [
+          "Vi betaler regningen i dag, medmindre banken har lukket."
+        ],
+        "no_start_comma": [
+          "Vi betaler regningen i dag medmindre banken har lukket."
+        ]
+      },
+      "note": "Kommaet foran \"medmindre\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-medmindre-13",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Jeg ringer til dig i aften medmindre jeg glemmer det",
+      "accepted": {
+        "start_comma": [
+          "Jeg ringer til dig i aften, medmindre jeg glemmer det."
+        ],
+        "no_start_comma": [
+          "Jeg ringer til dig i aften medmindre jeg glemmer det."
+        ]
+      },
+      "note": "Kommaet foran \"medmindre\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-medmindre-14",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Virksomheden lukker afdelingen medmindre salget stiger igen",
+      "accepted": {
+        "start_comma": [
+          "Virksomheden lukker afdelingen, medmindre salget stiger igen."
+        ],
+        "no_start_comma": [
+          "Virksomheden lukker afdelingen medmindre salget stiger igen."
+        ]
+      },
+      "note": "Kommaet foran \"medmindre\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-medmindre-15",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Vi beholder lejligheden medmindre huslejen bliver for høj",
+      "accepted": {
+        "start_comma": [
+          "Vi beholder lejligheden, medmindre huslejen bliver for høj."
+        ],
+        "no_start_comma": [
+          "Vi beholder lejligheden medmindre huslejen bliver for høj."
+        ]
+      },
+      "note": "Kommaet foran \"medmindre\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-medmindre-16",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Han accepterer tilbuddet medmindre der kommer et bedre",
+      "accepted": {
+        "start_comma": [
+          "Han accepterer tilbuddet, medmindre der kommer et bedre."
+        ],
+        "no_start_comma": [
+          "Han accepterer tilbuddet medmindre der kommer et bedre."
+        ]
+      },
+      "note": "Kommaet foran \"medmindre\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-medmindre-17",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Vi rejser til Italien medmindre passet ikke er klar",
+      "accepted": {
+        "start_comma": [
+          "Vi rejser til Italien, medmindre passet ikke er klar."
+        ],
+        "no_start_comma": [
+          "Vi rejser til Italien medmindre passet ikke er klar."
+        ]
+      },
+      "note": "Kommaet foran \"medmindre\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-medmindre-18",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Skolen aflyser udflugten medmindre vejret retter sig",
+      "accepted": {
+        "start_comma": [
+          "Skolen aflyser udflugten, medmindre vejret retter sig."
+        ],
+        "no_start_comma": [
+          "Skolen aflyser udflugten medmindre vejret retter sig."
+        ]
+      },
+      "note": "Kommaet foran \"medmindre\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-medmindre-19",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Hun udskyder operationen medmindre smerterne bliver værre",
+      "accepted": {
+        "start_comma": [
+          "Hun udskyder operationen, medmindre smerterne bliver værre."
+        ],
+        "no_start_comma": [
+          "Hun udskyder operationen medmindre smerterne bliver værre."
+        ]
+      },
+      "note": "Kommaet foran \"medmindre\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-som-om-01",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Han opførte sig som om han var chefen",
+      "accepted": {
+        "start_comma": [
+          "Han opførte sig, som om han var chefen."
+        ],
+        "no_start_comma": [
+          "Han opførte sig som om han var chefen."
+        ]
+      },
+      "note": "Kommaet foran \"som om\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-som-om-02",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Hun talte som om hun vidste alt",
+      "accepted": {
+        "start_comma": [
+          "Hun talte, som om hun vidste alt."
+        ],
+        "no_start_comma": [
+          "Hun talte som om hun vidste alt."
+        ]
+      },
+      "note": "Kommaet foran \"som om\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-som-om-03",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Vejret føltes som om sommeren var kommet",
+      "accepted": {
+        "start_comma": [
+          "Vejret føltes, som om sommeren var kommet."
+        ],
+        "no_start_comma": [
+          "Vejret føltes som om sommeren var kommet."
+        ]
+      },
+      "note": "Kommaet foran \"som om\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-som-om-04",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Han så ud som om han havde set et spøgelse",
+      "accepted": {
+        "start_comma": [
+          "Han så ud, som om han havde set et spøgelse."
+        ],
+        "no_start_comma": [
+          "Han så ud som om han havde set et spøgelse."
+        ]
+      },
+      "note": "Kommaet foran \"som om\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-som-om-05",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Hun smilede som om alt var i orden",
+      "accepted": {
+        "start_comma": [
+          "Hun smilede, som om alt var i orden."
+        ],
+        "no_start_comma": [
+          "Hun smilede som om alt var i orden."
+        ]
+      },
+      "note": "Kommaet foran \"som om\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-som-om-06",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Drengen løb som om huset stod i flammer",
+      "accepted": {
+        "start_comma": [
+          "Drengen løb, som om huset stod i flammer."
+        ],
+        "no_start_comma": [
+          "Drengen løb som om huset stod i flammer."
+        ]
+      },
+      "note": "Kommaet foran \"som om\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-som-om-07",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Hun svarede som om spørgsmålet var dumt",
+      "accepted": {
+        "start_comma": [
+          "Hun svarede, som om spørgsmålet var dumt."
+        ],
+        "no_start_comma": [
+          "Hun svarede som om spørgsmålet var dumt."
+        ]
+      },
+      "note": "Kommaet foran \"som om\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-som-om-08",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Han spiste som om han ikke havde set mad i dagevis",
+      "accepted": {
+        "start_comma": [
+          "Han spiste, som om han ikke havde set mad i dagevis."
+        ],
+        "no_start_comma": [
+          "Han spiste som om han ikke havde set mad i dagevis."
+        ]
+      },
+      "note": "Kommaet foran \"som om\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-som-om-09",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Hun klædte sig som om det var vinter",
+      "accepted": {
+        "start_comma": [
+          "Hun klædte sig, som om det var vinter."
+        ],
+        "no_start_comma": [
+          "Hun klædte sig som om det var vinter."
+        ]
+      },
+      "note": "Kommaet foran \"som om\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-som-om-10",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Han reagerede som om nyheden ikke overraskede ham",
+      "accepted": {
+        "start_comma": [
+          "Han reagerede, som om nyheden ikke overraskede ham."
+        ],
+        "no_start_comma": [
+          "Han reagerede som om nyheden ikke overraskede ham."
+        ]
+      },
+      "note": "Kommaet foran \"som om\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-som-om-11",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "De fejrede sejren som om de havde vundet mesterskabet",
+      "accepted": {
+        "start_comma": [
+          "De fejrede sejren, som om de havde vundet mesterskabet."
+        ],
+        "no_start_comma": [
+          "De fejrede sejren som om de havde vundet mesterskabet."
+        ]
+      },
+      "note": "Kommaet foran \"som om\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-som-om-12",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Hun nikkede som om hun forstod hver detalje",
+      "accepted": {
+        "start_comma": [
+          "Hun nikkede, som om hun forstod hver detalje."
+        ],
+        "no_start_comma": [
+          "Hun nikkede som om hun forstod hver detalje."
+        ]
+      },
+      "note": "Kommaet foran \"som om\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-som-om-13",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Han kørte som om han havde evig tid",
+      "accepted": {
+        "start_comma": [
+          "Han kørte, som om han havde evig tid."
+        ],
+        "no_start_comma": [
+          "Han kørte som om han havde evig tid."
+        ]
+      },
+      "note": "Kommaet foran \"som om\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-som-om-14",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Hunden gøede som om nogen stod uden for døren",
+      "accepted": {
+        "start_comma": [
+          "Hunden gøede, som om nogen stod uden for døren."
+        ],
+        "no_start_comma": [
+          "Hunden gøede som om nogen stod uden for døren."
+        ]
+      },
+      "note": "Kommaet foran \"som om\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-som-om-15",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Hun grinede som om det var den sjoveste joke nogensinde",
+      "accepted": {
+        "start_comma": [
+          "Hun grinede, som om det var den sjoveste joke nogensinde."
+        ],
+        "no_start_comma": [
+          "Hun grinede som om det var den sjoveste joke nogensinde."
+        ]
+      },
+      "note": "Kommaet foran \"som om\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-som-om-16",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Han arbejdede som om fristen var i morgen",
+      "accepted": {
+        "start_comma": [
+          "Han arbejdede, som om fristen var i morgen."
+        ],
+        "no_start_comma": [
+          "Han arbejdede som om fristen var i morgen."
+        ]
+      },
+      "note": "Kommaet foran \"som om\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-som-om-17",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "De dansede som om ingen så på",
+      "accepted": {
+        "start_comma": [
+          "De dansede, som om ingen så på."
+        ],
+        "no_start_comma": [
+          "De dansede som om ingen så på."
+        ]
+      },
+      "note": "Kommaet foran \"som om\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-som-om-18",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Hun talte til ham som om han var et barn",
+      "accepted": {
+        "start_comma": [
+          "Hun talte til ham, som om han var et barn."
+        ],
+        "no_start_comma": [
+          "Hun talte til ham som om han var et barn."
+        ]
+      },
+      "note": "Kommaet foran \"som om\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-inden-01",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Luk vinduet inden du går",
+      "accepted": {
+        "start_comma": [
+          "Luk vinduet, inden du går."
+        ],
+        "no_start_comma": [
+          "Luk vinduet inden du går."
+        ]
+      },
+      "note": "Kommaet foran \"inden\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-inden-02",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Ring til mig inden du kører hjemmefra",
+      "accepted": {
+        "start_comma": [
+          "Ring til mig, inden du kører hjemmefra."
+        ],
+        "no_start_comma": [
+          "Ring til mig inden du kører hjemmefra."
+        ]
+      },
+      "note": "Kommaet foran \"inden\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-inden-03",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Vi skal nå toget inden dørene lukker",
+      "accepted": {
+        "start_comma": [
+          "Vi skal nå toget, inden dørene lukker."
+        ],
+        "no_start_comma": [
+          "Vi skal nå toget inden dørene lukker."
+        ]
+      },
+      "note": "Kommaet foran \"inden\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-inden-04",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Hun ville male væggen inden gæsterne ankom",
+      "accepted": {
+        "start_comma": [
+          "Hun ville male væggen, inden gæsterne ankom."
+        ],
+        "no_start_comma": [
+          "Hun ville male væggen inden gæsterne ankom."
+        ]
+      },
+      "note": "Kommaet foran \"inden\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-inden-05",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Jeg skal aflevere rapporten inden fristen udløber",
+      "accepted": {
+        "start_comma": [
+          "Jeg skal aflevere rapporten, inden fristen udløber."
+        ],
+        "no_start_comma": [
+          "Jeg skal aflevere rapporten inden fristen udløber."
+        ]
+      },
+      "note": "Kommaet foran \"inden\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-inden-06",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Vask hænder inden I spiser",
+      "accepted": {
+        "start_comma": [
+          "Vask hænder, inden I spiser."
+        ],
+        "no_start_comma": [
+          "Vask hænder inden I spiser."
+        ]
+      },
+      "note": "Kommaet foran \"inden\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-inden-07",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Han tjekkede bilen inden de kørte af sted",
+      "accepted": {
+        "start_comma": [
+          "Han tjekkede bilen, inden de kørte af sted."
+        ],
+        "no_start_comma": [
+          "Han tjekkede bilen inden de kørte af sted."
+        ]
+      },
+      "note": "Kommaet foran \"inden\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-inden-08",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Vi bestilte bordet inden restauranten blev fuld",
+      "accepted": {
+        "start_comma": [
+          "Vi bestilte bordet, inden restauranten blev fuld."
+        ],
+        "no_start_comma": [
+          "Vi bestilte bordet inden restauranten blev fuld."
+        ]
+      },
+      "note": "Kommaet foran \"inden\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-inden-09",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Hun pakkede kufferten inden flyet lettede",
+      "accepted": {
+        "start_comma": [
+          "Hun pakkede kufferten, inden flyet lettede."
+        ],
+        "no_start_comma": [
+          "Hun pakkede kufferten inden flyet lettede."
+        ]
+      },
+      "note": "Kommaet foran \"inden\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-inden-10",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Læg telefonen væk inden mødet begynder",
+      "accepted": {
+        "start_comma": [
+          "Læg telefonen væk, inden mødet begynder."
+        ],
+        "no_start_comma": [
+          "Læg telefonen væk inden mødet begynder."
+        ]
+      },
+      "note": "Kommaet foran \"inden\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-inden-11",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Han ville tale med chefen inden han sagde op",
+      "accepted": {
+        "start_comma": [
+          "Han ville tale med chefen, inden han sagde op."
+        ],
+        "no_start_comma": [
+          "Han ville tale med chefen inden han sagde op."
+        ]
+      },
+      "note": "Kommaet foran \"inden\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-inden-12",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Vi skal betale regningen inden den forfalder",
+      "accepted": {
+        "start_comma": [
+          "Vi skal betale regningen, inden den forfalder."
+        ],
+        "no_start_comma": [
+          "Vi skal betale regningen inden den forfalder."
+        ]
+      },
+      "note": "Kommaet foran \"inden\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-inden-13",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Hun øvede sig på talen inden konferencen startede",
+      "accepted": {
+        "start_comma": [
+          "Hun øvede sig på talen, inden konferencen startede."
+        ],
+        "no_start_comma": [
+          "Hun øvede sig på talen inden konferencen startede."
+        ]
+      },
+      "note": "Kommaet foran \"inden\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-inden-14",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Sluk lyset inden du forlader lokalet",
+      "accepted": {
+        "start_comma": [
+          "Sluk lyset, inden du forlader lokalet."
+        ],
+        "no_start_comma": [
+          "Sluk lyset inden du forlader lokalet."
+        ]
+      },
+      "note": "Kommaet foran \"inden\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-inden-15",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Han ringede til banken inden den lukkede",
+      "accepted": {
+        "start_comma": [
+          "Han ringede til banken, inden den lukkede."
+        ],
+        "no_start_comma": [
+          "Han ringede til banken inden den lukkede."
+        ]
+      },
+      "note": "Kommaet foran \"inden\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-inden-16",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Vi tjekkede vejrudsigten inden vi tog af sted",
+      "accepted": {
+        "start_comma": [
+          "Vi tjekkede vejrudsigten, inden vi tog af sted."
+        ],
+        "no_start_comma": [
+          "Vi tjekkede vejrudsigten inden vi tog af sted."
+        ]
+      },
+      "note": "Kommaet foran \"inden\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-inden-17",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Hun afleverede nøglen inden hun flyttede ud",
+      "accepted": {
+        "start_comma": [
+          "Hun afleverede nøglen, inden hun flyttede ud."
+        ],
+        "no_start_comma": [
+          "Hun afleverede nøglen inden hun flyttede ud."
+        ]
+      },
+      "note": "Kommaet foran \"inden\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-inden-18",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Underskriv kontrakten inden tilbuddet udløber",
+      "accepted": {
+        "start_comma": [
+          "Underskriv kontrakten, inden tilbuddet udløber."
+        ],
+        "no_start_comma": [
+          "Underskriv kontrakten inden tilbuddet udløber."
+        ]
+      },
+      "note": "Kommaet foran \"inden\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-saafremt-01",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Vi giver rabat såfremt I bestiller inden fredag",
+      "accepted": {
+        "start_comma": [
+          "Vi giver rabat, såfremt I bestiller inden fredag."
+        ],
+        "no_start_comma": [
+          "Vi giver rabat såfremt I bestiller inden fredag."
+        ]
+      },
+      "note": "Kommaet foran \"såfremt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-saafremt-02",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Banken godkender lånet såfremt din indkomst er dokumenteret",
+      "accepted": {
+        "start_comma": [
+          "Banken godkender lånet, såfremt din indkomst er dokumenteret."
+        ],
+        "no_start_comma": [
+          "Banken godkender lånet såfremt din indkomst er dokumenteret."
+        ]
+      },
+      "note": "Kommaet foran \"såfremt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-saafremt-03",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Vi forlænger kontrakten såfremt begge parter er enige",
+      "accepted": {
+        "start_comma": [
+          "Vi forlænger kontrakten, såfremt begge parter er enige."
+        ],
+        "no_start_comma": [
+          "Vi forlænger kontrakten såfremt begge parter er enige."
+        ]
+      },
+      "note": "Kommaet foran \"såfremt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-saafremt-04",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Virksomheden refunderer billetten såfremt flyet bliver aflyst",
+      "accepted": {
+        "start_comma": [
+          "Virksomheden refunderer billetten, såfremt flyet bliver aflyst."
+        ],
+        "no_start_comma": [
+          "Virksomheden refunderer billetten såfremt flyet bliver aflyst."
+        ]
+      },
+      "note": "Kommaet foran \"såfremt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-saafremt-05",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Vi udbetaler depositummet såfremt lejligheden afleveres i god stand",
+      "accepted": {
+        "start_comma": [
+          "Vi udbetaler depositummet, såfremt lejligheden afleveres i god stand."
+        ],
+        "no_start_comma": [
+          "Vi udbetaler depositummet såfremt lejligheden afleveres i god stand."
+        ]
+      },
+      "note": "Kommaet foran \"såfremt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-saafremt-06",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Universitetet optager ansøgeren såfremt karaktergennemsnittet er højt nok",
+      "accepted": {
+        "start_comma": [
+          "Universitetet optager ansøgeren, såfremt karaktergennemsnittet er højt nok."
+        ],
+        "no_start_comma": [
+          "Universitetet optager ansøgeren såfremt karaktergennemsnittet er højt nok."
+        ]
+      },
+      "note": "Kommaet foran \"såfremt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-saafremt-07",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Vi reparerer varen gratis såfremt fejlen skyldes produktionen",
+      "accepted": {
+        "start_comma": [
+          "Vi reparerer varen gratis, såfremt fejlen skyldes produktionen."
+        ],
+        "no_start_comma": [
+          "Vi reparerer varen gratis såfremt fejlen skyldes produktionen."
+        ]
+      },
+      "note": "Kommaet foran \"såfremt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-saafremt-08",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Kommunen yder tilskud såfremt familien opfylder betingelserne",
+      "accepted": {
+        "start_comma": [
+          "Kommunen yder tilskud, såfremt familien opfylder betingelserne."
+        ],
+        "no_start_comma": [
+          "Kommunen yder tilskud såfremt familien opfylder betingelserne."
+        ]
+      },
+      "note": "Kommaet foran \"såfremt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-saafremt-09",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Forsikringen dækker skaden såfremt den er anmeldt rettidigt",
+      "accepted": {
+        "start_comma": [
+          "Forsikringen dækker skaden, såfremt den er anmeldt rettidigt."
+        ],
+        "no_start_comma": [
+          "Forsikringen dækker skaden såfremt den er anmeldt rettidigt."
+        ]
+      },
+      "note": "Kommaet foran \"såfremt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-saafremt-10",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Vi forlænger fristen såfremt I giver besked i dag",
+      "accepted": {
+        "start_comma": [
+          "Vi forlænger fristen, såfremt I giver besked i dag."
+        ],
+        "no_start_comma": [
+          "Vi forlænger fristen såfremt I giver besked i dag."
+        ]
+      },
+      "note": "Kommaet foran \"såfremt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-saafremt-11",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Virksomheden ansætter ham såfremt referencerne er i orden",
+      "accepted": {
+        "start_comma": [
+          "Virksomheden ansætter ham, såfremt referencerne er i orden."
+        ],
+        "no_start_comma": [
+          "Virksomheden ansætter ham såfremt referencerne er i orden."
+        ]
+      },
+      "note": "Kommaet foran \"såfremt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-saafremt-12",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Vi sender varen med det samme såfremt den er på lager",
+      "accepted": {
+        "start_comma": [
+          "Vi sender varen med det samme, såfremt den er på lager."
+        ],
+        "no_start_comma": [
+          "Vi sender varen med det samme såfremt den er på lager."
+        ]
+      },
+      "note": "Kommaet foran \"såfremt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-saafremt-13",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Du kan annullere bookingen gratis såfremt det sker inden for 24 timer",
+      "accepted": {
+        "start_comma": [
+          "Du kan annullere bookingen gratis, såfremt det sker inden for 24 timer."
+        ],
+        "no_start_comma": [
+          "Du kan annullere bookingen gratis såfremt det sker inden for 24 timer."
+        ]
+      },
+      "note": "Kommaet foran \"såfremt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-saafremt-14",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Vi accepterer tilbuddet såfremt prisen holder",
+      "accepted": {
+        "start_comma": [
+          "Vi accepterer tilbuddet, såfremt prisen holder."
+        ],
+        "no_start_comma": [
+          "Vi accepterer tilbuddet såfremt prisen holder."
+        ]
+      },
+      "note": "Kommaet foran \"såfremt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-saafremt-15",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Han får stillingen såfremt han består den sidste samtale",
+      "accepted": {
+        "start_comma": [
+          "Han får stillingen, såfremt han består den sidste samtale."
+        ],
+        "no_start_comma": [
+          "Han får stillingen såfremt han består den sidste samtale."
+        ]
+      },
+      "note": "Kommaet foran \"såfremt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-saafremt-16",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Vi støtter projektet økonomisk såfremt planerne bliver mere konkrete",
+      "accepted": {
+        "start_comma": [
+          "Vi støtter projektet økonomisk, såfremt planerne bliver mere konkrete."
+        ],
+        "no_start_comma": [
+          "Vi støtter projektet økonomisk såfremt planerne bliver mere konkrete."
+        ]
+      },
+      "note": "Kommaet foran \"såfremt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-saafremt-17",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Du bevarer din plads på kurset såfremt du betaler inden i morgen",
+      "accepted": {
+        "start_comma": [
+          "Du bevarer din plads på kurset, såfremt du betaler inden i morgen."
+        ],
+        "no_start_comma": [
+          "Du bevarer din plads på kurset såfremt du betaler inden i morgen."
+        ]
+      },
+      "note": "Kommaet foran \"såfremt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-saafremt-18",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Kommunen godkender byggeriet såfremt tegningerne overholder reglerne",
+      "accepted": {
+        "start_comma": [
+          "Kommunen godkender byggeriet, såfremt tegningerne overholder reglerne."
+        ],
+        "no_start_comma": [
+          "Kommunen godkender byggeriet såfremt tegningerne overholder reglerne."
+        ]
+      },
+      "note": "Kommaet foran \"såfremt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-eftersom-01",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Vi blev hjemme eftersom vejret var dårligt",
+      "accepted": {
+        "start_comma": [
+          "Vi blev hjemme, eftersom vejret var dårligt."
+        ],
+        "no_start_comma": [
+          "Vi blev hjemme eftersom vejret var dårligt."
+        ]
+      },
+      "note": "Kommaet foran \"eftersom\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-eftersom-02",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Hun tog en taxa eftersom bussen var aflyst",
+      "accepted": {
+        "start_comma": [
+          "Hun tog en taxa, eftersom bussen var aflyst."
+        ],
+        "no_start_comma": [
+          "Hun tog en taxa eftersom bussen var aflyst."
+        ]
+      },
+      "note": "Kommaet foran \"eftersom\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-eftersom-03",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Han fik jobbet eftersom han havde den rette erfaring",
+      "accepted": {
+        "start_comma": [
+          "Han fik jobbet, eftersom han havde den rette erfaring."
+        ],
+        "no_start_comma": [
+          "Han fik jobbet eftersom han havde den rette erfaring."
+        ]
+      },
+      "note": "Kommaet foran \"eftersom\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-eftersom-04",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Vi flyttede mødet eftersom direktøren var syg",
+      "accepted": {
+        "start_comma": [
+          "Vi flyttede mødet, eftersom direktøren var syg."
+        ],
+        "no_start_comma": [
+          "Vi flyttede mødet eftersom direktøren var syg."
+        ]
+      },
+      "note": "Kommaet foran \"eftersom\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-eftersom-05",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Skolen lukkede tidligt eftersom der var faldet meget sne",
+      "accepted": {
+        "start_comma": [
+          "Skolen lukkede tidligt, eftersom der var faldet meget sne."
+        ],
+        "no_start_comma": [
+          "Skolen lukkede tidligt eftersom der var faldet meget sne."
+        ]
+      },
+      "note": "Kommaet foran \"eftersom\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-eftersom-06",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Hun sagde nej eftersom tilbuddet var for dårligt",
+      "accepted": {
+        "start_comma": [
+          "Hun sagde nej, eftersom tilbuddet var for dårligt."
+        ],
+        "no_start_comma": [
+          "Hun sagde nej eftersom tilbuddet var for dårligt."
+        ]
+      },
+      "note": "Kommaet foran \"eftersom\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-eftersom-07",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Vi valgte det billigste hotel eftersom budgettet var stramt",
+      "accepted": {
+        "start_comma": [
+          "Vi valgte det billigste hotel, eftersom budgettet var stramt."
+        ],
+        "no_start_comma": [
+          "Vi valgte det billigste hotel eftersom budgettet var stramt."
+        ]
+      },
+      "note": "Kommaet foran \"eftersom\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-eftersom-08",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Han blev hjemme fra arbejde eftersom han havde feber",
+      "accepted": {
+        "start_comma": [
+          "Han blev hjemme fra arbejde, eftersom han havde feber."
+        ],
+        "no_start_comma": [
+          "Han blev hjemme fra arbejde eftersom han havde feber."
+        ]
+      },
+      "note": "Kommaet foran \"eftersom\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-eftersom-09",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Vi udskød ferien eftersom passet ikke var klar",
+      "accepted": {
+        "start_comma": [
+          "Vi udskød ferien, eftersom passet ikke var klar."
+        ],
+        "no_start_comma": [
+          "Vi udskød ferien eftersom passet ikke var klar."
+        ]
+      },
+      "note": "Kommaet foran \"eftersom\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-eftersom-10",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Hun sagde sin stilling op eftersom arbejdsmiljøet var dårligt",
+      "accepted": {
+        "start_comma": [
+          "Hun sagde sin stilling op, eftersom arbejdsmiljøet var dårligt."
+        ],
+        "no_start_comma": [
+          "Hun sagde sin stilling op eftersom arbejdsmiljøet var dårligt."
+        ]
+      },
+      "note": "Kommaet foran \"eftersom\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-eftersom-11",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Vi droppede planen eftersom ingen havde tid",
+      "accepted": {
+        "start_comma": [
+          "Vi droppede planen, eftersom ingen havde tid."
+        ],
+        "no_start_comma": [
+          "Vi droppede planen eftersom ingen havde tid."
+        ]
+      },
+      "note": "Kommaet foran \"eftersom\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-eftersom-12",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Han fik en bøde eftersom han kørte for stærkt",
+      "accepted": {
+        "start_comma": [
+          "Han fik en bøde, eftersom han kørte for stærkt."
+        ],
+        "no_start_comma": [
+          "Han fik en bøde eftersom han kørte for stærkt."
+        ]
+      },
+      "note": "Kommaet foran \"eftersom\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-eftersom-13",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Vi genåbnede sagen eftersom nye beviser var dukket op",
+      "accepted": {
+        "start_comma": [
+          "Vi genåbnede sagen, eftersom nye beviser var dukket op."
+        ],
+        "no_start_comma": [
+          "Vi genåbnede sagen eftersom nye beviser var dukket op."
+        ]
+      },
+      "note": "Kommaet foran \"eftersom\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-eftersom-14",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Hun blev forfremmet eftersom hun havde præsteret godt hele året",
+      "accepted": {
+        "start_comma": [
+          "Hun blev forfremmet, eftersom hun havde præsteret godt hele året."
+        ],
+        "no_start_comma": [
+          "Hun blev forfremmet eftersom hun havde præsteret godt hele året."
+        ]
+      },
+      "note": "Kommaet foran \"eftersom\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-eftersom-15",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Vi annullerede festen eftersom lokalet var optaget",
+      "accepted": {
+        "start_comma": [
+          "Vi annullerede festen, eftersom lokalet var optaget."
+        ],
+        "no_start_comma": [
+          "Vi annullerede festen eftersom lokalet var optaget."
+        ]
+      },
+      "note": "Kommaet foran \"eftersom\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-eftersom-16",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Han fik et nyt pas eftersom det gamle var udløbet",
+      "accepted": {
+        "start_comma": [
+          "Han fik et nyt pas, eftersom det gamle var udløbet."
+        ],
+        "no_start_comma": [
+          "Han fik et nyt pas eftersom det gamle var udløbet."
+        ]
+      },
+      "note": "Kommaet foran \"eftersom\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-eftersom-17",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Vi valgte en anden leverandør eftersom prisen var for høj",
+      "accepted": {
+        "start_comma": [
+          "Vi valgte en anden leverandør, eftersom prisen var for høj."
+        ],
+        "no_start_comma": [
+          "Vi valgte en anden leverandør eftersom prisen var for høj."
+        ]
+      },
+      "note": "Kommaet foran \"eftersom\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-eftersom-18",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Hun tog bussen eftersom toget var forsinket",
+      "accepted": {
+        "start_comma": [
+          "Hun tog bussen, eftersom toget var forsinket."
+        ],
+        "no_start_comma": [
+          "Hun tog bussen eftersom toget var forsinket."
+        ]
+      },
+      "note": "Kommaet foran \"eftersom\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-eftersom-19",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Vi genovervejede beslutningen eftersom situationen havde ændret sig",
+      "accepted": {
+        "start_comma": [
+          "Vi genovervejede beslutningen, eftersom situationen havde ændret sig."
+        ],
+        "no_start_comma": [
+          "Vi genovervejede beslutningen eftersom situationen havde ændret sig."
+        ]
+      },
+      "note": "Kommaet foran \"eftersom\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-skoent-01",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Han mødte op skønt han var syg",
+      "accepted": {
+        "start_comma": [
+          "Han mødte op, skønt han var syg."
+        ],
+        "no_start_comma": [
+          "Han mødte op skønt han var syg."
+        ]
+      },
+      "note": "Kommaet foran \"skønt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-skoent-02",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Hun klarede eksamen skønt hun havde øvet lidt",
+      "accepted": {
+        "start_comma": [
+          "Hun klarede eksamen, skønt hun havde øvet lidt."
+        ],
+        "no_start_comma": [
+          "Hun klarede eksamen skønt hun havde øvet lidt."
+        ]
+      },
+      "note": "Kommaet foran \"skønt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-skoent-03",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Vi tog af sted skønt vejret var dårligt",
+      "accepted": {
+        "start_comma": [
+          "Vi tog af sted, skønt vejret var dårligt."
+        ],
+        "no_start_comma": [
+          "Vi tog af sted skønt vejret var dårligt."
+        ]
+      },
+      "note": "Kommaet foran \"skønt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-skoent-04",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Han smilede skønt han var skuffet",
+      "accepted": {
+        "start_comma": [
+          "Han smilede, skønt han var skuffet."
+        ],
+        "no_start_comma": [
+          "Han smilede skønt han var skuffet."
+        ]
+      },
+      "note": "Kommaet foran \"skønt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-skoent-05",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Hun fortsatte løbet skønt benet gjorde ondt",
+      "accepted": {
+        "start_comma": [
+          "Hun fortsatte løbet, skønt benet gjorde ondt."
+        ],
+        "no_start_comma": [
+          "Hun fortsatte løbet skønt benet gjorde ondt."
+        ]
+      },
+      "note": "Kommaet foran \"skønt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-skoent-06",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Virksomheden overlevede krisen skønt mange forudsagde konkurs",
+      "accepted": {
+        "start_comma": [
+          "Virksomheden overlevede krisen, skønt mange forudsagde konkurs."
+        ],
+        "no_start_comma": [
+          "Virksomheden overlevede krisen skønt mange forudsagde konkurs."
+        ]
+      },
+      "note": "Kommaet foran \"skønt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-skoent-07",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Han forsvarede sin kollega skønt han selv var i tvivl",
+      "accepted": {
+        "start_comma": [
+          "Han forsvarede sin kollega, skønt han selv var i tvivl."
+        ],
+        "no_start_comma": [
+          "Han forsvarede sin kollega skønt han selv var i tvivl."
+        ]
+      },
+      "note": "Kommaet foran \"skønt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-skoent-08",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Vi holdt fast i planen skønt alle rådede os fra det",
+      "accepted": {
+        "start_comma": [
+          "Vi holdt fast i planen, skønt alle rådede os fra det."
+        ],
+        "no_start_comma": [
+          "Vi holdt fast i planen skønt alle rådede os fra det."
+        ]
+      },
+      "note": "Kommaet foran \"skønt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-skoent-09",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Hun tilgav ham skønt han havde svigtet hende før",
+      "accepted": {
+        "start_comma": [
+          "Hun tilgav ham, skønt han havde svigtet hende før."
+        ],
+        "no_start_comma": [
+          "Hun tilgav ham skønt han havde svigtet hende før."
+        ]
+      },
+      "note": "Kommaet foran \"skønt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-skoent-10",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Projektet blev færdigt til tiden skønt budgettet var skåret ned",
+      "accepted": {
+        "start_comma": [
+          "Projektet blev færdigt til tiden, skønt budgettet var skåret ned."
+        ],
+        "no_start_comma": [
+          "Projektet blev færdigt til tiden skønt budgettet var skåret ned."
+        ]
+      },
+      "note": "Kommaet foran \"skønt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-skoent-11",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Han rejste alene skønt familien var bekymret",
+      "accepted": {
+        "start_comma": [
+          "Han rejste alene, skønt familien var bekymret."
+        ],
+        "no_start_comma": [
+          "Han rejste alene skønt familien var bekymret."
+        ]
+      },
+      "note": "Kommaet foran \"skønt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-skoent-12",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Vi investerede i firmaet skønt risikoen var høj",
+      "accepted": {
+        "start_comma": [
+          "Vi investerede i firmaet, skønt risikoen var høj."
+        ],
+        "no_start_comma": [
+          "Vi investerede i firmaet skønt risikoen var høj."
+        ]
+      },
+      "note": "Kommaet foran \"skønt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-skoent-13",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Hun lærte sproget hurtigt skønt hun aldrig havde studeret det før",
+      "accepted": {
+        "start_comma": [
+          "Hun lærte sproget hurtigt, skønt hun aldrig havde studeret det før."
+        ],
+        "no_start_comma": [
+          "Hun lærte sproget hurtigt skønt hun aldrig havde studeret det før."
+        ]
+      },
+      "note": "Kommaet foran \"skønt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-skoent-14",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Han vandt løbet skønt han startede sidst",
+      "accepted": {
+        "start_comma": [
+          "Han vandt løbet, skønt han startede sidst."
+        ],
+        "no_start_comma": [
+          "Han vandt løbet skønt han startede sidst."
+        ]
+      },
+      "note": "Kommaet foran \"skønt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-skoent-15",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Vi beholdt huset skønt markedet faldt",
+      "accepted": {
+        "start_comma": [
+          "Vi beholdt huset, skønt markedet faldt."
+        ],
+        "no_start_comma": [
+          "Vi beholdt huset skønt markedet faldt."
+        ]
+      },
+      "note": "Kommaet foran \"skønt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-skoent-16",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Hun accepterede undskyldningen skønt den kom sent",
+      "accepted": {
+        "start_comma": [
+          "Hun accepterede undskyldningen, skønt den kom sent."
+        ],
+        "no_start_comma": [
+          "Hun accepterede undskyldningen skønt den kom sent."
+        ]
+      },
+      "note": "Kommaet foran \"skønt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-skoent-17",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Han fortsatte forhandlingerne skønt modparten var stædig",
+      "accepted": {
+        "start_comma": [
+          "Han fortsatte forhandlingerne, skønt modparten var stædig."
+        ],
+        "no_start_comma": [
+          "Han fortsatte forhandlingerne skønt modparten var stædig."
+        ]
+      },
+      "note": "Kommaet foran \"skønt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-skoent-18",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Vi gennemførte turen skønt bussen var forsinket flere timer",
+      "accepted": {
+        "start_comma": [
+          "Vi gennemførte turen, skønt bussen var forsinket flere timer."
+        ],
+        "no_start_comma": [
+          "Vi gennemførte turen skønt bussen var forsinket flere timer."
+        ]
+      },
+      "note": "Kommaet foran \"skønt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-skoent-19",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Hun stolede på planen skønt eksperterne var uenige",
+      "accepted": {
+        "start_comma": [
+          "Hun stolede på planen, skønt eksperterne var uenige."
+        ],
+        "no_start_comma": [
+          "Hun stolede på planen skønt eksperterne var uenige."
+        ]
+      },
+      "note": "Kommaet foran \"skønt\"-sætningen er valgfrit og følger den valgte kommapraksis (startkomma eller ingen startkomma)."
+    },
+    {
+      "id": "komma-liste-01",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Hun pakkede en frakke en kjole og et par sko",
+      "accepted": {
+        "start_comma": [
+          "Hun pakkede en frakke, en kjole og et par sko."
+        ],
+        "no_start_comma": [
+          "Hun pakkede en frakke, en kjole og et par sko."
+        ]
+      },
+      "note": "I en opremsning sættes komma mellem alle led undtagen foran det sidste led, når det er forbundet med \"og\"; dette gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-liste-02",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Vi så løver elefanter giraffer og zebraer i safariparken",
+      "accepted": {
+        "start_comma": [
+          "Vi så løver, elefanter, giraffer og zebraer i safariparken."
+        ],
+        "no_start_comma": [
+          "Vi så løver, elefanter, giraffer og zebraer i safariparken."
+        ]
+      },
+      "note": "I en opremsning sættes komma mellem alle led undtagen foran det sidste led, når det er forbundet med \"og\"; dette gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-liste-03",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Han talte tysk fransk spansk og lidt italiensk",
+      "accepted": {
+        "start_comma": [
+          "Han talte tysk, fransk, spansk og lidt italiensk."
+        ],
+        "no_start_comma": [
+          "Han talte tysk, fransk, spansk og lidt italiensk."
+        ]
+      },
+      "note": "I en opremsning sættes komma mellem alle led undtagen foran det sidste led, når det er forbundet med \"og\"; dette gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-liste-04",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "De spiste suppe kylling og is til dessert",
+      "accepted": {
+        "start_comma": [
+          "De spiste suppe, kylling og is til dessert."
+        ],
+        "no_start_comma": [
+          "De spiste suppe, kylling og is til dessert."
+        ]
+      },
+      "note": "I en opremsning sættes komma mellem alle led undtagen foran det sidste led, når det er forbundet med \"og\"; dette gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-liste-05",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Jeg skal handle ind vaske tøj og lave mad i aften",
+      "accepted": {
+        "start_comma": [
+          "Jeg skal handle ind, vaske tøj og lave mad i aften."
+        ],
+        "no_start_comma": [
+          "Jeg skal handle ind, vaske tøj og lave mad i aften."
+        ]
+      },
+      "note": "I en opremsning sættes komma mellem alle led undtagen foran det sidste led, når det er forbundet med \"og\"; dette gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-liste-06",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Hun er klog flittig og meget hjælpsom",
+      "accepted": {
+        "start_comma": [
+          "Hun er klog, flittig og meget hjælpsom."
+        ],
+        "no_start_comma": [
+          "Hun er klog, flittig og meget hjælpsom."
+        ]
+      },
+      "note": "I en opremsning sættes komma mellem alle led undtagen foran det sidste led, når det er forbundet med \"og\"; dette gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-liste-07",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Byen har et gammelt slot en smuk kirke og et travlt torv",
+      "accepted": {
+        "start_comma": [
+          "Byen har et gammelt slot, en smuk kirke og et travlt torv."
+        ],
+        "no_start_comma": [
+          "Byen har et gammelt slot, en smuk kirke og et travlt torv."
+        ]
+      },
+      "note": "I en opremsning sættes komma mellem alle led undtagen foran det sidste led, når det er forbundet med \"og\"; dette gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-liste-08",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Vi besøgte Paris Rom Berlin og Wien i sommerferien",
+      "accepted": {
+        "start_comma": [
+          "Vi besøgte Paris, Rom, Berlin og Wien i sommerferien."
+        ],
+        "no_start_comma": [
+          "Vi besøgte Paris, Rom, Berlin og Wien i sommerferien."
+        ]
+      },
+      "note": "I en opremsning sættes komma mellem alle led undtagen foran det sidste led, når det er forbundet med \"og\"; dette gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-liste-09",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Han samler frimærker mønter og gamle postkort",
+      "accepted": {
+        "start_comma": [
+          "Han samler frimærker, mønter og gamle postkort."
+        ],
+        "no_start_comma": [
+          "Han samler frimærker, mønter og gamle postkort."
+        ]
+      },
+      "note": "I en opremsning sættes komma mellem alle led undtagen foran det sidste led, når det er forbundet med \"og\"; dette gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-liste-10",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Hun kan lide at løbe svømme og cykle om morgenen",
+      "accepted": {
+        "start_comma": [
+          "Hun kan lide at løbe, svømme og cykle om morgenen."
+        ],
+        "no_start_comma": [
+          "Hun kan lide at løbe, svømme og cykle om morgenen."
+        ]
+      },
+      "note": "I en opremsning sættes komma mellem alle led undtagen foran det sidste led, når det er forbundet med \"og\"; dette gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-liste-11",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Mødet handlede om budgettet personalet og de nye regler",
+      "accepted": {
+        "start_comma": [
+          "Mødet handlede om budgettet, personalet og de nye regler."
+        ],
+        "no_start_comma": [
+          "Mødet handlede om budgettet, personalet og de nye regler."
+        ]
+      },
+      "note": "I en opremsning sættes komma mellem alle led undtagen foran det sidste led, når det er forbundet med \"og\"; dette gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-liste-12",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "De unge lærte at læse at skrive og at regne",
+      "accepted": {
+        "start_comma": [
+          "De unge lærte at læse, at skrive og at regne."
+        ],
+        "no_start_comma": [
+          "De unge lærte at læse, at skrive og at regne."
+        ]
+      },
+      "note": "I en opremsning sættes komma mellem alle led undtagen foran det sidste led, når det er forbundet med \"og\"; dette gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-liste-13",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Vejret var koldt vådt og blæsende hele weekenden",
+      "accepted": {
+        "start_comma": [
+          "Vejret var koldt, vådt og blæsende hele weekenden."
+        ],
+        "no_start_comma": [
+          "Vejret var koldt, vådt og blæsende hele weekenden."
+        ]
+      },
+      "note": "I en opremsning sættes komma mellem alle led undtagen foran det sidste led, når det er forbundet med \"og\"; dette gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-liste-14",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Vi inviterede naboerne familien og et par gamle venner",
+      "accepted": {
+        "start_comma": [
+          "Vi inviterede naboerne, familien og et par gamle venner."
+        ],
+        "no_start_comma": [
+          "Vi inviterede naboerne, familien og et par gamle venner."
+        ]
+      },
+      "note": "I en opremsning sættes komma mellem alle led undtagen foran det sidste led, når det er forbundet med \"og\"; dette gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-liste-15",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Hun skrev en bog en artikel og flere digte sidste år",
+      "accepted": {
+        "start_comma": [
+          "Hun skrev en bog, en artikel og flere digte sidste år."
+        ],
+        "no_start_comma": [
+          "Hun skrev en bog, en artikel og flere digte sidste år."
+        ]
+      },
+      "note": "I en opremsning sættes komma mellem alle led undtagen foran det sidste led, når det er forbundet med \"og\"; dette gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-liste-16",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Han reparerede cyklen malede hegnet og ryddede garagen i weekenden",
+      "accepted": {
+        "start_comma": [
+          "Han reparerede cyklen, malede hegnet og ryddede garagen i weekenden."
+        ],
+        "no_start_comma": [
+          "Han reparerede cyklen, malede hegnet og ryddede garagen i weekenden."
+        ]
+      },
+      "note": "I en opremsning sættes komma mellem alle led undtagen foran det sidste led, når det er forbundet med \"og\"; dette gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-liste-17",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Butikken sælger bøger blade og postkort",
+      "accepted": {
+        "start_comma": [
+          "Butikken sælger bøger, blade og postkort."
+        ],
+        "no_start_comma": [
+          "Butikken sælger bøger, blade og postkort."
+        ]
+      },
+      "note": "I en opremsning sættes komma mellem alle led undtagen foran det sidste led, når det er forbundet med \"og\"; dette gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-liste-18",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "De diskuterede planen budgettet og tidsplanen på mødet",
+      "accepted": {
+        "start_comma": [
+          "De diskuterede planen, budgettet og tidsplanen på mødet."
+        ],
+        "no_start_comma": [
+          "De diskuterede planen, budgettet og tidsplanen på mødet."
+        ]
+      },
+      "note": "I en opremsning sættes komma mellem alle led undtagen foran det sidste led, når det er forbundet med \"og\"; dette gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-liste-19",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Vi pakkede telt sovepose og madrasser til turen",
+      "accepted": {
+        "start_comma": [
+          "Vi pakkede telt, sovepose og madrasser til turen."
+        ],
+        "no_start_comma": [
+          "Vi pakkede telt, sovepose og madrasser til turen."
+        ]
+      },
+      "note": "I en opremsning sættes komma mellem alle led undtagen foran det sidste led, når det er forbundet med \"og\"; dette gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-liste-20",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Hun elsker musik kunst og litteratur",
+      "accepted": {
+        "start_comma": [
+          "Hun elsker musik, kunst og litteratur."
+        ],
+        "no_start_comma": [
+          "Hun elsker musik, kunst og litteratur."
+        ]
+      },
+      "note": "I en opremsning sættes komma mellem alle led undtagen foran det sidste led, når det er forbundet med \"og\"; dette gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-apposition-01",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Vi besøgte København Danmarks hovedstad",
+      "accepted": {
+        "start_comma": [
+          "Vi besøgte København, Danmarks hovedstad."
+        ],
+        "no_start_comma": [
+          "Vi besøgte København, Danmarks hovedstad."
+        ]
+      },
+      "note": "En efterstillet forklarende tilføjelse (en apposition) adskilles altid med komma; det gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-apposition-02",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Han arbejder for Mærsk et af Danmarks største firmaer",
+      "accepted": {
+        "start_comma": [
+          "Han arbejder for Mærsk, et af Danmarks største firmaer."
+        ],
+        "no_start_comma": [
+          "Han arbejder for Mærsk, et af Danmarks største firmaer."
+        ]
+      },
+      "note": "En efterstillet forklarende tilføjelse (en apposition) adskilles altid med komma; det gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-apposition-03",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Hun læste om Marie Curie den første kvinde der vandt en Nobelpris",
+      "accepted": {
+        "start_comma": [
+          "Hun læste om Marie Curie, den første kvinde der vandt en Nobelpris."
+        ],
+        "no_start_comma": [
+          "Hun læste om Marie Curie, den første kvinde der vandt en Nobelpris."
+        ]
+      },
+      "note": "En efterstillet forklarende tilføjelse (en apposition) adskilles altid med komma; det gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-apposition-04",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "De rejste til Rom hovedstaden i Italien",
+      "accepted": {
+        "start_comma": [
+          "De rejste til Rom, hovedstaden i Italien."
+        ],
+        "no_start_comma": [
+          "De rejste til Rom, hovedstaden i Italien."
+        ]
+      },
+      "note": "En efterstillet forklarende tilføjelse (en apposition) adskilles altid med komma; det gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-apposition-05",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Vi mødte Anders vores nye nabo",
+      "accepted": {
+        "start_comma": [
+          "Vi mødte Anders, vores nye nabo."
+        ],
+        "no_start_comma": [
+          "Vi mødte Anders, vores nye nabo."
+        ]
+      },
+      "note": "En efterstillet forklarende tilføjelse (en apposition) adskilles altid med komma; det gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-apposition-06",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Han studerer ved Københavns Universitet Danmarks ældste universitet",
+      "accepted": {
+        "start_comma": [
+          "Han studerer ved Københavns Universitet, Danmarks ældste universitet."
+        ],
+        "no_start_comma": [
+          "Han studerer ved Københavns Universitet, Danmarks ældste universitet."
+        ]
+      },
+      "note": "En efterstillet forklarende tilføjelse (en apposition) adskilles altid med komma; det gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-apposition-07",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Hun arbejder sammen med Peter den dygtigste i afdelingen",
+      "accepted": {
+        "start_comma": [
+          "Hun arbejder sammen med Peter, den dygtigste i afdelingen."
+        ],
+        "no_start_comma": [
+          "Hun arbejder sammen med Peter, den dygtigste i afdelingen."
+        ]
+      },
+      "note": "En efterstillet forklarende tilføjelse (en apposition) adskilles altid med komma; det gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-apposition-08",
+      "level": "B2",
+      "mode": "comma",
+      "text_without_commas": "Vi så Kronborg slottet fra Hamlet",
+      "accepted": {
+        "start_comma": [
+          "Vi så Kronborg, slottet fra Hamlet."
+        ],
+        "no_start_comma": [
+          "Vi så Kronborg, slottet fra Hamlet."
+        ]
+      },
+      "note": "En efterstillet forklarende tilføjelse (en apposition) adskilles altid med komma; det gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-apposition-09",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Han elsker at læse om Einstein en af historiens største videnskabsmænd",
+      "accepted": {
+        "start_comma": [
+          "Han elsker at læse om Einstein, en af historiens største videnskabsmænd."
+        ],
+        "no_start_comma": [
+          "Han elsker at læse om Einstein, en af historiens største videnskabsmænd."
+        ]
+      },
+      "note": "En efterstillet forklarende tilføjelse (en apposition) adskilles altid med komma; det gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-apposition-10",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "De besøgte Tivoli en af verdens ældste forlystelsesparker",
+      "accepted": {
+        "start_comma": [
+          "De besøgte Tivoli, en af verdens ældste forlystelsesparker."
+        ],
+        "no_start_comma": [
+          "De besøgte Tivoli, en af verdens ældste forlystelsesparker."
+        ]
+      },
+      "note": "En efterstillet forklarende tilføjelse (en apposition) adskilles altid med komma; det gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-apposition-11",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Hun giftede sig med Lars hendes barndomsven",
+      "accepted": {
+        "start_comma": [
+          "Hun giftede sig med Lars, hendes barndomsven."
+        ],
+        "no_start_comma": [
+          "Hun giftede sig med Lars, hendes barndomsven."
+        ]
+      },
+      "note": "En efterstillet forklarende tilføjelse (en apposition) adskilles altid med komma; det gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-apposition-12",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Vi spiste på Noma en af verdens mest berømte restauranter",
+      "accepted": {
+        "start_comma": [
+          "Vi spiste på Noma, en af verdens mest berømte restauranter."
+        ],
+        "no_start_comma": [
+          "Vi spiste på Noma, en af verdens mest berømte restauranter."
+        ]
+      },
+      "note": "En efterstillet forklarende tilføjelse (en apposition) adskilles altid med komma; det gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-apposition-13",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Han bor i Odense Danmarks tredjestørste by",
+      "accepted": {
+        "start_comma": [
+          "Han bor i Odense, Danmarks tredjestørste by."
+        ],
+        "no_start_comma": [
+          "Han bor i Odense, Danmarks tredjestørste by."
+        ]
+      },
+      "note": "En efterstillet forklarende tilføjelse (en apposition) adskilles altid med komma; det gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-apposition-14",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "Hun interviewede borgmesteren byens øverste politiker",
+      "accepted": {
+        "start_comma": [
+          "Hun interviewede borgmesteren, byens øverste politiker."
+        ],
+        "no_start_comma": [
+          "Hun interviewede borgmesteren, byens øverste politiker."
+        ]
+      },
+      "note": "En efterstillet forklarende tilføjelse (en apposition) adskilles altid med komma; det gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-apposition-15",
+      "level": "C1",
+      "mode": "comma",
+      "text_without_commas": "De læste om vikingerne et folk der sejlede langt omkring",
+      "accepted": {
+        "start_comma": [
+          "De læste om vikingerne, et folk der sejlede langt omkring."
+        ],
+        "no_start_comma": [
+          "De læste om vikingerne, et folk der sejlede langt omkring."
+        ]
+      },
+      "note": "En efterstillet forklarende tilføjelse (en apposition) adskilles altid med komma; det gælder uanset kommapraksis."
+    },
+    {
+      "id": "komma-fremskudt-hvis-01",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Hvis det regner i morgen bliver vi hjemme",
+      "accepted": {
+        "start_comma": [
+          "Hvis det regner i morgen, bliver vi hjemme."
+        ],
+        "no_start_comma": [
+          "Hvis det regner i morgen, bliver vi hjemme."
+        ]
+      },
+      "note": "Når en ledsætning med \"hvis\" står foran hovedsætningen, er kommaet efter ledsætningen altid obligatorisk, uanset kommapraksis."
+    },
+    {
+      "id": "komma-fremskudt-hvis-02",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Hvis du skynder dig når vi toget",
+      "accepted": {
+        "start_comma": [
+          "Hvis du skynder dig, når vi toget."
+        ],
+        "no_start_comma": [
+          "Hvis du skynder dig, når vi toget."
+        ]
+      },
+      "note": "Når en ledsætning med \"hvis\" står foran hovedsætningen, er kommaet efter ledsætningen altid obligatorisk, uanset kommapraksis."
+    },
+    {
+      "id": "komma-fremskudt-hvis-03",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Hvis hun ringer så sig at jeg er optaget",
+      "accepted": {
+        "start_comma": [
+          "Hvis hun ringer, så sig at jeg er optaget."
+        ],
+        "no_start_comma": [
+          "Hvis hun ringer, så sig at jeg er optaget."
+        ]
+      },
+      "note": "Når en ledsætning med \"hvis\" står foran hovedsætningen, er kommaet efter ledsætningen altid obligatorisk, uanset kommapraksis."
+    },
+    {
+      "id": "komma-fremskudt-når-01",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Når solen skinner tager vi til stranden",
+      "accepted": {
+        "start_comma": [
+          "Når solen skinner, tager vi til stranden."
+        ],
+        "no_start_comma": [
+          "Når solen skinner, tager vi til stranden."
+        ]
+      },
+      "note": "Når en ledsætning med \"når\" står foran hovedsætningen, er kommaet efter ledsætningen altid obligatorisk, uanset kommapraksis."
+    },
+    {
+      "id": "komma-fremskudt-når-02",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Når han er færdig med arbejdet ringer han til mig",
+      "accepted": {
+        "start_comma": [
+          "Når han er færdig med arbejdet, ringer han til mig."
+        ],
+        "no_start_comma": [
+          "Når han er færdig med arbejdet, ringer han til mig."
+        ]
+      },
+      "note": "Når en ledsætning med \"når\" står foran hovedsætningen, er kommaet efter ledsætningen altid obligatorisk, uanset kommapraksis."
+    },
+    {
+      "id": "komma-fremskudt-når-03",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Når børnene sover kan vi tale sammen",
+      "accepted": {
+        "start_comma": [
+          "Når børnene sover, kan vi tale sammen."
+        ],
+        "no_start_comma": [
+          "Når børnene sover, kan vi tale sammen."
+        ]
+      },
+      "note": "Når en ledsætning med \"når\" står foran hovedsætningen, er kommaet efter ledsætningen altid obligatorisk, uanset kommapraksis."
+    },
+    {
+      "id": "komma-fremskudt-selvom-01",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Selvom det var koldt gik vi en tur",
+      "accepted": {
+        "start_comma": [
+          "Selvom det var koldt, gik vi en tur."
+        ],
+        "no_start_comma": [
+          "Selvom det var koldt, gik vi en tur."
+        ]
+      },
+      "note": "Når en ledsætning med \"selvom\" står foran hovedsætningen, er kommaet efter ledsætningen altid obligatorisk, uanset kommapraksis."
+    },
+    {
+      "id": "komma-fremskudt-selvom-02",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Selvom hun var træt blev hun færdig med opgaven",
+      "accepted": {
+        "start_comma": [
+          "Selvom hun var træt, blev hun færdig med opgaven."
+        ],
+        "no_start_comma": [
+          "Selvom hun var træt, blev hun færdig med opgaven."
+        ]
+      },
+      "note": "Når en ledsætning med \"selvom\" står foran hovedsætningen, er kommaet efter ledsætningen altid obligatorisk, uanset kommapraksis."
+    },
+    {
+      "id": "komma-fremskudt-selvom-03",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Selvom vi havde ventet længe gav vi ikke op",
+      "accepted": {
+        "start_comma": [
+          "Selvom vi havde ventet længe, gav vi ikke op."
+        ],
+        "no_start_comma": [
+          "Selvom vi havde ventet længe, gav vi ikke op."
+        ]
+      },
+      "note": "Når en ledsætning med \"selvom\" står foran hovedsætningen, er kommaet efter ledsætningen altid obligatorisk, uanset kommapraksis."
+    },
+    {
+      "id": "komma-fremskudt-mens-01",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Mens hun læste lektier lavede han mad",
+      "accepted": {
+        "start_comma": [
+          "Mens hun læste lektier, lavede han mad."
+        ],
+        "no_start_comma": [
+          "Mens hun læste lektier, lavede han mad."
+        ]
+      },
+      "note": "Når en ledsætning med \"mens\" står foran hovedsætningen, er kommaet efter ledsætningen altid obligatorisk, uanset kommapraksis."
+    },
+    {
+      "id": "komma-fremskudt-mens-02",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Mens toget holdt stille steg mange passagerer af",
+      "accepted": {
+        "start_comma": [
+          "Mens toget holdt stille, steg mange passagerer af."
+        ],
+        "no_start_comma": [
+          "Mens toget holdt stille, steg mange passagerer af."
+        ]
+      },
+      "note": "Når en ledsætning med \"mens\" står foran hovedsætningen, er kommaet efter ledsætningen altid obligatorisk, uanset kommapraksis."
+    },
+    {
+      "id": "komma-fremskudt-mens-03",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Mens vi ventede på bussen snakkede vi om weekenden",
+      "accepted": {
+        "start_comma": [
+          "Mens vi ventede på bussen, snakkede vi om weekenden."
+        ],
+        "no_start_comma": [
+          "Mens vi ventede på bussen, snakkede vi om weekenden."
+        ]
+      },
+      "note": "Når en ledsætning med \"mens\" står foran hovedsætningen, er kommaet efter ledsætningen altid obligatorisk, uanset kommapraksis."
+    },
+    {
+      "id": "komma-fremskudt-da-01",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Da jeg kom hjem var alle gået i seng",
+      "accepted": {
+        "start_comma": [
+          "Da jeg kom hjem, var alle gået i seng."
+        ],
+        "no_start_comma": [
+          "Da jeg kom hjem, var alle gået i seng."
+        ]
+      },
+      "note": "Når en ledsætning med \"da\" står foran hovedsætningen, er kommaet efter ledsætningen altid obligatorisk, uanset kommapraksis."
+    },
+    {
+      "id": "komma-fremskudt-da-02",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Da regnen stoppede gik vi ud igen",
+      "accepted": {
+        "start_comma": [
+          "Da regnen stoppede, gik vi ud igen."
+        ],
+        "no_start_comma": [
+          "Da regnen stoppede, gik vi ud igen."
+        ]
+      },
+      "note": "Når en ledsætning med \"da\" står foran hovedsætningen, er kommaet efter ledsætningen altid obligatorisk, uanset kommapraksis."
+    },
+    {
+      "id": "komma-fremskudt-da-03",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Da hun så ham genkendte hun ham straks",
+      "accepted": {
+        "start_comma": [
+          "Da hun så ham, genkendte hun ham straks."
+        ],
+        "no_start_comma": [
+          "Da hun så ham, genkendte hun ham straks."
+        ]
+      },
+      "note": "Når en ledsætning med \"da\" står foran hovedsætningen, er kommaet efter ledsætningen altid obligatorisk, uanset kommapraksis."
+    },
+    {
+      "id": "komma-fremskudt-før-01",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Før du går skal du huske nøglerne",
+      "accepted": {
+        "start_comma": [
+          "Før du går, skal du huske nøglerne."
+        ],
+        "no_start_comma": [
+          "Før du går, skal du huske nøglerne."
+        ]
+      },
+      "note": "Når en ledsætning med \"før\" står foran hovedsætningen, er kommaet efter ledsætningen altid obligatorisk, uanset kommapraksis."
+    },
+    {
+      "id": "komma-fremskudt-før-02",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Før mødet begyndte læste alle papirerne igennem",
+      "accepted": {
+        "start_comma": [
+          "Før mødet begyndte, læste alle papirerne igennem."
+        ],
+        "no_start_comma": [
+          "Før mødet begyndte, læste alle papirerne igennem."
+        ]
+      },
+      "note": "Når en ledsætning med \"før\" står foran hovedsætningen, er kommaet efter ledsætningen altid obligatorisk, uanset kommapraksis."
+    },
+    {
+      "id": "komma-fremskudt-før-03",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Før hun rejste sagde hun farvel til alle",
+      "accepted": {
+        "start_comma": [
+          "Før hun rejste, sagde hun farvel til alle."
+        ],
+        "no_start_comma": [
+          "Før hun rejste, sagde hun farvel til alle."
+        ]
+      },
+      "note": "Når en ledsætning med \"før\" står foran hovedsætningen, er kommaet efter ledsætningen altid obligatorisk, uanset kommapraksis."
+    },
+    {
+      "id": "komma-fremskudt-efter-at-01",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Efter at vi havde spist gik vi en tur",
+      "accepted": {
+        "start_comma": [
+          "Efter at vi havde spist, gik vi en tur."
+        ],
+        "no_start_comma": [
+          "Efter at vi havde spist, gik vi en tur."
+        ]
+      },
+      "note": "Når en ledsætning med \"efter at\" står foran hovedsætningen, er kommaet efter ledsætningen altid obligatorisk, uanset kommapraksis."
+    },
+    {
+      "id": "komma-fremskudt-efter-at-02",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Efter at hun var blevet færdig ringede hun til sin mor",
+      "accepted": {
+        "start_comma": [
+          "Efter at hun var blevet færdig, ringede hun til sin mor."
+        ],
+        "no_start_comma": [
+          "Efter at hun var blevet færdig, ringede hun til sin mor."
+        ]
+      },
+      "note": "Når en ledsætning med \"efter at\" står foran hovedsætningen, er kommaet efter ledsætningen altid obligatorisk, uanset kommapraksis."
+    },
+    {
+      "id": "komma-fremskudt-efter-at-03",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Efter at regnen var stoppet kom solen frem",
+      "accepted": {
+        "start_comma": [
+          "Efter at regnen var stoppet, kom solen frem."
+        ],
+        "no_start_comma": [
+          "Efter at regnen var stoppet, kom solen frem."
+        ]
+      },
+      "note": "Når en ledsætning med \"efter at\" står foran hovedsætningen, er kommaet efter ledsætningen altid obligatorisk, uanset kommapraksis."
+    },
+    {
+      "id": "komma-fremskudt-eftersom-01",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Eftersom det var sent tog vi en taxa hjem",
+      "accepted": {
+        "start_comma": [
+          "Eftersom det var sent, tog vi en taxa hjem."
+        ],
+        "no_start_comma": [
+          "Eftersom det var sent, tog vi en taxa hjem."
+        ]
+      },
+      "note": "Når en ledsætning med \"eftersom\" står foran hovedsætningen, er kommaet efter ledsætningen altid obligatorisk, uanset kommapraksis."
+    },
+    {
+      "id": "komma-fremskudt-eftersom-02",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Eftersom butikken var lukket måtte vi vente til i morgen",
+      "accepted": {
+        "start_comma": [
+          "Eftersom butikken var lukket, måtte vi vente til i morgen."
+        ],
+        "no_start_comma": [
+          "Eftersom butikken var lukket, måtte vi vente til i morgen."
+        ]
+      },
+      "note": "Når en ledsætning med \"eftersom\" står foran hovedsætningen, er kommaet efter ledsætningen altid obligatorisk, uanset kommapraksis."
+    },
+    {
+      "id": "komma-fremskudt-eftersom-03",
+      "level": "B1",
+      "mode": "comma",
+      "text_without_commas": "Eftersom han ikke havde penge lånte han nogle af sin bror",
+      "accepted": {
+        "start_comma": [
+          "Eftersom han ikke havde penge, lånte han nogle af sin bror."
+        ],
+        "no_start_comma": [
+          "Eftersom han ikke havde penge, lånte han nogle af sin bror."
+        ]
+      },
+      "note": "Når en ledsætning med \"eftersom\" står foran hovedsætningen, er kommaet efter ledsætningen altid obligatorisk, uanset kommapraksis."
     }
   ];
 

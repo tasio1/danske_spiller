@@ -19,13 +19,15 @@ function tpl(kind, wrong, fix) {
     case 'pron-subj':
       return 'Pronomenet er en del af sætningens subjekt og skal derfor stå i grundform; derfor rettes "' + wrong + '" til "' + fix + '".';
     case 'punct-quote':
-      return 'Når en direkte tale efterfølges af en omtaleled som "sagde hun", skal der stå komma før det afsluttende anførselstegn, lige før ordet ' + wrong.replace(/"/g, '') + '.';
+      return 'Når en direkte tale efterfølges af en omtaleled som "sagde hun", skal der stå komma før det afsluttende anførselstegn; derfor rettes "' + wrong + '" til "' + fix + '".';
     case 'punct-list':
       return 'I en simpel opremsning med "og" sætter man ikke komma foran "og"; kommaet fjernes derfor.';
     case 'inf-add':
       return 'Efter dette udtryk kræves infinitivmærket "at" foran det følgende udsagnsord; derfor rettes "' + wrong + '" til "' + fix + '".';
     case 'inf-remove':
       return 'Efter et modalverbum (kan/skal/vil/må/bør) bruges bar infinitiv uden "at"; derfor rettes "' + wrong + '" til "' + fix + '".';
+    case 'inf-remove-lade':
+      return '"Lade" styrer en bar infinitiv (objekt + infinitiv uden "at"); derfor rettes "' + wrong + '" til "' + fix + '".';
     case 'tense-nutid':
       return 'Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes "' + wrong + '" til "' + fix + '".';
     case 'tense-foernutid':
@@ -329,7 +331,7 @@ entries.push(
   ['fe-inf-21', 'B1', 'Hun begyndte male billeder i sin fritid.', 'begyndte male', 'begyndte at male', 'inf-add'],
   ['fe-inf-22', 'B2', 'Vi har tid til se museet i morgen.', 'tid til se', 'tid til at se', 'inf-add'],
   ['fe-inf-23', 'B1', 'Vi tør at prøve den nye ret.', 'tør at prøve', 'tør prøve', 'inf-remove'],
-  ['fe-inf-24', 'B1', 'Hun lod mig at låne sin cykel.', 'lod mig at låne', 'lod mig låne', 'inf-remove'],
+  ['fe-inf-24', 'B1', 'Hun lod mig at låne sin cykel.', 'lod mig at låne', 'lod mig låne', 'inf-remove-lade'],
   ['fe-inf-25', 'B1', 'Jeg skal at hente børnene klokken tre.', 'skal at hente', 'skal hente', 'inf-remove'],
   ['fe-inf-26', 'B1', 'De vil at flytte til udlandet næste år.', 'vil at flytte', 'vil flytte', 'inf-remove'],
   ['fe-inf-27', 'B1', 'Han må at gå nu, ellers kommer han for sent.', 'må at gå', 'må gå', 'inf-remove'],
@@ -403,7 +405,7 @@ entries.push(
   { id: 'fe-pron-18', level: 'B1', original: 'Vi ventede på hun i mere end en time.', wrong: 'på hun', fix: ['på hende'], note: tpl('pron-obj', 'på hun', 'på hende') },
   { id: 'fe-pron-19', level: 'B1', original: 'Hun lagde mærke til han med det samme.', wrong: 'til han', fix: ['til ham'], note: tpl('pron-obj', 'til han', 'til ham') },
   { id: 'fe-pron-20', level: 'B2', original: 'Dem skal rejse til Spanien i næste uge.', wrong: 'Dem skal', fix: ['De skal'], note: tpl('pron-subj', 'Dem skal', 'De skal') },
-  { id: 'fe-pron-21', level: 'B1', original: 'Hun og jeg mødte dem og han i parken.', wrong: 'og han.', fix: ['og ham.'], note: tpl('pron-obj', 'og han', 'og ham') },
+  { id: 'fe-pron-21', level: 'B1', original: 'Hun og jeg mødte dem og han i parken.', wrong: 'og han', fix: ['og ham'], note: tpl('pron-obj', 'og han', 'og ham') },
   { id: 'fe-pron-22', level: 'B1', original: 'De gav gaven til dig og de.', wrong: 'og de.', fix: ['og dem.'], note: tpl('pron-obj', 'og de', 'og dem') },
   { id: 'fe-pron-23', level: 'B2', original: 'Mig og han skal på ferie sammen i sommer.', wrong: 'Mig og han', fix: ['Jeg og han'], note: tpl('pron-subj', 'Mig og han', 'Jeg og han') },
   { id: 'fe-pron-24', level: 'B2', original: 'Ham og jeg var de eneste, der kom til tiden.', wrong: 'Ham og jeg', fix: ['Han og jeg'], note: tpl('pron-subj', 'Ham og jeg', 'Han og jeg') },

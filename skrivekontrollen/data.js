@@ -1966,6 +1966,3444 @@
     ],
     "corrected": "\"Vent lidt,\" bad hun stille.",
     "note": "Når en direkte tale efterfølges af en omtaleled som \"sagde hun\", skal der stå komma før det afsluttende anførselstegn; derfor rettes \"lidt\"\" til \"lidt,\"\"."
+  },
+  {
+    "id": "fe-dobbelt-15",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Den spændende bogen ligger på bordet.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "bogen",
+        "accepted_replacements": [
+          "bog"
+        ]
+      }
+    ],
+    "corrected": "Den spændende bog ligger på bordet.",
+    "note": "Når der står et foranstillet \"den/det/de\" plus adjektiv, skal navneordet stå i ubestemt form; derfor rettes \"bogen\" til \"bog\"."
+  },
+  {
+    "id": "fe-dobbelt-16",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Den gamle stolen stod i hjørnet.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "stolen",
+        "accepted_replacements": [
+          "stol"
+        ]
+      }
+    ],
+    "corrected": "Den gamle stol stod i hjørnet.",
+    "note": "Når der står et foranstillet \"den/det/de\" plus adjektiv, skal navneordet stå i ubestemt form; derfor rettes \"stolen\" til \"stol\"."
+  },
+  {
+    "id": "fe-dobbelt-17",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Den nye computeren virker ikke.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "computeren",
+        "accepted_replacements": [
+          "computer"
+        ]
+      }
+    ],
+    "corrected": "Den nye computer virker ikke.",
+    "note": "Når der står et foranstillet \"den/det/de\" plus adjektiv, skal navneordet stå i ubestemt form; derfor rettes \"computeren\" til \"computer\"."
+  },
+  {
+    "id": "fe-dobbelt-18",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Den dyre telefonen gik i stykker.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "telefonen",
+        "accepted_replacements": [
+          "telefon"
+        ]
+      }
+    ],
+    "corrected": "Den dyre telefon gik i stykker.",
+    "note": "Når der står et foranstillet \"den/det/de\" plus adjektiv, skal navneordet stå i ubestemt form; derfor rettes \"telefonen\" til \"telefon\"."
+  },
+  {
+    "id": "fe-dobbelt-19",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Den populære restauranten var fuld i aftes.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "restauranten",
+        "accepted_replacements": [
+          "restaurant"
+        ]
+      }
+    ],
+    "corrected": "Den populære restaurant var fuld i aftes.",
+    "note": "Når der står et foranstillet \"den/det/de\" plus adjektiv, skal navneordet stå i ubestemt form; derfor rettes \"restauranten\" til \"restaurant\"."
+  },
+  {
+    "id": "fe-dobbelt-20",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Den lange vejen fører til byen.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "vejen",
+        "accepted_replacements": [
+          "vej"
+        ]
+      }
+    ],
+    "corrected": "Den lange vej fører til byen.",
+    "note": "Når der står et foranstillet \"den/det/de\" plus adjektiv, skal navneordet stå i ubestemt form; derfor rettes \"vejen\" til \"vej\"."
+  },
+  {
+    "id": "fe-dobbelt-21",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Den store parken ligger midt i byen.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "parken",
+        "accepted_replacements": [
+          "park"
+        ]
+      }
+    ],
+    "corrected": "Den store park ligger midt i byen.",
+    "note": "Når der står et foranstillet \"den/det/de\" plus adjektiv, skal navneordet stå i ubestemt form; derfor rettes \"parken\" til \"park\"."
+  },
+  {
+    "id": "fe-dobbelt-22",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Den dybe søen fryser til om vinteren.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "søen",
+        "accepted_replacements": [
+          "sø"
+        ]
+      }
+    ],
+    "corrected": "Den dybe sø fryser til om vinteren.",
+    "note": "Når der står et foranstillet \"den/det/de\" plus adjektiv, skal navneordet stå i ubestemt form; derfor rettes \"søen\" til \"sø\"."
+  },
+  {
+    "id": "fe-dobbelt-23",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Den tætte skoven strækker sig langt mod nord.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "skoven",
+        "accepted_replacements": [
+          "skov"
+        ]
+      }
+    ],
+    "corrected": "Den tætte skov strækker sig langt mod nord.",
+    "note": "Når der står et foranstillet \"den/det/de\" plus adjektiv, skal navneordet stå i ubestemt form; derfor rettes \"skoven\" til \"skov\"."
+  },
+  {
+    "id": "fe-dobbelt-24",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Den lille lejligheden ligger på tredje sal.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "lejligheden",
+        "accepted_replacements": [
+          "lejlighed"
+        ]
+      }
+    ],
+    "corrected": "Den lille lejlighed ligger på tredje sal.",
+    "note": "Når der står et foranstillet \"den/det/de\" plus adjektiv, skal navneordet stå i ubestemt form; derfor rettes \"lejligheden\" til \"lejlighed\"."
+  },
+  {
+    "id": "fe-dobbelt-25",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Den hyggelige caféen serverer god kaffe.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "caféen",
+        "accepted_replacements": [
+          "café"
+        ]
+      }
+    ],
+    "corrected": "Den hyggelige café serverer god kaffe.",
+    "note": "Når der står et foranstillet \"den/det/de\" plus adjektiv, skal navneordet stå i ubestemt form; derfor rettes \"caféen\" til \"café\"."
+  },
+  {
+    "id": "fe-dobbelt-26",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Den gamle kirken ligger midt i landsbyen.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "kirken",
+        "accepted_replacements": [
+          "kirke"
+        ]
+      }
+    ],
+    "corrected": "Den gamle kirke ligger midt i landsbyen.",
+    "note": "Når der står et foranstillet \"den/det/de\" plus adjektiv, skal navneordet stå i ubestemt form; derfor rettes \"kirken\" til \"kirke\"."
+  },
+  {
+    "id": "fe-dobbelt-27",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Den smalle broen går over floden.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "broen",
+        "accepted_replacements": [
+          "bro"
+        ]
+      }
+    ],
+    "corrected": "Den smalle bro går over floden.",
+    "note": "Når der står et foranstillet \"den/det/de\" plus adjektiv, skal navneordet stå i ubestemt form; derfor rettes \"broen\" til \"bro\"."
+  },
+  {
+    "id": "fe-dobbelt-28",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Den travle gaden er fuld af butikker.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "gaden",
+        "accepted_replacements": [
+          "gade"
+        ]
+      }
+    ],
+    "corrected": "Den travle gade er fuld af butikker.",
+    "note": "Når der står et foranstillet \"den/det/de\" plus adjektiv, skal navneordet stå i ubestemt form; derfor rettes \"gaden\" til \"gade\"."
+  },
+  {
+    "id": "fe-dobbelt-29",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Den lille butikken sælger kun økologiske varer.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "butikken",
+        "accepted_replacements": [
+          "butik"
+        ]
+      }
+    ],
+    "corrected": "Den lille butik sælger kun økologiske varer.",
+    "note": "Når der står et foranstillet \"den/det/de\" plus adjektiv, skal navneordet stå i ubestemt form; derfor rettes \"butikken\" til \"butik\"."
+  },
+  {
+    "id": "fe-dobbelt-30",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "De glade børnene legede i gården.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "børnene",
+        "accepted_replacements": [
+          "børn"
+        ]
+      }
+    ],
+    "corrected": "De glade børn legede i gården.",
+    "note": "Når der står et foranstillet \"den/det/de\" plus adjektiv, skal navneordet stå i ubestemt form; derfor rettes \"børnene\" til \"børn\"."
+  },
+  {
+    "id": "fe-dobbelt-31",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Den kolde vinteren varede længe i år.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "vinteren",
+        "accepted_replacements": [
+          "vinter"
+        ]
+      }
+    ],
+    "corrected": "Den kolde vinter varede længe i år.",
+    "note": "Når der står et foranstillet \"den/det/de\" plus adjektiv, skal navneordet stå i ubestemt form; derfor rettes \"vinteren\" til \"vinter\"."
+  },
+  {
+    "id": "fe-dobbelt-32",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Den varme sommeren gjorde alle glade.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "sommeren",
+        "accepted_replacements": [
+          "sommer"
+        ]
+      }
+    ],
+    "corrected": "Den varme sommer gjorde alle glade.",
+    "note": "Når der står et foranstillet \"den/det/de\" plus adjektiv, skal navneordet stå i ubestemt form; derfor rettes \"sommeren\" til \"sommer\"."
+  },
+  {
+    "id": "fe-dobbelt-33",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Den lange turen tog hele dagen.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "turen",
+        "accepted_replacements": [
+          "tur"
+        ]
+      }
+    ],
+    "corrected": "Den lange tur tog hele dagen.",
+    "note": "Når der står et foranstillet \"den/det/de\" plus adjektiv, skal navneordet stå i ubestemt form; derfor rettes \"turen\" til \"tur\"."
+  },
+  {
+    "id": "fe-dobbelt-34",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Det store rummet var fyldt med bøger.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "rummet",
+        "accepted_replacements": [
+          "rum"
+        ]
+      }
+    ],
+    "corrected": "Det store rum var fyldt med bøger.",
+    "note": "Når der står et foranstillet \"den/det/de\" plus adjektiv, skal navneordet stå i ubestemt form; derfor rettes \"rummet\" til \"rum\"."
+  },
+  {
+    "id": "fe-dobbelt-35",
+    "level": "C1",
+    "mode": "find_error",
+    "original": "Den dybe tristheden varede i flere uger.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "tristheden",
+        "accepted_replacements": [
+          "tristhed"
+        ]
+      }
+    ],
+    "corrected": "Den dybe tristhed varede i flere uger.",
+    "note": "Når der står et foranstillet \"den/det/de\" plus adjektiv, skal navneordet stå i ubestemt form; derfor rettes \"tristheden\" til \"tristhed\"."
+  },
+  {
+    "id": "fe-dobbelt-36",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "De høje bjergene rejste sig i horisonten.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "bjergene",
+        "accepted_replacements": [
+          "bjerge"
+        ]
+      }
+    ],
+    "corrected": "De høje bjerge rejste sig i horisonten.",
+    "note": "Når der står et foranstillet \"den/det/de\" plus adjektiv, skal navneordet stå i ubestemt form; derfor rettes \"bjergene\" til \"bjerge\"."
+  },
+  {
+    "id": "fe-adj-15",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Hendes hus er stor.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 3,
+        "original": "stor.",
+        "accepted_replacements": [
+          "stort."
+        ]
+      }
+    ],
+    "corrected": "Hendes hus er stort.",
+    "note": "\"Hus\" er et intetkønsord, og adjektivet står prædikativt, så det skal have endelsen -t."
+  },
+  {
+    "id": "fe-adj-16",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Denne sol er varmt i dag.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 3,
+        "original": "varmt",
+        "accepted_replacements": [
+          "varm"
+        ]
+      }
+    ],
+    "corrected": "Denne sol er varm i dag.",
+    "note": "\"Sol\" er et fælleskønsord (en-ord), så det prædikative adjektiv skal stå uden -t."
+  },
+  {
+    "id": "fe-adj-17",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Vores nye lejlighed er lys og rummelig, men lidt dyrt.",
+    "error_spans": [
+      {
+        "start_token": 9,
+        "end_token": 9,
+        "original": "dyrt.",
+        "accepted_replacements": [
+          "dyr."
+        ]
+      }
+    ],
+    "corrected": "Vores nye lejlighed er lys og rummelig, men lidt dyr.",
+    "note": "\"Lejlighed\" er et fælleskønsord, så det sidste prædikative adjektiv skal stå uden -t."
+  },
+  {
+    "id": "fe-adj-18",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Mødet var langt og kedelig.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 4,
+        "original": "kedelig.",
+        "accepted_replacements": [
+          "kedeligt."
+        ]
+      }
+    ],
+    "corrected": "Mødet var langt og kedeligt.",
+    "note": "\"Møde\" er et intetkønsord, så det prædikative adjektiv skal have endelsen -t."
+  },
+  {
+    "id": "fe-adj-19",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Bordene i køkkenet er gammel.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 4,
+        "original": "gammel.",
+        "accepted_replacements": [
+          "gamle."
+        ]
+      }
+    ],
+    "corrected": "Bordene i køkkenet er gamle.",
+    "note": "Adjektivet står prædikativt til flertalssubjektet \"bordene\" og skal derfor have endelsen -e."
+  },
+  {
+    "id": "fe-adj-20",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Pigerne var meget glad for gaven.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 3,
+        "original": "glad",
+        "accepted_replacements": [
+          "glade"
+        ]
+      }
+    ],
+    "corrected": "Pigerne var meget glade for gaven.",
+    "note": "Adjektivet står prædikativt til flertalssubjektet \"pigerne\" og skal derfor have endelsen -e."
+  },
+  {
+    "id": "fe-adj-21",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi har et dejlig hus ved stranden.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 3,
+        "original": "dejlig",
+        "accepted_replacements": [
+          "dejligt"
+        ]
+      }
+    ],
+    "corrected": "Vi har et dejligt hus ved stranden.",
+    "note": "\"Hus\" er et intetkønsord, så adjektivet foran det i ubestemt ental skal have endelsen -t."
+  },
+  {
+    "id": "fe-adj-22",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "De boede i et gammel hus på landet.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 4,
+        "original": "gammel",
+        "accepted_replacements": [
+          "gammelt"
+        ]
+      }
+    ],
+    "corrected": "De boede i et gammelt hus på landet.",
+    "note": "\"Hus\" er et intetkønsord, så adjektivet i ubestemt ental skal have endelsen -t."
+  },
+  {
+    "id": "fe-adj-23",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Hun fortalte en spændende men langt historie.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 5,
+        "original": "langt",
+        "accepted_replacements": [
+          "lang"
+        ]
+      }
+    ],
+    "corrected": "Hun fortalte en spændende men lang historie.",
+    "note": "\"Historie\" er et fælleskønsord, så adjektivet foran det skal stå uden -t."
+  },
+  {
+    "id": "fe-adj-24",
+    "level": "C1",
+    "mode": "find_error",
+    "original": "Det var et kort men intens møde.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 5,
+        "original": "intens",
+        "accepted_replacements": [
+          "intenst"
+        ]
+      }
+    ],
+    "corrected": "Det var et kort men intenst møde.",
+    "note": "\"Møde\" er et intetkønsord, så det andet adjektiv skal også have endelsen -t."
+  },
+  {
+    "id": "fe-adj-25",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Han har to god venner i København.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 3,
+        "original": "god",
+        "accepted_replacements": [
+          "gode"
+        ]
+      }
+    ],
+    "corrected": "Han har to gode venner i København.",
+    "note": "Adjektivet foran et flertalsnavneord (\"venner\") skal have endelsen -e."
+  },
+  {
+    "id": "fe-adj-26",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Der stod tre lille huse i rækken.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 3,
+        "original": "lille",
+        "accepted_replacements": [
+          "små"
+        ]
+      }
+    ],
+    "corrected": "Der stod tre små huse i rækken.",
+    "note": "\"Lille\" har en uregelmæssig flertalsform: i flertal hedder det \"små\", ikke \"lille\"."
+  },
+  {
+    "id": "fe-adj-27",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Hun har mange dygtig kolleger.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 3,
+        "original": "dygtig",
+        "accepted_replacements": [
+          "dygtige"
+        ]
+      }
+    ],
+    "corrected": "Hun har mange dygtige kolleger.",
+    "note": "Adjektivet foran et flertalsnavneord skal have endelsen -e."
+  },
+  {
+    "id": "fe-adj-28",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Det nye tog er meget hurtigt og komfortabel.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "komfortabel.",
+        "accepted_replacements": [
+          "komfortabelt."
+        ]
+      }
+    ],
+    "corrected": "Det nye tog er meget hurtigt og komfortabelt.",
+    "note": "\"Tog\" er et intetkønsord, så det andet prædikative adjektiv skal også have endelsen -t."
+  },
+  {
+    "id": "fe-adj-29",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Æblet smagte friskt og sød.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 4,
+        "original": "sød.",
+        "accepted_replacements": [
+          "sødt."
+        ]
+      }
+    ],
+    "corrected": "Æblet smagte friskt og sødt.",
+    "note": "\"Æble\" er et intetkønsord, så det andet prædikative adjektiv skal også have endelsen -t."
+  },
+  {
+    "id": "fe-adj-30",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Byens gamle bygninger er smuk om aftenen.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 4,
+        "original": "smuk",
+        "accepted_replacements": [
+          "smukke"
+        ]
+      }
+    ],
+    "corrected": "Byens gamle bygninger er smukke om aftenen.",
+    "note": "Adjektivet står prædikativt til flertalssubjektet \"bygninger\" og skal derfor have endelsen -e."
+  },
+  {
+    "id": "fe-adj-31",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Deres nye bil er rød og meget hurtigt.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "hurtigt.",
+        "accepted_replacements": [
+          "hurtig."
+        ]
+      }
+    ],
+    "corrected": "Deres nye bil er rød og meget hurtig.",
+    "note": "\"Bil\" er et fælleskønsord, så det prædikative adjektiv skal stå uden -t."
+  },
+  {
+    "id": "fe-adj-32",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vinduet i stuen er stor, men lyst.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 4,
+        "original": "stor,",
+        "accepted_replacements": [
+          "stort,"
+        ]
+      }
+    ],
+    "corrected": "Vinduet i stuen er stort, men lyst.",
+    "note": "\"Vindue\" er et intetkønsord, så det prædikative adjektiv skal have endelsen -t."
+  },
+  {
+    "id": "fe-adj-33",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Jakken var varmt, men lidt tung.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "varmt,",
+        "accepted_replacements": [
+          "varm,"
+        ]
+      }
+    ],
+    "corrected": "Jakken var varm, men lidt tung.",
+    "note": "\"Jakke\" er et fælleskønsord, så det prædikative adjektiv skal stå uden -t."
+  },
+  {
+    "id": "fe-adj-34",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Brevet var kort, men meget personlig.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 5,
+        "original": "personlig.",
+        "accepted_replacements": [
+          "personligt."
+        ]
+      }
+    ],
+    "corrected": "Brevet var kort, men meget personligt.",
+    "note": "\"Brev\" er et intetkønsord, så det prædikative adjektiv skal have endelsen -t."
+  },
+  {
+    "id": "fe-adj-35",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Hendes forældre er gammel, men stadig aktive.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 3,
+        "original": "gammel,",
+        "accepted_replacements": [
+          "gamle,"
+        ]
+      }
+    ],
+    "corrected": "Hendes forældre er gamle, men stadig aktive.",
+    "note": "Adjektivet står prædikativt til flertalssubjektet \"forældre\" og skal derfor have endelsen -e."
+  },
+  {
+    "id": "fe-adj-36",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Møblerne i stuen er ny og meget flotte.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 4,
+        "original": "ny",
+        "accepted_replacements": [
+          "nye"
+        ]
+      }
+    ],
+    "corrected": "Møblerne i stuen er nye og meget flotte.",
+    "note": "Adjektivet står prædikativt til flertalssubjektet \"møblerne\" og skal derfor have endelsen -e."
+  },
+  {
+    "id": "fe-tense-16",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi kørte til stranden, og bagefter bader vi i havet.",
+    "error_spans": [
+      {
+        "start_token": 6,
+        "end_token": 6,
+        "original": "bader",
+        "accepted_replacements": [
+          "badede"
+        ]
+      }
+    ],
+    "corrected": "Vi kørte til stranden, og bagefter badede vi i havet.",
+    "note": "Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes \"bader\" til \"badede\"."
+  },
+  {
+    "id": "fe-tense-17",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Hun lavede middag, mens børnene leger i haven.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 5,
+        "original": "leger",
+        "accepted_replacements": [
+          "legede"
+        ]
+      }
+    ],
+    "corrected": "Hun lavede middag, mens børnene legede i haven.",
+    "note": "Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes \"leger\" til \"legede\"."
+  },
+  {
+    "id": "fe-tense-18",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Jeg læste bogen færdig og lægger den tilbage på hylden.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 5,
+        "original": "lægger",
+        "accepted_replacements": [
+          "lagde"
+        ]
+      }
+    ],
+    "corrected": "Jeg læste bogen færdig og lagde den tilbage på hylden.",
+    "note": "Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes \"lægger\" til \"lagde\"."
+  },
+  {
+    "id": "fe-tense-19",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "De cyklede gennem skoven og ser mange dyr undervejs.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 5,
+        "original": "ser",
+        "accepted_replacements": [
+          "så"
+        ]
+      }
+    ],
+    "corrected": "De cyklede gennem skoven og så mange dyr undervejs.",
+    "note": "Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes \"ser\" til \"så\"."
+  },
+  {
+    "id": "fe-tense-20",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Han skrev brevet og sender det samme dag.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 4,
+        "original": "sender",
+        "accepted_replacements": [
+          "sendte"
+        ]
+      }
+    ],
+    "corrected": "Han skrev brevet og sendte det samme dag.",
+    "note": "Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes \"sender\" til \"sendte\"."
+  },
+  {
+    "id": "fe-tense-21",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi pakkede taskerne og tager af sted tidligt om morgenen.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 4,
+        "original": "tager",
+        "accepted_replacements": [
+          "tog"
+        ]
+      }
+    ],
+    "corrected": "Vi pakkede taskerne og tog af sted tidligt om morgenen.",
+    "note": "Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes \"tager\" til \"tog\"."
+  },
+  {
+    "id": "fe-tense-22",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Hun ringede til mig og fortæller om turen.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 5,
+        "original": "fortæller",
+        "accepted_replacements": [
+          "fortalte"
+        ]
+      }
+    ],
+    "corrected": "Hun ringede til mig og fortalte om turen.",
+    "note": "Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes \"fortæller\" til \"fortalte\"."
+  },
+  {
+    "id": "fe-tense-23",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Drengene spillede fodbold, til det bliver mørkt.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 5,
+        "original": "bliver",
+        "accepted_replacements": [
+          "blev"
+        ]
+      }
+    ],
+    "corrected": "Drengene spillede fodbold, til det blev mørkt.",
+    "note": "Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes \"bliver\" til \"blev\"."
+  },
+  {
+    "id": "fe-tense-24",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Jeg vågnede sent og skynder mig på arbejde.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 4,
+        "original": "skynder",
+        "accepted_replacements": [
+          "skyndte"
+        ]
+      }
+    ],
+    "corrected": "Jeg vågnede sent og skyndte mig på arbejde.",
+    "note": "Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes \"skynder\" til \"skyndte\"."
+  },
+  {
+    "id": "fe-tense-25",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Hun malede stuen hvid og hænger nye gardiner op.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 5,
+        "original": "hænger",
+        "accepted_replacements": [
+          "hængte"
+        ]
+      }
+    ],
+    "corrected": "Hun malede stuen hvid og hængte nye gardiner op.",
+    "note": "Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes \"hænger\" til \"hængte\"."
+  },
+  {
+    "id": "fe-tense-26",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi gik i biografen og køber popcorn til filmen.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 5,
+        "original": "køber",
+        "accepted_replacements": [
+          "købte"
+        ]
+      }
+    ],
+    "corrected": "Vi gik i biografen og købte popcorn til filmen.",
+    "note": "Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes \"køber\" til \"købte\"."
+  },
+  {
+    "id": "fe-tense-27",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Han reparerede cyklen og cykler videre mod skolen.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 4,
+        "original": "cykler",
+        "accepted_replacements": [
+          "cyklede"
+        ]
+      }
+    ],
+    "corrected": "Han reparerede cyklen og cyklede videre mod skolen.",
+    "note": "Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes \"cykler\" til \"cyklede\"."
+  },
+  {
+    "id": "fe-tense-28",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "De flyttede til Odense og finder hurtigt nye venner.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 5,
+        "original": "finder",
+        "accepted_replacements": [
+          "fandt"
+        ]
+      }
+    ],
+    "corrected": "De flyttede til Odense og fandt hurtigt nye venner.",
+    "note": "Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes \"finder\" til \"fandt\"."
+  },
+  {
+    "id": "fe-tense-29",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Jeg bagte boller, og de dufter skønt i hele huset.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 5,
+        "original": "dufter",
+        "accepted_replacements": [
+          "duftede"
+        ]
+      }
+    ],
+    "corrected": "Jeg bagte boller, og de duftede skønt i hele huset.",
+    "note": "Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes \"dufter\" til \"duftede\"."
+  },
+  {
+    "id": "fe-tense-30",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Hun lånte min bog og læser den på en weekend.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 5,
+        "original": "læser",
+        "accepted_replacements": [
+          "læste"
+        ]
+      }
+    ],
+    "corrected": "Hun lånte min bog og læste den på en weekend.",
+    "note": "Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes \"læser\" til \"læste\"."
+  },
+  {
+    "id": "fe-tense-31",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi mødtes ved stationen og går sammen til koncerten.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 5,
+        "original": "går",
+        "accepted_replacements": [
+          "gik"
+        ]
+      }
+    ],
+    "corrected": "Vi mødtes ved stationen og gik sammen til koncerten.",
+    "note": "Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes \"går\" til \"gik\"."
+  },
+  {
+    "id": "fe-tense-32",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Han tabte sine nøgler og leder efter dem i timevis.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 5,
+        "original": "leder",
+        "accepted_replacements": [
+          "ledte"
+        ]
+      }
+    ],
+    "corrected": "Han tabte sine nøgler og ledte efter dem i timevis.",
+    "note": "Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes \"leder\" til \"ledte\"."
+  },
+  {
+    "id": "fe-tense-33",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "De byggede et sommerhus og maler det grønt om foråret.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 5,
+        "original": "maler",
+        "accepted_replacements": [
+          "malede"
+        ]
+      }
+    ],
+    "corrected": "De byggede et sommerhus og malede det grønt om foråret.",
+    "note": "Sætningen har et bestemt tidspunkt i fortiden, så verbet skal stå i datid; derfor rettes \"maler\" til \"malede\"."
+  },
+  {
+    "id": "fe-tense-34",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Jeg har set den film i sidste måned.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 2,
+        "original": "har set",
+        "accepted_replacements": [
+          "så"
+        ]
+      }
+    ],
+    "corrected": "Jeg så den film i sidste måned.",
+    "note": "Et bestemt, afsluttet tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har set\" til \"så\"."
+  },
+  {
+    "id": "fe-tense-35",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Hun har flyttet til Aarhus for tre år siden.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 2,
+        "original": "har flyttet",
+        "accepted_replacements": [
+          "flyttede"
+        ]
+      }
+    ],
+    "corrected": "Hun flyttede til Aarhus for tre år siden.",
+    "note": "Et bestemt, afsluttet tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har flyttet\" til \"flyttede\"."
+  },
+  {
+    "id": "fe-tense-36",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Vi har spist på den restaurant i lørdags.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 2,
+        "original": "har spist",
+        "accepted_replacements": [
+          "spiste"
+        ]
+      }
+    ],
+    "corrected": "Vi spiste på den restaurant i lørdags.",
+    "note": "Et bestemt, afsluttet tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har spist\" til \"spiste\"."
+  },
+  {
+    "id": "fe-tense-37",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Han har mødt sin kone for ti år siden.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 2,
+        "original": "har mødt",
+        "accepted_replacements": [
+          "mødte"
+        ]
+      }
+    ],
+    "corrected": "Han mødte sin kone for ti år siden.",
+    "note": "Et bestemt, afsluttet tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har mødt\" til \"mødte\"."
+  },
+  {
+    "id": "fe-tense-38",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "De har solgt huset i januar sidste år.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 2,
+        "original": "har solgt",
+        "accepted_replacements": [
+          "solgte"
+        ]
+      }
+    ],
+    "corrected": "De solgte huset i januar sidste år.",
+    "note": "Et bestemt, afsluttet tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har solgt\" til \"solgte\"."
+  },
+  {
+    "id": "fe-tense-39",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Jeg har afleveret opgaven i mandags.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 2,
+        "original": "har afleveret",
+        "accepted_replacements": [
+          "afleverede"
+        ]
+      }
+    ],
+    "corrected": "Jeg afleverede opgaven i mandags.",
+    "note": "Et bestemt, afsluttet tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har afleveret\" til \"afleverede\"."
+  },
+  {
+    "id": "fe-tense-40",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Hun har fundet jobbet for to måneder siden.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 2,
+        "original": "har fundet",
+        "accepted_replacements": [
+          "fandt"
+        ]
+      }
+    ],
+    "corrected": "Hun fandt jobbet for to måneder siden.",
+    "note": "Et bestemt, afsluttet tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har fundet\" til \"fandt\"."
+  },
+  {
+    "id": "fe-wo-17",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Hun spurgte, hvorfor jeg kommer ikke til festen.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 5,
+        "original": "kommer ikke",
+        "accepted_replacements": [
+          "ikke kommer"
+        ]
+      }
+    ],
+    "corrected": "Hun spurgte, hvorfor jeg ikke kommer til festen.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"kommer ikke\" til \"ikke kommer\"."
+  },
+  {
+    "id": "fe-wo-18",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Da hun var ung, rejste hun meget, fordi hendes forældre boede altid i udlandet.",
+    "error_spans": [
+      {
+        "start_token": 10,
+        "end_token": 11,
+        "original": "boede altid",
+        "accepted_replacements": [
+          "altid boede"
+        ]
+      }
+    ],
+    "corrected": "Da hun var ung, rejste hun meget, fordi hendes forældre altid boede i udlandet.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"boede altid\" til \"altid boede\"."
+  },
+  {
+    "id": "fe-wo-19",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi undrede os over, at han spiste ikke morgenmad.",
+    "error_spans": [
+      {
+        "start_token": 6,
+        "end_token": 7,
+        "original": "spiste ikke",
+        "accepted_replacements": [
+          "ikke spiste"
+        ]
+      }
+    ],
+    "corrected": "Vi undrede os over, at han ikke spiste morgenmad.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"spiste ikke\" til \"ikke spiste\"."
+  },
+  {
+    "id": "fe-wo-20",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Hun ved, at jeg arbejder gerne hjemmefra.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 5,
+        "original": "arbejder gerne",
+        "accepted_replacements": [
+          "gerne arbejder"
+        ]
+      }
+    ],
+    "corrected": "Hun ved, at jeg gerne arbejder hjemmefra.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"arbejder gerne\" til \"gerne arbejder\"."
+  },
+  {
+    "id": "fe-wo-21",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Han sagde, at han havde ikke tid til mødet.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 5,
+        "original": "havde ikke",
+        "accepted_replacements": [
+          "ikke havde"
+        ]
+      }
+    ],
+    "corrected": "Han sagde, at han ikke havde tid til mødet.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"havde ikke\" til \"ikke havde\"."
+  },
+  {
+    "id": "fe-wo-22",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Jeg tror, at de har aldrig boet i udlandet.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 5,
+        "original": "har aldrig",
+        "accepted_replacements": [
+          "aldrig har"
+        ]
+      }
+    ],
+    "corrected": "Jeg tror, at de aldrig har boet i udlandet.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"har aldrig\" til \"aldrig har\"."
+  },
+  {
+    "id": "fe-wo-23",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Hun spurgte, om jeg vil gerne hjælpe hende i weekenden.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 5,
+        "original": "vil gerne",
+        "accepted_replacements": [
+          "gerne vil"
+        ]
+      }
+    ],
+    "corrected": "Hun spurgte, om jeg gerne vil hjælpe hende i weekenden.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"vil gerne\" til \"gerne vil\"."
+  },
+  {
+    "id": "fe-wo-24",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi ved godt, at hun kan ikke lide kulde.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 6,
+        "original": "kan ikke",
+        "accepted_replacements": [
+          "ikke kan"
+        ]
+      }
+    ],
+    "corrected": "Vi ved godt, at hun ikke kan lide kulde.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"kan ikke\" til \"ikke kan\"."
+  },
+  {
+    "id": "fe-wo-25",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Fordi bussen kører altid for sent om morgenen, tager jeg cyklen i stedet.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 3,
+        "original": "kører altid",
+        "accepted_replacements": [
+          "altid kører"
+        ]
+      }
+    ],
+    "corrected": "Fordi bussen altid kører for sent om morgenen, tager jeg cyklen i stedet.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"kører altid\" til \"altid kører\"."
+  },
+  {
+    "id": "fe-wo-26",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Jeg er glad for, at du har jo ret i det.",
+    "error_spans": [
+      {
+        "start_token": 6,
+        "end_token": 7,
+        "original": "har jo",
+        "accepted_replacements": [
+          "jo har"
+        ]
+      }
+    ],
+    "corrected": "Jeg er glad for, at du jo har ret i det.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"har jo\" til \"jo har\"."
+  },
+  {
+    "id": "fe-wo-27",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Han undrede sig over, at hunden gøede ikke ad fremmede.",
+    "error_spans": [
+      {
+        "start_token": 6,
+        "end_token": 7,
+        "original": "gøede ikke",
+        "accepted_replacements": [
+          "ikke gøede"
+        ]
+      }
+    ],
+    "corrected": "Han undrede sig over, at hunden ikke gøede ad fremmede.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"gøede ikke\" til \"ikke gøede\"."
+  },
+  {
+    "id": "fe-wo-28",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Hun fortalte, at hendes chef er altid sur om mandagen.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 6,
+        "original": "er altid",
+        "accepted_replacements": [
+          "altid er"
+        ]
+      }
+    ],
+    "corrected": "Hun fortalte, at hendes chef altid er sur om mandagen.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"er altid\" til \"altid er\"."
+  },
+  {
+    "id": "fe-wo-29",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Vi tror, at hun kommer nok for sent.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 5,
+        "original": "kommer nok",
+        "accepted_replacements": [
+          "nok kommer"
+        ]
+      }
+    ],
+    "corrected": "Vi tror, at hun nok kommer for sent.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"kommer nok\" til \"nok kommer\"."
+  },
+  {
+    "id": "fe-wo-30",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Han spurgte, hvorfor jeg ringede ikke i går.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 5,
+        "original": "ringede ikke",
+        "accepted_replacements": [
+          "ikke ringede"
+        ]
+      }
+    ],
+    "corrected": "Han spurgte, hvorfor jeg ikke ringede i går.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"ringede ikke\" til \"ikke ringede\"."
+  },
+  {
+    "id": "fe-wo-31",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Jeg er bange for, at vi når ikke toget.",
+    "error_spans": [
+      {
+        "start_token": 6,
+        "end_token": 7,
+        "original": "når ikke",
+        "accepted_replacements": [
+          "ikke når"
+        ]
+      }
+    ],
+    "corrected": "Jeg er bange for, at vi ikke når toget.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"når ikke\" til \"ikke når\"."
+  },
+  {
+    "id": "fe-wo-32",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Hun sagde, at børnene legede ikke udenfor i regnvejr.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 5,
+        "original": "legede ikke",
+        "accepted_replacements": [
+          "ikke legede"
+        ]
+      }
+    ],
+    "corrected": "Hun sagde, at børnene ikke legede udenfor i regnvejr.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"legede ikke\" til \"ikke legede\"."
+  },
+  {
+    "id": "fe-wo-33",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi opdagede, at nøglen lå ikke, hvor vi havde lagt den.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 5,
+        "original": "lå ikke,",
+        "accepted_replacements": [
+          "ikke lå,"
+        ]
+      }
+    ],
+    "corrected": "Vi opdagede, at nøglen ikke lå, hvor vi havde lagt den.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"lå ikke,\" til \"ikke lå,\"."
+  },
+  {
+    "id": "fe-wo-34",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Han lovede, at han kommer altid til tiden fra nu af.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 5,
+        "original": "kommer altid",
+        "accepted_replacements": [
+          "altid kommer"
+        ]
+      }
+    ],
+    "corrected": "Han lovede, at han altid kommer til tiden fra nu af.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"kommer altid\" til \"altid kommer\"."
+  },
+  {
+    "id": "fe-wo-35",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Jeg er overrasket over, at hun svarede ikke på invitationen.",
+    "error_spans": [
+      {
+        "start_token": 6,
+        "end_token": 7,
+        "original": "svarede ikke",
+        "accepted_replacements": [
+          "ikke svarede"
+        ]
+      }
+    ],
+    "corrected": "Jeg er overrasket over, at hun ikke svarede på invitationen.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"svarede ikke\" til \"ikke svarede\"."
+  },
+  {
+    "id": "fe-wo-36",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Vi tvivler på, at planen virker nok i praksis.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 6,
+        "original": "virker nok",
+        "accepted_replacements": [
+          "nok virker"
+        ]
+      }
+    ],
+    "corrected": "Vi tvivler på, at planen nok virker i praksis.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"virker nok\" til \"nok virker\"."
+  },
+  {
+    "id": "fe-wo-37",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Han forklarede, at maskinen larmer altid om morgenen.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 5,
+        "original": "larmer altid",
+        "accepted_replacements": [
+          "altid larmer"
+        ]
+      }
+    ],
+    "corrected": "Han forklarede, at maskinen altid larmer om morgenen.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"larmer altid\" til \"altid larmer\"."
+  },
+  {
+    "id": "fe-wo-38",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Hun indrømmede, at hun havde ikke læst kontrakten ordentligt.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 5,
+        "original": "havde ikke",
+        "accepted_replacements": [
+          "ikke havde"
+        ]
+      }
+    ],
+    "corrected": "Hun indrømmede, at hun ikke havde læst kontrakten ordentligt.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"havde ikke\" til \"ikke havde\"."
+  },
+  {
+    "id": "fe-wo-39",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi så, at butikken holdt ikke åbent om søndagen.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 5,
+        "original": "holdt ikke",
+        "accepted_replacements": [
+          "ikke holdt"
+        ]
+      }
+    ],
+    "corrected": "Vi så, at butikken ikke holdt åbent om søndagen.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"holdt ikke\" til \"ikke holdt\"."
+  },
+  {
+    "id": "fe-wo-40",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Han bemærkede, at prisen steg jo igen i denne måned.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 5,
+        "original": "steg jo",
+        "accepted_replacements": [
+          "jo steg"
+        ]
+      }
+    ],
+    "corrected": "Han bemærkede, at prisen jo steg igen i denne måned.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"steg jo\" til \"jo steg\"."
+  },
+  {
+    "id": "fe-wo-41",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Jeg tror, at de bor stadig i samme lejlighed.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 5,
+        "original": "bor stadig",
+        "accepted_replacements": [
+          "stadig bor"
+        ]
+      }
+    ],
+    "corrected": "Jeg tror, at de stadig bor i samme lejlighed.",
+    "note": "I en ledsætning skal sætningsadverbialet stå foran det finitte verbum; derfor rettes \"bor stadig\" til \"stadig bor\"."
+  },
+  {
+    "id": "fe-inf-13",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Hun lovede komme til festen.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 2,
+        "original": "lovede komme",
+        "accepted_replacements": [
+          "lovede at komme"
+        ]
+      }
+    ],
+    "corrected": "Hun lovede at komme til festen.",
+    "note": "Efter dette udtryk kræves infinitivmærket \"at\" foran det følgende udsagnsord; derfor rettes \"lovede komme\" til \"lovede at komme\"."
+  },
+  {
+    "id": "fe-inf-14",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi ønskede rejse til Japan en dag.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 2,
+        "original": "ønskede rejse",
+        "accepted_replacements": [
+          "ønskede at rejse"
+        ]
+      }
+    ],
+    "corrected": "Vi ønskede at rejse til Japan en dag.",
+    "note": "Efter dette udtryk kræves infinitivmærket \"at\" foran det følgende udsagnsord; derfor rettes \"ønskede rejse\" til \"ønskede at rejse\"."
+  },
+  {
+    "id": "fe-inf-15",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Han elsker læse gamle romaner.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 2,
+        "original": "elsker læse",
+        "accepted_replacements": [
+          "elsker at læse"
+        ]
+      }
+    ],
+    "corrected": "Han elsker at læse gamle romaner.",
+    "note": "Efter dette udtryk kræves infinitivmærket \"at\" foran det følgende udsagnsord; derfor rettes \"elsker læse\" til \"elsker at læse\"."
+  },
+  {
+    "id": "fe-inf-16",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "De foretrækker bo på landet frem for i byen.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 2,
+        "original": "foretrækker bo",
+        "accepted_replacements": [
+          "foretrækker at bo"
+        ]
+      }
+    ],
+    "corrected": "De foretrækker at bo på landet frem for i byen.",
+    "note": "Efter dette udtryk kræves infinitivmærket \"at\" foran det følgende udsagnsord; derfor rettes \"foretrækker bo\" til \"foretrækker at bo\"."
+  },
+  {
+    "id": "fe-inf-17",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Jeg er bange for glemme mødet i morgen.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 4,
+        "original": "bange for glemme",
+        "accepted_replacements": [
+          "bange for at glemme"
+        ]
+      }
+    ],
+    "corrected": "Jeg er bange for at glemme mødet i morgen.",
+    "note": "Efter dette udtryk kræves infinitivmærket \"at\" foran det følgende udsagnsord; derfor rettes \"bange for glemme\" til \"bange for at glemme\"."
+  },
+  {
+    "id": "fe-inf-18",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Hun besluttede sig for skifte job til næste år.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 4,
+        "original": "for skifte",
+        "accepted_replacements": [
+          "for at skifte"
+        ]
+      }
+    ],
+    "corrected": "Hun besluttede sig for at skifte job til næste år.",
+    "note": "Efter dette udtryk kræves infinitivmærket \"at\" foran det følgende udsagnsord; derfor rettes \"for skifte\" til \"for at skifte\"."
+  },
+  {
+    "id": "fe-inf-19",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi fortsatte med arbejde, selvom det blev sent.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 3,
+        "original": "fortsatte med arbejde,",
+        "accepted_replacements": [
+          "fortsatte med at arbejde,"
+        ]
+      }
+    ],
+    "corrected": "Vi fortsatte med at arbejde, selvom det blev sent.",
+    "note": "Efter dette udtryk kræves infinitivmærket \"at\" foran det følgende udsagnsord; derfor rettes \"fortsatte med arbejde,\" til \"fortsatte med at arbejde,\"."
+  },
+  {
+    "id": "fe-inf-20",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Han lærte spille klaver som barn.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 2,
+        "original": "lærte spille",
+        "accepted_replacements": [
+          "lærte at spille"
+        ]
+      }
+    ],
+    "corrected": "Han lærte at spille klaver som barn.",
+    "note": "Efter dette udtryk kræves infinitivmærket \"at\" foran det følgende udsagnsord; derfor rettes \"lærte spille\" til \"lærte at spille\"."
+  },
+  {
+    "id": "fe-inf-21",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Hun begyndte male billeder i sin fritid.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 2,
+        "original": "begyndte male",
+        "accepted_replacements": [
+          "begyndte at male"
+        ]
+      }
+    ],
+    "corrected": "Hun begyndte at male billeder i sin fritid.",
+    "note": "Efter dette udtryk kræves infinitivmærket \"at\" foran det følgende udsagnsord; derfor rettes \"begyndte male\" til \"begyndte at male\"."
+  },
+  {
+    "id": "fe-inf-22",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Vi har tid til se museet i morgen.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 4,
+        "original": "tid til se",
+        "accepted_replacements": [
+          "tid til at se"
+        ]
+      }
+    ],
+    "corrected": "Vi har tid til at se museet i morgen.",
+    "note": "Efter dette udtryk kræves infinitivmærket \"at\" foran det følgende udsagnsord; derfor rettes \"tid til se\" til \"tid til at se\"."
+  },
+  {
+    "id": "fe-inf-23",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi tør at prøve den nye ret.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 3,
+        "original": "tør at prøve",
+        "accepted_replacements": [
+          "tør prøve"
+        ]
+      }
+    ],
+    "corrected": "Vi tør prøve den nye ret.",
+    "note": "Efter et modalverbum (kan/skal/vil/må/bør) bruges bar infinitiv uden \"at\"; derfor rettes \"tør at prøve\" til \"tør prøve\"."
+  },
+  {
+    "id": "fe-inf-24",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Hun lod mig at låne sin cykel.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 4,
+        "original": "lod mig at låne",
+        "accepted_replacements": [
+          "lod mig låne"
+        ]
+      }
+    ],
+    "corrected": "Hun lod mig låne sin cykel.",
+    "note": "\"Lade\" styrer en bar infinitiv (objekt + infinitiv uden \"at\"); derfor rettes \"lod mig at låne\" til \"lod mig låne\"."
+  },
+  {
+    "id": "fe-inf-25",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Jeg skal at hente børnene klokken tre.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 3,
+        "original": "skal at hente",
+        "accepted_replacements": [
+          "skal hente"
+        ]
+      }
+    ],
+    "corrected": "Jeg skal hente børnene klokken tre.",
+    "note": "Efter et modalverbum (kan/skal/vil/må/bør) bruges bar infinitiv uden \"at\"; derfor rettes \"skal at hente\" til \"skal hente\"."
+  },
+  {
+    "id": "fe-inf-26",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "De vil at flytte til udlandet næste år.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 3,
+        "original": "vil at flytte",
+        "accepted_replacements": [
+          "vil flytte"
+        ]
+      }
+    ],
+    "corrected": "De vil flytte til udlandet næste år.",
+    "note": "Efter et modalverbum (kan/skal/vil/må/bør) bruges bar infinitiv uden \"at\"; derfor rettes \"vil at flytte\" til \"vil flytte\"."
+  },
+  {
+    "id": "fe-inf-27",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Han må at gå nu, ellers kommer han for sent.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 3,
+        "original": "må at gå",
+        "accepted_replacements": [
+          "må gå"
+        ]
+      }
+    ],
+    "corrected": "Han må gå nu, ellers kommer han for sent.",
+    "note": "Efter et modalverbum (kan/skal/vil/må/bør) bruges bar infinitiv uden \"at\"; derfor rettes \"må at gå\" til \"må gå\"."
+  },
+  {
+    "id": "fe-inf-28",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi bør at lytte mere til hinanden.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 3,
+        "original": "bør at lytte",
+        "accepted_replacements": [
+          "bør lytte"
+        ]
+      }
+    ],
+    "corrected": "Vi bør lytte mere til hinanden.",
+    "note": "Efter et modalverbum (kan/skal/vil/må/bør) bruges bar infinitiv uden \"at\"; derfor rettes \"bør at lytte\" til \"bør lytte\"."
+  },
+  {
+    "id": "fe-inf-29",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Kan du at hjælpe mig med kufferten?",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 3,
+        "original": "du at hjælpe",
+        "accepted_replacements": [
+          "du hjælpe"
+        ]
+      }
+    ],
+    "corrected": "Kan du hjælpe mig med kufferten?",
+    "note": "Efter et modalverbum (kan/skal/vil/må/bør) bruges bar infinitiv uden \"at\"; derfor rettes \"du at hjælpe\" til \"du hjælpe\"."
+  },
+  {
+    "id": "fe-inf-30",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Hun kan at tale tre sprog flydende.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 3,
+        "original": "kan at tale",
+        "accepted_replacements": [
+          "kan tale"
+        ]
+      }
+    ],
+    "corrected": "Hun kan tale tre sprog flydende.",
+    "note": "Efter et modalverbum (kan/skal/vil/må/bør) bruges bar infinitiv uden \"at\"; derfor rettes \"kan at tale\" til \"kan tale\"."
+  },
+  {
+    "id": "fe-inf-31",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi skal at mødes igen på fredag.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 3,
+        "original": "skal at mødes",
+        "accepted_replacements": [
+          "skal mødes"
+        ]
+      }
+    ],
+    "corrected": "Vi skal mødes igen på fredag.",
+    "note": "Efter et modalverbum (kan/skal/vil/må/bør) bruges bar infinitiv uden \"at\"; derfor rettes \"skal at mødes\" til \"skal mødes\"."
+  },
+  {
+    "id": "fe-inf-32",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "De vil at se den nye udstilling i weekenden.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 3,
+        "original": "vil at se",
+        "accepted_replacements": [
+          "vil se"
+        ]
+      }
+    ],
+    "corrected": "De vil se den nye udstilling i weekenden.",
+    "note": "Efter et modalverbum (kan/skal/vil/må/bør) bruges bar infinitiv uden \"at\"; derfor rettes \"vil at se\" til \"vil se\"."
+  },
+  {
+    "id": "fe-pass-13",
+    "level": "C1",
+    "mode": "find_error",
+    "original": "Universitetet åbnes i 1479 som et af de ældste i Norden.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 1,
+        "original": "åbnes",
+        "accepted_replacements": [
+          "blev åbnet"
+        ]
+      }
+    ],
+    "corrected": "Universitetet blev åbnet i 1479 som et af de ældste i Norden.",
+    "note": "Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes \"åbnes\" til \"blev åbnet\"."
+  },
+  {
+    "id": "fe-pass-14",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Hospitalet opføres i 1910 uden for byens centrum.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 1,
+        "original": "opføres",
+        "accepted_replacements": [
+          "blev opført"
+        ]
+      }
+    ],
+    "corrected": "Hospitalet blev opført i 1910 uden for byens centrum.",
+    "note": "Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes \"opføres\" til \"blev opført\"."
+  },
+  {
+    "id": "fe-pass-15",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Avisen grundlægges i 1872 af en gruppe journalister.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 1,
+        "original": "grundlægges",
+        "accepted_replacements": [
+          "blev grundlagt"
+        ]
+      }
+    ],
+    "corrected": "Avisen blev grundlagt i 1872 af en gruppe journalister.",
+    "note": "Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes \"grundlægges\" til \"blev grundlagt\"."
+  },
+  {
+    "id": "fe-pass-16",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Teatret indvies i 1874 med en stor forestilling.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 1,
+        "original": "indvies",
+        "accepted_replacements": [
+          "blev indviet"
+        ]
+      }
+    ],
+    "corrected": "Teatret blev indviet i 1874 med en stor forestilling.",
+    "note": "Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes \"indvies\" til \"blev indviet\"."
+  },
+  {
+    "id": "fe-pass-17",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Monumentet afsløres i 1965 til ære for de faldne.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 1,
+        "original": "afsløres",
+        "accepted_replacements": [
+          "blev afsløret"
+        ]
+      }
+    ],
+    "corrected": "Monumentet blev afsløret i 1965 til ære for de faldne.",
+    "note": "Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes \"afsløres\" til \"blev afsløret\"."
+  },
+  {
+    "id": "fe-pass-18",
+    "level": "C1",
+    "mode": "find_error",
+    "original": "Søndagsskolen etableres i 1901 af den lokale menighed.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 1,
+        "original": "etableres",
+        "accepted_replacements": [
+          "blev etableret"
+        ]
+      }
+    ],
+    "corrected": "Søndagsskolen blev etableret i 1901 af den lokale menighed.",
+    "note": "Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes \"etableres\" til \"blev etableret\"."
+  },
+  {
+    "id": "fe-pass-19",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Kanalen graves i 1850'erne for at forbedre handlen.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 1,
+        "original": "graves",
+        "accepted_replacements": [
+          "blev gravet"
+        ]
+      }
+    ],
+    "corrected": "Kanalen blev gravet i 1850'erne for at forbedre handlen.",
+    "note": "Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes \"graves\" til \"blev gravet\"."
+  },
+  {
+    "id": "fe-pass-20",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Dæmningen opføres i 1932 for at forhindre oversvømmelser.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 1,
+        "original": "opføres",
+        "accepted_replacements": [
+          "blev opført"
+        ]
+      }
+    ],
+    "corrected": "Dæmningen blev opført i 1932 for at forhindre oversvømmelser.",
+    "note": "Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes \"opføres\" til \"blev opført\"."
+  },
+  {
+    "id": "fe-pass-21",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Fabrikken udvides i 1955 med en ny produktionshal.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 1,
+        "original": "udvides",
+        "accepted_replacements": [
+          "blev udvidet"
+        ]
+      }
+    ],
+    "corrected": "Fabrikken blev udvidet i 1955 med en ny produktionshal.",
+    "note": "Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes \"udvides\" til \"blev udvidet\"."
+  },
+  {
+    "id": "fe-pass-22",
+    "level": "C1",
+    "mode": "find_error",
+    "original": "Byrådet nedlægges i 1970 i forbindelse med kommunesammenlægningen.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 1,
+        "original": "nedlægges",
+        "accepted_replacements": [
+          "blev nedlagt"
+        ]
+      }
+    ],
+    "corrected": "Byrådet blev nedlagt i 1970 i forbindelse med kommunesammenlægningen.",
+    "note": "Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes \"nedlægges\" til \"blev nedlagt\"."
+  },
+  {
+    "id": "fe-pass-23",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Skibet søsættes i 1912 fra det lokale værft.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 1,
+        "original": "søsættes",
+        "accepted_replacements": [
+          "blev søsat"
+        ]
+      }
+    ],
+    "corrected": "Skibet blev søsat i 1912 fra det lokale værft.",
+    "note": "Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes \"søsættes\" til \"blev søsat\"."
+  },
+  {
+    "id": "fe-pass-24",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Parken anlægges i 1925 på en tidligere mark.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 1,
+        "original": "anlægges",
+        "accepted_replacements": [
+          "blev anlagt"
+        ]
+      }
+    ],
+    "corrected": "Parken blev anlagt i 1925 på en tidligere mark.",
+    "note": "Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes \"anlægges\" til \"blev anlagt\"."
+  },
+  {
+    "id": "fe-pass-25",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Biblioteket udbygges i 1980 med en ny læsesal.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 1,
+        "original": "udbygges",
+        "accepted_replacements": [
+          "blev udbygget"
+        ]
+      }
+    ],
+    "corrected": "Biblioteket blev udbygget i 1980 med en ny læsesal.",
+    "note": "Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes \"udbygges\" til \"blev udbygget\"."
+  },
+  {
+    "id": "fe-pass-26",
+    "level": "C1",
+    "mode": "find_error",
+    "original": "Kongen krones i 1047 efter en lang arvestrid.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 1,
+        "original": "krones",
+        "accepted_replacements": [
+          "blev kronet"
+        ]
+      }
+    ],
+    "corrected": "Kongen blev kronet i 1047 efter en lang arvestrid.",
+    "note": "Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes \"krones\" til \"blev kronet\"."
+  },
+  {
+    "id": "fe-pass-27",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Møllen genopbygges i 1923 efter en brand.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 1,
+        "original": "genopbygges",
+        "accepted_replacements": [
+          "blev genopbygget"
+        ]
+      }
+    ],
+    "corrected": "Møllen blev genopbygget i 1923 efter en brand.",
+    "note": "Et bestemt, afsluttet tidspunkt i fortiden (et årstal) kræver datidsform; derfor rettes \"genopbygges\" til \"blev genopbygget\"."
+  },
+  {
+    "id": "fe-quant-13",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi så meget fugle ved søen i morges.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 3,
+        "original": "meget fugle",
+        "accepted_replacements": [
+          "mange fugle"
+        ]
+      }
+    ],
+    "corrected": "Vi så mange fugle ved søen i morges.",
+    "note": "\"meget\" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være \"mange\"."
+  },
+  {
+    "id": "fe-quant-14",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Der er lidt stole tilbage i salen.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 3,
+        "original": "lidt stole",
+        "accepted_replacements": [
+          "få stole"
+        ]
+      }
+    ],
+    "corrected": "Der er få stole tilbage i salen.",
+    "note": "\"lidt\" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være \"få\"."
+  },
+  {
+    "id": "fe-quant-15",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Hun har meget bøger stående på hylden.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 3,
+        "original": "meget bøger",
+        "accepted_replacements": [
+          "mange bøger"
+        ]
+      }
+    ],
+    "corrected": "Hun har mange bøger stående på hylden.",
+    "note": "\"meget\" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være \"mange\"."
+  },
+  {
+    "id": "fe-quant-16",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi mødte lidt turister på vandreturen i går.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 3,
+        "original": "lidt turister",
+        "accepted_replacements": [
+          "få turister"
+        ]
+      }
+    ],
+    "corrected": "Vi mødte få turister på vandreturen i går.",
+    "note": "\"lidt\" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være \"få\"."
+  },
+  {
+    "id": "fe-quant-17",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Byen har meget parker, som folk nyder om sommeren.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 3,
+        "original": "meget parker,",
+        "accepted_replacements": [
+          "mange parker,"
+        ]
+      }
+    ],
+    "corrected": "Byen har mange parker, som folk nyder om sommeren.",
+    "note": "\"meget\" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være \"mange\"."
+  },
+  {
+    "id": "fe-quant-18",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Der kom meget klager efter koncerten.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 3,
+        "original": "meget klager",
+        "accepted_replacements": [
+          "mange klager"
+        ]
+      }
+    ],
+    "corrected": "Der kom mange klager efter koncerten.",
+    "note": "\"meget\" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være \"mange\"."
+  },
+  {
+    "id": "fe-quant-19",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi har desværre lidt pladser tilbage på holdet.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 4,
+        "original": "lidt pladser",
+        "accepted_replacements": [
+          "få pladser"
+        ]
+      }
+    ],
+    "corrected": "Vi har desværre få pladser tilbage på holdet.",
+    "note": "\"lidt\" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være \"få\"."
+  },
+  {
+    "id": "fe-quant-20",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Hun kender meget mennesker i denne by.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 3,
+        "original": "meget mennesker",
+        "accepted_replacements": [
+          "mange mennesker"
+        ]
+      }
+    ],
+    "corrected": "Hun kender mange mennesker i denne by.",
+    "note": "\"meget\" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være \"mange\"."
+  },
+  {
+    "id": "fe-quant-21",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Der er lidt elever, der vælger det her fag.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 3,
+        "original": "lidt elever,",
+        "accepted_replacements": [
+          "få elever,"
+        ]
+      }
+    ],
+    "corrected": "Der er få elever, der vælger det her fag.",
+    "note": "\"lidt\" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være \"få\"."
+  },
+  {
+    "id": "fe-quant-22",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Virksomheden fik meget ordrer i december.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 3,
+        "original": "meget ordrer",
+        "accepted_replacements": [
+          "mange ordrer"
+        ]
+      }
+    ],
+    "corrected": "Virksomheden fik mange ordrer i december.",
+    "note": "\"meget\" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være \"mange\"."
+  },
+  {
+    "id": "fe-quant-23",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi havde lidt oplysninger om sagen dengang.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 3,
+        "original": "lidt oplysninger",
+        "accepted_replacements": [
+          "få oplysninger"
+        ]
+      }
+    ],
+    "corrected": "Vi havde få oplysninger om sagen dengang.",
+    "note": "\"lidt\" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være \"få\"."
+  },
+  {
+    "id": "fe-quant-24",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Der blev stillet meget spørgsmål efter foredraget.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 4,
+        "original": "meget spørgsmål",
+        "accepted_replacements": [
+          "mange spørgsmål"
+        ]
+      }
+    ],
+    "corrected": "Der blev stillet mange spørgsmål efter foredraget.",
+    "note": "\"meget\" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være \"mange\"."
+  },
+  {
+    "id": "fe-quant-25",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Byen tiltrækker meget turister hvert år.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 3,
+        "original": "meget turister",
+        "accepted_replacements": [
+          "mange turister"
+        ]
+      }
+    ],
+    "corrected": "Byen tiltrækker mange turister hvert år.",
+    "note": "\"meget\" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være \"mange\"."
+  },
+  {
+    "id": "fe-quant-26",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi har kun lidt beviser i denne sag.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 4,
+        "original": "lidt beviser",
+        "accepted_replacements": [
+          "få beviser"
+        ]
+      }
+    ],
+    "corrected": "Vi har kun få beviser i denne sag.",
+    "note": "\"lidt\" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være \"få\"."
+  },
+  {
+    "id": "fe-quant-27",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Der sidder meget studerende i kantinen nu.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 3,
+        "original": "meget studerende",
+        "accepted_replacements": [
+          "mange studerende"
+        ]
+      }
+    ],
+    "corrected": "Der sidder mange studerende i kantinen nu.",
+    "note": "\"meget\" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være \"mange\"."
+  },
+  {
+    "id": "fe-quant-28",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Hun modtog lidt svar på sin ansøgning.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 3,
+        "original": "lidt svar",
+        "accepted_replacements": [
+          "få svar"
+        ]
+      }
+    ],
+    "corrected": "Hun modtog få svar på sin ansøgning.",
+    "note": "\"lidt\" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være \"få\"."
+  },
+  {
+    "id": "fe-quant-29",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Der opstod meget problemer under byggeriet.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 3,
+        "original": "meget problemer",
+        "accepted_replacements": [
+          "mange problemer"
+        ]
+      }
+    ],
+    "corrected": "Der opstod mange problemer under byggeriet.",
+    "note": "\"meget\" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være \"mange\"."
+  },
+  {
+    "id": "fe-quant-30",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi inviterede meget gæster til receptionen.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 3,
+        "original": "meget gæster",
+        "accepted_replacements": [
+          "mange gæster"
+        ]
+      }
+    ],
+    "corrected": "Vi inviterede mange gæster til receptionen.",
+    "note": "\"meget\" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være \"mange\"."
+  },
+  {
+    "id": "fe-quant-31",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Der er lidt muligheder for job i den branche lige nu.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 3,
+        "original": "lidt muligheder",
+        "accepted_replacements": [
+          "få muligheder"
+        ]
+      }
+    ],
+    "corrected": "Der er få muligheder for job i den branche lige nu.",
+    "note": "\"lidt\" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være \"få\"."
+  },
+  {
+    "id": "fe-quant-32",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Skolen har meget elever i år.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 3,
+        "original": "meget elever",
+        "accepted_replacements": [
+          "mange elever"
+        ]
+      }
+    ],
+    "corrected": "Skolen har mange elever i år.",
+    "note": "\"meget\" bruges om uoptællelige størrelser, men navneordet her er optælleligt i flertal, så det skal være \"mange\"."
+  },
+  {
+    "id": "fe-pron-09",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Direktøren roste du og jeg for projektet.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 4,
+        "original": "du og jeg",
+        "accepted_replacements": [
+          "dig og mig"
+        ]
+      }
+    ],
+    "corrected": "Direktøren roste dig og mig for projektet.",
+    "note": "Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes \"du og jeg\" til \"dig og mig\"."
+  },
+  {
+    "id": "fe-pron-10",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Hun gav billetterne til han og mig.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 4,
+        "original": "til han",
+        "accepted_replacements": [
+          "til ham"
+        ]
+      }
+    ],
+    "corrected": "Hun gav billetterne til ham og mig.",
+    "note": "Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes \"til han\" til \"til ham\"."
+  },
+  {
+    "id": "fe-pron-11",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "De inviterede du og hende til brylluppet.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 4,
+        "original": "du og hende",
+        "accepted_replacements": [
+          "dig og hende"
+        ]
+      }
+    ],
+    "corrected": "De inviterede dig og hende til brylluppet.",
+    "note": "Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes \"du og hende\" til \"dig og hende\"."
+  },
+  {
+    "id": "fe-pron-12",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi så frem til at møde de til festen.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 6,
+        "original": "møde de",
+        "accepted_replacements": [
+          "møde dem"
+        ]
+      }
+    ],
+    "corrected": "Vi så frem til at møde dem til festen.",
+    "note": "Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes \"møde de\" til \"møde dem\"."
+  },
+  {
+    "id": "fe-pron-13",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Lærerne gav opgaven til jeg og min ven.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 4,
+        "original": "til jeg",
+        "accepted_replacements": [
+          "til mig"
+        ]
+      }
+    ],
+    "corrected": "Lærerne gav opgaven til mig og min ven.",
+    "note": "Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes \"til jeg\" til \"til mig\"."
+  },
+  {
+    "id": "fe-pron-14",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Han stolede på du mere end på nogen anden.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 3,
+        "original": "på du",
+        "accepted_replacements": [
+          "på dig"
+        ]
+      }
+    ],
+    "corrected": "Han stolede på dig mere end på nogen anden.",
+    "note": "Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes \"på du\" til \"på dig\"."
+  },
+  {
+    "id": "fe-pron-15",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Naboerne vinkede til vi, da vi kørte forbi.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 3,
+        "original": "til vi,",
+        "accepted_replacements": [
+          "til os,"
+        ]
+      }
+    ],
+    "corrected": "Naboerne vinkede til os, da vi kørte forbi.",
+    "note": "Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes \"til vi\" til \"til os\"."
+  },
+  {
+    "id": "fe-pron-16",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Jeg skrev et brev til han i sidste uge.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 5,
+        "original": "til han",
+        "accepted_replacements": [
+          "til ham"
+        ]
+      }
+    ],
+    "corrected": "Jeg skrev et brev til ham i sidste uge.",
+    "note": "Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes \"til han\" til \"til ham\"."
+  },
+  {
+    "id": "fe-pron-17",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Chefen takkede de for det gode arbejde.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 2,
+        "original": "takkede de",
+        "accepted_replacements": [
+          "takkede dem"
+        ]
+      }
+    ],
+    "corrected": "Chefen takkede dem for det gode arbejde.",
+    "note": "Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes \"takkede de\" til \"takkede dem\"."
+  },
+  {
+    "id": "fe-pron-18",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi ventede på hun i mere end en time.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 3,
+        "original": "på hun",
+        "accepted_replacements": [
+          "på hende"
+        ]
+      }
+    ],
+    "corrected": "Vi ventede på hende i mere end en time.",
+    "note": "Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes \"på hun\" til \"på hende\"."
+  },
+  {
+    "id": "fe-pron-19",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Hun lagde mærke til han med det samme.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 4,
+        "original": "til han",
+        "accepted_replacements": [
+          "til ham"
+        ]
+      }
+    ],
+    "corrected": "Hun lagde mærke til ham med det samme.",
+    "note": "Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes \"til han\" til \"til ham\"."
+  },
+  {
+    "id": "fe-pron-20",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Dem skal rejse til Spanien i næste uge.",
+    "error_spans": [
+      {
+        "start_token": 0,
+        "end_token": 1,
+        "original": "Dem skal",
+        "accepted_replacements": [
+          "De skal"
+        ]
+      }
+    ],
+    "corrected": "De skal rejse til Spanien i næste uge.",
+    "note": "Pronomenet er en del af sætningens subjekt og skal derfor stå i grundform; derfor rettes \"Dem skal\" til \"De skal\"."
+  },
+  {
+    "id": "fe-pron-21",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Hun og jeg mødte dem og han i parken.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 6,
+        "original": "og han",
+        "accepted_replacements": [
+          "og ham"
+        ]
+      }
+    ],
+    "corrected": "Hun og jeg mødte dem og ham i parken.",
+    "note": "Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes \"og han\" til \"og ham\"."
+  },
+  {
+    "id": "fe-pron-22",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "De gav gaven til dig og de.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 6,
+        "original": "og de.",
+        "accepted_replacements": [
+          "og dem."
+        ]
+      }
+    ],
+    "corrected": "De gav gaven til dig og dem.",
+    "note": "Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes \"og de\" til \"og dem\"."
+  },
+  {
+    "id": "fe-pron-23",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Mig og han skal på ferie sammen i sommer.",
+    "error_spans": [
+      {
+        "start_token": 0,
+        "end_token": 2,
+        "original": "Mig og han",
+        "accepted_replacements": [
+          "Jeg og han"
+        ]
+      }
+    ],
+    "corrected": "Jeg og han skal på ferie sammen i sommer.",
+    "note": "Pronomenet er en del af sætningens subjekt og skal derfor stå i grundform; derfor rettes \"Mig og han\" til \"Jeg og han\"."
+  },
+  {
+    "id": "fe-pron-24",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Ham og jeg var de eneste, der kom til tiden.",
+    "error_spans": [
+      {
+        "start_token": 0,
+        "end_token": 2,
+        "original": "Ham og jeg",
+        "accepted_replacements": [
+          "Han og jeg"
+        ]
+      }
+    ],
+    "corrected": "Han og jeg var de eneste, der kom til tiden.",
+    "note": "Pronomenet er en del af sætningens subjekt og skal derfor stå i grundform; derfor rettes \"Ham og jeg\" til \"Han og jeg\"."
+  },
+  {
+    "id": "fe-pron-25",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Hun sendte postkortet til jeg sidste sommer.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 4,
+        "original": "til jeg",
+        "accepted_replacements": [
+          "til mig"
+        ]
+      }
+    ],
+    "corrected": "Hun sendte postkortet til mig sidste sommer.",
+    "note": "Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes \"til jeg\" til \"til mig\"."
+  },
+  {
+    "id": "fe-pron-26",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi så dem, men de så ikke vi.",
+    "error_spans": [
+      {
+        "start_token": 6,
+        "end_token": 7,
+        "original": "ikke vi.",
+        "accepted_replacements": [
+          "ikke os."
+        ]
+      }
+    ],
+    "corrected": "Vi så dem, men de så ikke os.",
+    "note": "Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes \"ikke vi\" til \"ikke os\"."
+  },
+  {
+    "id": "fe-pron-27",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Læreren roste de for den gode opgave.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 2,
+        "original": "roste de",
+        "accepted_replacements": [
+          "roste dem"
+        ]
+      }
+    ],
+    "corrected": "Læreren roste dem for den gode opgave.",
+    "note": "Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes \"roste de\" til \"roste dem\"."
+  },
+  {
+    "id": "fe-pron-28",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Min bror og jeg mødte han i byen i går.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 5,
+        "original": "mødte han",
+        "accepted_replacements": [
+          "mødte ham"
+        ]
+      }
+    ],
+    "corrected": "Min bror og jeg mødte ham i byen i går.",
+    "note": "Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes \"mødte han\" til \"mødte ham\"."
+  },
+  {
+    "id": "fe-pron-29",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Hun takkede han for hjælpen med flytningen.",
+    "error_spans": [
+      {
+        "start_token": 1,
+        "end_token": 2,
+        "original": "takkede han",
+        "accepted_replacements": [
+          "takkede ham"
+        ]
+      }
+    ],
+    "corrected": "Hun takkede ham for hjælpen med flytningen.",
+    "note": "Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes \"takkede han\" til \"takkede ham\"."
+  },
+  {
+    "id": "fe-pron-30",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "De gav bogen til vi i gave.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 4,
+        "original": "til vi",
+        "accepted_replacements": [
+          "til os"
+        ]
+      }
+    ],
+    "corrected": "De gav bogen til os i gave.",
+    "note": "Efter et styrende forholdsord eller udsagnsord skal pronomenet stå i objektsform; derfor rettes \"til vi\" til \"til os\"."
+  },
+  {
+    "id": "fe-punct-07",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "\"Jeg er sulten\" sagde drengen højt.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "sulten\"",
+        "accepted_replacements": [
+          "sulten,\""
+        ]
+      }
+    ],
+    "corrected": "\"Jeg er sulten,\" sagde drengen højt.",
+    "note": "Når en direkte tale efterfølges af en omtaleled som \"sagde hun\", skal der stå komma før det afsluttende anførselstegn; derfor rettes \"sulten\"\" til \"sulten,\"\"."
+  },
+  {
+    "id": "fe-punct-08",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "\"Pas på trappen\" advarede hun venligt.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "trappen\"",
+        "accepted_replacements": [
+          "trappen,\""
+        ]
+      }
+    ],
+    "corrected": "\"Pas på trappen,\" advarede hun venligt.",
+    "note": "Når en direkte tale efterfølges af en omtaleled som \"sagde hun\", skal der stå komma før det afsluttende anførselstegn; derfor rettes \"trappen\"\" til \"trappen,\"\"."
+  },
+  {
+    "id": "fe-punct-09",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "\"Det regner igen\" sukkede han.",
+    "error_spans": [
+      {
+        "start_token": 2,
+        "end_token": 2,
+        "original": "igen\"",
+        "accepted_replacements": [
+          "igen,\""
+        ]
+      }
+    ],
+    "corrected": "\"Det regner igen,\" sukkede han.",
+    "note": "Når en direkte tale efterfølges af en omtaleled som \"sagde hun\", skal der stå komma før det afsluttende anførselstegn; derfor rettes \"igen\"\" til \"igen,\"\"."
+  },
+  {
+    "id": "fe-punct-10",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "\"Vi ses i morgen\" lovede veninderne hinanden.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 3,
+        "original": "morgen\"",
+        "accepted_replacements": [
+          "morgen,\""
+        ]
+      }
+    ],
+    "corrected": "\"Vi ses i morgen,\" lovede veninderne hinanden.",
+    "note": "Når en direkte tale efterfølges af en omtaleled som \"sagde hun\", skal der stå komma før det afsluttende anførselstegn; derfor rettes \"morgen\"\" til \"morgen,\"\"."
+  },
+  {
+    "id": "fe-punct-11",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "\"Her er meget smukt\" udbrød turisterne.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 3,
+        "original": "smukt\"",
+        "accepted_replacements": [
+          "smukt,\""
+        ]
+      }
+    ],
+    "corrected": "\"Her er meget smukt,\" udbrød turisterne.",
+    "note": "Når en direkte tale efterfølges af en omtaleled som \"sagde hun\", skal der stå komma før det afsluttende anførselstegn; derfor rettes \"smukt\"\" til \"smukt,\"\"."
+  },
+  {
+    "id": "fe-punct-12",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "\"Tag din jakke på\" mindede moderen ham om.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 3,
+        "original": "på\"",
+        "accepted_replacements": [
+          "på,\""
+        ]
+      }
+    ],
+    "corrected": "\"Tag din jakke på,\" mindede moderen ham om.",
+    "note": "Når en direkte tale efterfølges af en omtaleled som \"sagde hun\", skal der stå komma før det afsluttende anførselstegn; derfor rettes \"på\"\" til \"på,\"\"."
+  },
+  {
+    "id": "fe-punct-list-01",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi købte mælk, brød, og ost.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 4,
+        "original": "brød, og",
+        "accepted_replacements": [
+          "brød og"
+        ]
+      }
+    ],
+    "corrected": "Vi købte mælk, brød og ost.",
+    "note": "I en simpel opremsning med \"og\" sætter man ikke komma foran \"og\"; kommaet fjernes derfor."
+  },
+  {
+    "id": "fe-punct-list-02",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Hun pakkede en kjole, et par sko, og en hat.",
+    "error_spans": [
+      {
+        "start_token": 6,
+        "end_token": 7,
+        "original": "sko, og",
+        "accepted_replacements": [
+          "sko og"
+        ]
+      }
+    ],
+    "corrected": "Hun pakkede en kjole, et par sko og en hat.",
+    "note": "I en simpel opremsning med \"og\" sætter man ikke komma foran \"og\"; kommaet fjernes derfor."
+  },
+  {
+    "id": "fe-punct-list-03",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "De besøgte Paris, Rom, og Berlin på deres rejse.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 4,
+        "original": "Rom, og",
+        "accepted_replacements": [
+          "Rom og"
+        ]
+      }
+    ],
+    "corrected": "De besøgte Paris, Rom og Berlin på deres rejse.",
+    "note": "I en simpel opremsning med \"og\" sætter man ikke komma foran \"og\"; kommaet fjernes derfor."
+  },
+  {
+    "id": "fe-punct-list-04",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Jeg skal bruge papir, en blyant, og en lineal.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 6,
+        "original": "blyant, og",
+        "accepted_replacements": [
+          "blyant og"
+        ]
+      }
+    ],
+    "corrected": "Jeg skal bruge papir, en blyant og en lineal.",
+    "note": "I en simpel opremsning med \"og\" sætter man ikke komma foran \"og\"; kommaet fjernes derfor."
+  },
+  {
+    "id": "fe-punct-list-05",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi så løver, elefanter, og giraffer i zoologisk have.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 4,
+        "original": "elefanter, og",
+        "accepted_replacements": [
+          "elefanter og"
+        ]
+      }
+    ],
+    "corrected": "Vi så løver, elefanter og giraffer i zoologisk have.",
+    "note": "I en simpel opremsning med \"og\" sætter man ikke komma foran \"og\"; kommaet fjernes derfor."
+  },
+  {
+    "id": "fe-punct-list-06",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Hun inviterede sin søster, sin bror, og sine forældre.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 6,
+        "original": "bror, og",
+        "accepted_replacements": [
+          "bror og"
+        ]
+      }
+    ],
+    "corrected": "Hun inviterede sin søster, sin bror og sine forældre.",
+    "note": "I en simpel opremsning med \"og\" sætter man ikke komma foran \"og\"; kommaet fjernes derfor."
+  },
+  {
+    "id": "fe-punct-list-07",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Vi spiste suppe, fisk, og dessert til middag.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 4,
+        "original": "fisk, og",
+        "accepted_replacements": [
+          "fisk og"
+        ]
+      }
+    ],
+    "corrected": "Vi spiste suppe, fisk og dessert til middag.",
+    "note": "I en simpel opremsning med \"og\" sætter man ikke komma foran \"og\"; kommaet fjernes derfor."
+  },
+  {
+    "id": "fe-punct-list-08",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "De malede væggene hvide, lofterne grå, og dørene sorte.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 6,
+        "original": "grå, og",
+        "accepted_replacements": [
+          "grå og"
+        ]
+      }
+    ],
+    "corrected": "De malede væggene hvide, lofterne grå og dørene sorte.",
+    "note": "I en simpel opremsning med \"og\" sætter man ikke komma foran \"og\"; kommaet fjernes derfor."
+  },
+  {
+    "id": "fe-punct-list-09",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Jeg tog mit pas, mine penge, og min telefon med.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 6,
+        "original": "penge, og",
+        "accepted_replacements": [
+          "penge og"
+        ]
+      }
+    ],
+    "corrected": "Jeg tog mit pas, mine penge og min telefon med.",
+    "note": "I en simpel opremsning med \"og\" sætter man ikke komma foran \"og\"; kommaet fjernes derfor."
+  },
+  {
+    "id": "fe-punct-list-10",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Hun samlede æbler, pærer, og blommer i haven.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 4,
+        "original": "pærer, og",
+        "accepted_replacements": [
+          "pærer og"
+        ]
+      }
+    ],
+    "corrected": "Hun samlede æbler, pærer og blommer i haven.",
+    "note": "I en simpel opremsning med \"og\" sætter man ikke komma foran \"og\"; kommaet fjernes derfor."
+  },
+  {
+    "id": "fe-punct-list-11",
+    "level": "B2",
+    "mode": "find_error",
+    "original": "Vi mødte lærere, elever, og forældre til arrangementet.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 4,
+        "original": "elever, og",
+        "accepted_replacements": [
+          "elever og"
+        ]
+      }
+    ],
+    "corrected": "Vi mødte lærere, elever og forældre til arrangementet.",
+    "note": "I en simpel opremsning med \"og\" sætter man ikke komma foran \"og\"; kommaet fjernes derfor."
+  },
+  {
+    "id": "fe-punct-list-12",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "De solgte borde, stole, og lamper på loppemarkedet.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 4,
+        "original": "stole, og",
+        "accepted_replacements": [
+          "stole og"
+        ]
+      }
+    ],
+    "corrected": "De solgte borde, stole og lamper på loppemarkedet.",
+    "note": "I en simpel opremsning med \"og\" sætter man ikke komma foran \"og\"; kommaet fjernes derfor."
+  },
+  {
+    "id": "fe-punct-list-13",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Jeg hørte fugle, bølger, og vinden i træerne.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 4,
+        "original": "bølger, og",
+        "accepted_replacements": [
+          "bølger og"
+        ]
+      }
+    ],
+    "corrected": "Jeg hørte fugle, bølger og vinden i træerne.",
+    "note": "I en simpel opremsning med \"og\" sætter man ikke komma foran \"og\"; kommaet fjernes derfor."
+  },
+  {
+    "id": "fe-punct-list-14",
+    "level": "B1",
+    "mode": "find_error",
+    "original": "Hun bagte boller, kager, og en lagkage til festen.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 4,
+        "original": "kager, og",
+        "accepted_replacements": [
+          "kager og"
+        ]
+      }
+    ],
+    "corrected": "Hun bagte boller, kager og en lagkage til festen.",
+    "note": "I en simpel opremsning med \"og\" sætter man ikke komma foran \"og\"; kommaet fjernes derfor."
   }
 ];
 

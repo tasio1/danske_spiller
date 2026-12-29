@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "hold-a01",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I går gik jeg tidligt i seng og sover godt hele natten.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "sover",
+        "accepted_replacements": [
+          "sov"
+        ]
+      }
+    ],
+    "corrected": "I går gik jeg tidligt i seng og sov godt hele natten.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"sover\" også rettes til datid, \"sov\"."
+  },
+  {
+    "id": "hold-a02",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I morges stod Mette tidligt op og laver morgenmad til hele familien.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "laver",
+        "accepted_replacements": [
+          "lavede"
+        ]
+      }
+    ],
+    "corrected": "I morges stod Mette tidligt op og lavede morgenmad til hele familien.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"laver\" også rettes til datid, \"lavede\"."
+  },
+  {
+    "id": "hold-a03",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Sidste weekend besøgte vi mine forældre og spiser frokost sammen med dem.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "spiser",
+        "accepted_replacements": [
+          "spiste"
+        ]
+      }
+    ],
+    "corrected": "Sidste weekend besøgte vi mine forældre og spiste frokost sammen med dem.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"spiser\" også rettes til datid, \"spiste\"."
+  },
+  {
+    "id": "hold-a04",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I går aftes ringede min bror og fortæller mig de gode nyheder.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "fortæller",
+        "accepted_replacements": [
+          "fortalte"
+        ]
+      }
+    ],
+    "corrected": "I går aftes ringede min bror og fortalte mig de gode nyheder.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"fortæller\" også rettes til datid, \"fortalte\"."
+  },
+  {
+    "id": "hold-a05",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "Forrige uge rejste Anders til Paris og bor der i fem dage.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "bor",
+        "accepted_replacements": [
+          "boede"
+        ]
+      }
+    ],
+    "corrected": "Forrige uge rejste Anders til Paris og boede der i fem dage.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"bor\" også rettes til datid, \"boede\"."
+  },
+  {
+    "id": "hold-a06",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Sidste måned skiftede Søren job og starter i en ny stilling i banken.",
+    "error_spans": [
+      {
+        "start_token": 6,
+        "end_token": 6,
+        "original": "starter",
+        "accepted_replacements": [
+          "startede"
+        ]
+      }
+    ],
+    "corrected": "Sidste måned skiftede Søren job og startede i en ny stilling i banken.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"starter\" også rettes til datid, \"startede\"."
+  },
+  {
+    "id": "hold-a07",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I går eftermiddags mødte jeg min gamle lærer og taler med hende i en time.",
+    "error_spans": [
+      {
+        "start_token": 9,
+        "end_token": 9,
+        "original": "taler",
+        "accepted_replacements": [
+          "talte"
+        ]
+      }
+    ],
+    "corrected": "I går eftermiddags mødte jeg min gamle lærer og talte med hende i en time.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"taler\" også rettes til datid, \"talte\"."
+  },
+  {
+    "id": "hold-a08",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "Sidste sommer sejlede vi til Norge og ser mange smukke fjorde undervejs.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "ser",
+        "accepted_replacements": [
+          "så"
+        ]
+      }
+    ],
+    "corrected": "Sidste sommer sejlede vi til Norge og så mange smukke fjorde undervejs.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"ser\" også rettes til datid, \"så\"."
+  },
+  {
+    "id": "hold-a09",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I torsdags lavede børnene lektier og øver sig på klaveret bagefter.",
+    "error_spans": [
+      {
+        "start_token": 6,
+        "end_token": 6,
+        "original": "øver",
+        "accepted_replacements": [
+          "øvede"
+        ]
+      }
+    ],
+    "corrected": "I torsdags lavede børnene lektier og øvede sig på klaveret bagefter.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"øver\" også rettes til datid, \"øvede\"."
+  },
+  {
+    "id": "hold-a10",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "For to uger siden malede vi stuen og rydder op bagefter.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "rydder",
+        "accepted_replacements": [
+          "ryddede"
+        ]
+      }
+    ],
+    "corrected": "For to uger siden malede vi stuen og ryddede op bagefter.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"rydder\" også rettes til datid, \"ryddede\"."
+  },
+  {
+    "id": "hold-a11",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I går eftermiddag cyklede Ida hjem fra arbejde og handler ind på vejen.",
+    "error_spans": [
+      {
+        "start_token": 9,
+        "end_token": 9,
+        "original": "handler",
+        "accepted_replacements": [
+          "handlede"
+        ]
+      }
+    ],
+    "corrected": "I går eftermiddag cyklede Ida hjem fra arbejde og handlede ind på vejen.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"handler\" også rettes til datid, \"handlede\"."
+  },
+  {
+    "id": "hold-a12",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Sidste fredag holdt vi fest for naboen og synger fødselsdagssang for ham.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "synger",
+        "accepted_replacements": [
+          "sang"
+        ]
+      }
+    ],
+    "corrected": "Sidste fredag holdt vi fest for naboen og sang fødselsdagssang for ham.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"synger\" også rettes til datid, \"sang\"."
+  },
+  {
+    "id": "hold-a13",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I går morges vågnede jeg tidligt og læser avisen i sengen.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "læser",
+        "accepted_replacements": [
+          "læste"
+        ]
+      }
+    ],
+    "corrected": "I går morges vågnede jeg tidligt og læste avisen i sengen.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"læser\" også rettes til datid, \"læste\"."
+  },
+  {
+    "id": "hold-a14",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "For en måned siden flyttede familien til Odense og finder hurtigt nye venner.",
+    "error_spans": [
+      {
+        "start_token": 9,
+        "end_token": 9,
+        "original": "finder",
+        "accepted_replacements": [
+          "fandt"
+        ]
+      }
+    ],
+    "corrected": "For en måned siden flyttede familien til Odense og fandt hurtigt nye venner.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"finder\" også rettes til datid, \"fandt\"."
+  },
+  {
+    "id": "hold-a15",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Forrige lørdag bagte min mor en kage og deler den med naboerne.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "deler",
+        "accepted_replacements": [
+          "delte"
+        ]
+      }
+    ],
+    "corrected": "Forrige lørdag bagte min mor en kage og delte den med naboerne.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"deler\" også rettes til datid, \"delte\"."
+  },
+  {
+    "id": "hold-a16",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I går nat sneede det kraftigt, og børnene bygger en snemand om morgenen.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "bygger",
+        "accepted_replacements": [
+          "byggede"
+        ]
+      }
+    ],
+    "corrected": "I går nat sneede det kraftigt, og børnene byggede en snemand om morgenen.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"bygger\" også rettes til datid, \"byggede\"."
+  },
+  {
+    "id": "hold-a17",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "Sidste vinter rejste vi til Sverige og prøver at stå på ski hver dag.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "prøver",
+        "accepted_replacements": [
+          "prøvede"
+        ]
+      }
+    ],
+    "corrected": "Sidste vinter rejste vi til Sverige og prøvede at stå på ski hver dag.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"prøver\" også rettes til datid, \"prøvede\"."
+  },
+  {
+    "id": "hold-a18",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I mandags mødte chefen op tidligt og holder et langt møde med hele teamet.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "holder",
+        "accepted_replacements": [
+          "holdt"
+        ]
+      }
+    ],
+    "corrected": "I mandags mødte chefen op tidligt og holdt et langt møde med hele teamet.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"holder\" også rettes til datid, \"holdt\"."
+  },
+  {
+    "id": "hold-a19",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "For tre år siden giftede de sig og flytter sammen i en lille lejlighed.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "flytter",
+        "accepted_replacements": [
+          "flyttede"
+        ]
+      }
+    ],
+    "corrected": "For tre år siden giftede de sig og flyttede sammen i en lille lejlighed.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"flytter\" også rettes til datid, \"flyttede\"."
+  },
+  {
+    "id": "hold-a20",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I går aftes så vi en god film og snakker om den bagefter.",
+    "error_spans": [
+      {
+        "start_token": 9,
+        "end_token": 9,
+        "original": "snakker",
+        "accepted_replacements": [
+          "snakkede"
+        ]
+      }
+    ],
+    "corrected": "I går aftes så vi en god film og snakkede om den bagefter.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"snakker\" også rettes til datid, \"snakkede\"."
+  },
+  {
+    "id": "hold-a21",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Sidste onsdag glemte jeg min paraply derhjemme og bliver helt gennemblødt.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "bliver",
+        "accepted_replacements": [
+          "blev"
+        ]
+      }
+    ],
+    "corrected": "Sidste onsdag glemte jeg min paraply derhjemme og blev helt gennemblødt.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"bliver\" også rettes til datid, \"blev\"."
+  },
+  {
+    "id": "hold-a22",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I går formiddags hjalp Peter sin far i haven og planter nye roser.",
+    "error_spans": [
+      {
+        "start_token": 10,
+        "end_token": 10,
+        "original": "planter",
+        "accepted_replacements": [
+          "plantede"
+        ]
+      }
+    ],
+    "corrected": "I går formiddags hjalp Peter sin far i haven og plantede nye roser.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"planter\" også rettes til datid, \"plantede\"."
+  },
+  {
+    "id": "hold-a23",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "For et år siden begyndte hun på universitetet og læser medicin på fuld tid.",
+    "error_spans": [
+      {
+        "start_token": 9,
+        "end_token": 9,
+        "original": "læser",
+        "accepted_replacements": [
+          "læste"
+        ]
+      }
+    ],
+    "corrected": "For et år siden begyndte hun på universitetet og læste medicin på fuld tid.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"læser\" også rettes til datid, \"læste\"."
+  },
+  {
+    "id": "hold-a24",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I går eftermiddags kom gæsterne, og vi serverer kaffe og kage for dem.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "serverer",
+        "accepted_replacements": [
+          "serverede"
+        ]
+      }
+    ],
+    "corrected": "I går eftermiddags kom gæsterne, og vi serverede kaffe og kage for dem.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"serverer\" også rettes til datid, \"serverede\"."
+  },
+  {
+    "id": "hold-a25",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "Sidste efterår plantede vi et træ i haven, og det gror hurtigt det første år.",
+    "error_spans": [
+      {
+        "start_token": 10,
+        "end_token": 10,
+        "original": "gror",
+        "accepted_replacements": [
+          "groede"
+        ]
+      }
+    ],
+    "corrected": "Sidste efterår plantede vi et træ i haven, og det groede hurtigt det første år.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"gror\" også rettes til datid, \"groede\"."
+  },
+  {
+    "id": "hold-a26",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "I går eftermiddags tabte holdet kampen, og spillerne skændes bagefter i omklædningsrummet.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "skændes",
+        "accepted_replacements": [
+          "skændtes"
+        ]
+      }
+    ],
+    "corrected": "I går eftermiddags tabte holdet kampen, og spillerne skændtes bagefter i omklædningsrummet.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"skændes\" også rettes til datid, \"skændtes\"."
+  },
+  {
+    "id": "hold-a27",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "For nogle dage siden blæste det kraftigt, og træet vælter ned over vejen.",
+    "error_spans": [
+      {
+        "start_token": 9,
+        "end_token": 9,
+        "original": "vælter",
+        "accepted_replacements": [
+          "væltede"
+        ]
+      }
+    ],
+    "corrected": "For nogle dage siden blæste det kraftigt, og træet væltede ned over vejen.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"vælter\" også rettes til datid, \"væltede\"."
+  },
+  {
+    "id": "hold-a28",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I går eftermiddags klippede frisøren mit hår og fortæller en masse historier undervejs.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "fortæller",
+        "accepted_replacements": [
+          "fortalte"
+        ]
+      }
+    ],
+    "corrected": "I går eftermiddags klippede frisøren mit hår og fortalte en masse historier undervejs.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"fortæller\" også rettes til datid, \"fortalte\"."
+  },
+  {
+    "id": "hold-a29",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Sidste nytår lovede jeg at spare penge og sparer faktisk hele januar måned.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "sparer",
+        "accepted_replacements": [
+          "sparede"
+        ]
+      }
+    ],
+    "corrected": "Sidste nytår lovede jeg at spare penge og sparede faktisk hele januar måned.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"sparer\" også rettes til datid, \"sparede\"."
+  },
+  {
+    "id": "hold-a30",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I går morges mødte jeg Anna i bussen, og vi snakker sammen hele vejen til arbejde.",
+    "error_spans": [
+      {
+        "start_token": 10,
+        "end_token": 10,
+        "original": "snakker",
+        "accepted_replacements": [
+          "snakkede"
+        ]
+      }
+    ],
+    "corrected": "I går morges mødte jeg Anna i bussen, og vi snakkede sammen hele vejen til arbejde.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"snakker\" også rettes til datid, \"snakkede\"."
+  },
+  {
+    "id": "hold-a31",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "For en time siden ringede telefonen, og jeg svarer med det samme.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "svarer",
+        "accepted_replacements": [
+          "svarede"
+        ]
+      }
+    ],
+    "corrected": "For en time siden ringede telefonen, og jeg svarede med det samme.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"svarer\" også rettes til datid, \"svarede\"."
+  },
+  {
+    "id": "hold-a32",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I går eftermiddags kørte vi til stranden og bader i havet, selvom det var koldt.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "bader",
+        "accepted_replacements": [
+          "badede"
+        ]
+      }
+    ],
+    "corrected": "I går eftermiddags kørte vi til stranden og badede i havet, selvom det var koldt.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"bader\" også rettes til datid, \"badede\"."
+  },
+  {
+    "id": "hold-a33",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Sidste søndag inviterede vi hele familien, og alle hygger sig til langt ud på aftenen.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "hygger",
+        "accepted_replacements": [
+          "hyggede"
+        ]
+      }
+    ],
+    "corrected": "Sidste søndag inviterede vi hele familien, og alle hyggede sig til langt ud på aftenen.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"hygger\" også rettes til datid, \"hyggede\"."
+  },
+  {
+    "id": "hold-a34",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I går aftes lavede jeg aftensmad og vasker op bagefter.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "vasker",
+        "accepted_replacements": [
+          "vaskede"
+        ]
+      }
+    ],
+    "corrected": "I går aftes lavede jeg aftensmad og vaskede op bagefter.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"vasker\" også rettes til datid, \"vaskede\"."
+  },
+  {
+    "id": "hold-a35",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "For en uge siden mistede Thomas sit job og søger straks nye stillinger.",
+    "error_spans": [
+      {
+        "start_token": 9,
+        "end_token": 9,
+        "original": "søger",
+        "accepted_replacements": [
+          "søgte"
+        ]
+      }
+    ],
+    "corrected": "For en uge siden mistede Thomas sit job og søgte straks nye stillinger.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"søger\" også rettes til datid, \"søgte\"."
+  },
+  {
+    "id": "hold-a36",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I går eftermiddags faldt der sne, og vi skovler indkørslen ren.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "skovler",
+        "accepted_replacements": [
+          "skovlede"
+        ]
+      }
+    ],
+    "corrected": "I går eftermiddags faldt der sne, og vi skovlede indkørslen ren.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"skovler\" også rettes til datid, \"skovlede\"."
+  },
+  {
+    "id": "hold-a37",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Sidste påske besøgte vi min mormor, og hun bager pandekager til os hver morgen.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "bager",
+        "accepted_replacements": [
+          "bagede"
+        ]
+      }
+    ],
+    "corrected": "Sidste påske besøgte vi min mormor, og hun bagede pandekager til os hver morgen.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"bager\" også rettes til datid, \"bagede\"."
+  },
+  {
+    "id": "hold-a38",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I går kom posten sent, og jeg henter pakken i receptionen bagefter.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "henter",
+        "accepted_replacements": [
+          "hentede"
+        ]
+      }
+    ],
+    "corrected": "I går kom posten sent, og jeg hentede pakken i receptionen bagefter.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"henter\" også rettes til datid, \"hentede\"."
+  },
+  {
+    "id": "hold-a39",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "For to dage siden kørte bilen i stykker, og vi ringer straks til et værksted.",
+    "error_spans": [
+      {
+        "start_token": 10,
+        "end_token": 10,
+        "original": "ringer",
+        "accepted_replacements": [
+          "ringede"
+        ]
+      }
+    ],
+    "corrected": "For to dage siden kørte bilen i stykker, og vi ringede straks til et værksted.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"ringer\" også rettes til datid, \"ringede\"."
+  },
+  {
+    "id": "hold-a40",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I går eftermiddags trænede jeg i fitnesscenteret og løber derefter en tur i parken.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "løber",
+        "accepted_replacements": [
+          "løb"
+        ]
+      }
+    ],
+    "corrected": "I går eftermiddags trænede jeg i fitnesscenteret og løb derefter en tur i parken.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"løber\" også rettes til datid, \"løb\"."
+  },
+  {
+    "id": "hold-a41",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I torsdags cyklede jeg til arbejde i regnvejr og bliver helt gennemblødt undervejs.",
+    "error_spans": [
+      {
+        "start_token": 9,
+        "end_token": 9,
+        "original": "bliver",
+        "accepted_replacements": [
+          "blev"
+        ]
+      }
+    ],
+    "corrected": "I torsdags cyklede jeg til arbejde i regnvejr og blev helt gennemblødt undervejs.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"bliver\" også rettes til datid, \"blev\"."
+  },
+  {
+    "id": "hold-a42",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Sidste nat vågnede jeg af en lyd og tænder lyset for at se efter.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "tænder",
+        "accepted_replacements": [
+          "tændte"
+        ]
+      }
+    ],
+    "corrected": "Sidste nat vågnede jeg af en lyd og tændte lyset for at se efter.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"tænder\" også rettes til datid, \"tændte\"."
+  },
+  {
+    "id": "hold-a43",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I går eftermiddags afleverede jeg bilen til service og venter en time på værkstedet.",
+    "error_spans": [
+      {
+        "start_token": 9,
+        "end_token": 9,
+        "original": "venter",
+        "accepted_replacements": [
+          "ventede"
+        ]
+      }
+    ],
+    "corrected": "I går eftermiddags afleverede jeg bilen til service og ventede en time på værkstedet.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"venter\" også rettes til datid, \"ventede\"."
+  },
+  {
+    "id": "hold-a44",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "For en uge siden begyndte byggeriet, og håndværkerne arbejder hele weekenden for at blive færdige til tiden.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "arbejder",
+        "accepted_replacements": [
+          "arbejdede"
+        ]
+      }
+    ],
+    "corrected": "For en uge siden begyndte byggeriet, og håndværkerne arbejdede hele weekenden for at blive færdige til tiden.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"arbejder\" også rettes til datid, \"arbejdede\"."
+  },
+  {
+    "id": "hold-a45",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I mandags tabte jeg mine nøgler og leder efter dem i flere timer.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "leder",
+        "accepted_replacements": [
+          "ledte"
+        ]
+      }
+    ],
+    "corrected": "I mandags tabte jeg mine nøgler og ledte efter dem i flere timer.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"leder\" også rettes til datid, \"ledte\"."
+  },
+  {
+    "id": "hold-a46",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Sidste torsdag kom pakken endelig, og jeg pakker den straks ud.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "pakker",
+        "accepted_replacements": [
+          "pakkede"
+        ]
+      }
+    ],
+    "corrected": "Sidste torsdag kom pakken endelig, og jeg pakkede den straks ud.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"pakker\" også rettes til datid, \"pakkede\"."
+  },
+  {
+    "id": "hold-a47",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I går aftes sad vi i haven og nyder den varme sommeraften.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "nyder",
+        "accepted_replacements": [
+          "nød"
+        ]
+      }
+    ],
+    "corrected": "I går aftes sad vi i haven og nød den varme sommeraften.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"nyder\" også rettes til datid, \"nød\"."
+  },
+  {
+    "id": "hold-a48",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "For to dage siden mødte jeg en gammel klassekammerat, og vi griner meget sammen om gamle dage.",
+    "error_spans": [
+      {
+        "start_token": 11,
+        "end_token": 11,
+        "original": "griner",
+        "accepted_replacements": [
+          "grinede"
+        ]
+      }
+    ],
+    "corrected": "For to dage siden mødte jeg en gammel klassekammerat, og vi grinede meget sammen om gamle dage.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"griner\" også rettes til datid, \"grinede\"."
+  },
+  {
+    "id": "hold-a49",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I søndags tog familien til skoven og samler svampe hele formiddagen.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "samler",
+        "accepted_replacements": [
+          "samlede"
+        ]
+      }
+    ],
+    "corrected": "I søndags tog familien til skoven og samlede svampe hele formiddagen.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"samler\" også rettes til datid, \"samlede\"."
+  },
+  {
+    "id": "hold-a50",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "Sidste år besøgte jeg Japan, og jeg lærer lidt japansk undervejs.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "lærer",
+        "accepted_replacements": [
+          "lærte"
+        ]
+      }
+    ],
+    "corrected": "Sidste år besøgte jeg Japan, og jeg lærte lidt japansk undervejs.",
+    "note": "Teksten er skrevet i datid på grund af det indledende tidsudtryk; derfor skal \"lærer\" også rettes til datid, \"lærte\"."
+  },
+  {
+    "id": "hold-b01",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Hver morgen står jeg tidligt op og spiste havregryn til morgenmad.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "spiste",
+        "accepted_replacements": [
+          "spiser"
+        ]
+      }
+    ],
+    "corrected": "Hver morgen står jeg tidligt op og spiser havregryn til morgenmad.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"spiste\" rettes til nutid, \"spiser\", ikke datid."
+  },
+  {
+    "id": "hold-b02",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Om sommeren cykler vi til stranden og badede i havet hver dag.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "badede",
+        "accepted_replacements": [
+          "bader"
+        ]
+      }
+    ],
+    "corrected": "Om sommeren cykler vi til stranden og bader i havet hver dag.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"badede\" rettes til nutid, \"bader\", ikke datid."
+  },
+  {
+    "id": "hold-b03",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Som regel laver min mor mad, og vi spiste sammen klokken seks.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "spiste",
+        "accepted_replacements": [
+          "spiser"
+        ]
+      }
+    ],
+    "corrected": "Som regel laver min mor mad, og vi spiser sammen klokken seks.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"spiste\" rettes til nutid, \"spiser\", ikke datid."
+  },
+  {
+    "id": "hold-b04",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Hver fredag mødes vennerne og spillede kort til langt ud på aftenen.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 5,
+        "original": "spillede",
+        "accepted_replacements": [
+          "spiller"
+        ]
+      }
+    ],
+    "corrected": "Hver fredag mødes vennerne og spiller kort til langt ud på aftenen.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"spillede\" rettes til nutid, \"spiller\", ikke datid."
+  },
+  {
+    "id": "hold-b05",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Normalt arbejder jeg hjemmefra og gik en tur i frokostpausen.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 5,
+        "original": "gik",
+        "accepted_replacements": [
+          "går"
+        ]
+      }
+    ],
+    "corrected": "Normalt arbejder jeg hjemmefra og går en tur i frokostpausen.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"gik\" rettes til nutid, \"går\", ikke datid."
+  },
+  {
+    "id": "hold-b06",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Hver søndag besøger børnene bedsteforældrene og hjalp dem i haven.",
+    "error_spans": [
+      {
+        "start_token": 6,
+        "end_token": 6,
+        "original": "hjalp",
+        "accepted_replacements": [
+          "hjælper"
+        ]
+      }
+    ],
+    "corrected": "Hver søndag besøger børnene bedsteforældrene og hjælper dem i haven.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"hjalp\" rettes til nutid, \"hjælper\", ikke datid."
+  },
+  {
+    "id": "hold-b07",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Om vinteren sner det ofte, og børnene byggede snemænd i haven.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "byggede",
+        "accepted_replacements": [
+          "bygger"
+        ]
+      }
+    ],
+    "corrected": "Om vinteren sner det ofte, og børnene bygger snemænd i haven.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"byggede\" rettes til nutid, \"bygger\", ikke datid."
+  },
+  {
+    "id": "hold-b08",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "For det meste cykler Søren til arbejde og parkerede cyklen i kælderen.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "parkerede",
+        "accepted_replacements": [
+          "parkerer"
+        ]
+      }
+    ],
+    "corrected": "For det meste cykler Søren til arbejde og parkerer cyklen i kælderen.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"parkerede\" rettes til nutid, \"parkerer\", ikke datid."
+  },
+  {
+    "id": "hold-b09",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Hver aften læser jeg en bog og slukkede lyset klokken elleve.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "slukkede",
+        "accepted_replacements": [
+          "slukker"
+        ]
+      }
+    ],
+    "corrected": "Hver aften læser jeg en bog og slukker lyset klokken elleve.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"slukkede\" rettes til nutid, \"slukker\", ikke datid."
+  },
+  {
+    "id": "hold-b10",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Normalt holder vi ferie i juli og rejste til Spanien hvert år.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "rejste",
+        "accepted_replacements": [
+          "rejser"
+        ]
+      }
+    ],
+    "corrected": "Normalt holder vi ferie i juli og rejser til Spanien hvert år.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"rejste\" rettes til nutid, \"rejser\", ikke datid."
+  },
+  {
+    "id": "hold-b11",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "Hver morgen vækker chefen os med en kop kaffe og spurgte om weekenden.",
+    "error_spans": [
+      {
+        "start_token": 10,
+        "end_token": 10,
+        "original": "spurgte",
+        "accepted_replacements": [
+          "spørger"
+        ]
+      }
+    ],
+    "corrected": "Hver morgen vækker chefen os med en kop kaffe og spørger om weekenden.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"spurgte\" rettes til nutid, \"spørger\", ikke datid."
+  },
+  {
+    "id": "hold-b12",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Om efteråret falder bladene, og vi rev dem sammen hver lørdag.",
+    "error_spans": [
+      {
+        "start_token": 6,
+        "end_token": 6,
+        "original": "rev",
+        "accepted_replacements": [
+          "river"
+        ]
+      }
+    ],
+    "corrected": "Om efteråret falder bladene, og vi river dem sammen hver lørdag.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"rev\" rettes til nutid, \"river\", ikke datid."
+  },
+  {
+    "id": "hold-b13",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Hver uge vasker jeg tøj om søndagen og hængte det til tørre på altanen.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "hængte",
+        "accepted_replacements": [
+          "hænger"
+        ]
+      }
+    ],
+    "corrected": "Hver uge vasker jeg tøj om søndagen og hænger det til tørre på altanen.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"hængte\" rettes til nutid, \"hænger\", ikke datid."
+  },
+  {
+    "id": "hold-b14",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Om morgenen børster børnene tænder og tog tasken med i skole.",
+    "error_spans": [
+      {
+        "start_token": 6,
+        "end_token": 6,
+        "original": "tog",
+        "accepted_replacements": [
+          "tager"
+        ]
+      }
+    ],
+    "corrected": "Om morgenen børster børnene tænder og tager tasken med i skole.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"tog\" rettes til nutid, \"tager\", ikke datid."
+  },
+  {
+    "id": "hold-b15",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Normalt mødes vi til frokost og snakkede om ugens nyheder.",
+    "error_spans": [
+      {
+        "start_token": 6,
+        "end_token": 6,
+        "original": "snakkede",
+        "accepted_replacements": [
+          "snakker"
+        ]
+      }
+    ],
+    "corrected": "Normalt mødes vi til frokost og snakker om ugens nyheder.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"snakkede\" rettes til nutid, \"snakker\", ikke datid."
+  },
+  {
+    "id": "hold-b16",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Hver dag fodrer jeg kattene og fyldte vandskålen op.",
+    "error_spans": [
+      {
+        "start_token": 6,
+        "end_token": 6,
+        "original": "fyldte",
+        "accepted_replacements": [
+          "fylder"
+        ]
+      }
+    ],
+    "corrected": "Hver dag fodrer jeg kattene og fylder vandskålen op.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"fyldte\" rettes til nutid, \"fylder\", ikke datid."
+  },
+  {
+    "id": "hold-b17",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Om sommeren griller vi i haven og inviterede naboerne med.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "inviterede",
+        "accepted_replacements": [
+          "inviterer"
+        ]
+      }
+    ],
+    "corrected": "Om sommeren griller vi i haven og inviterer naboerne med.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"inviterede\" rettes til nutid, \"inviterer\", ikke datid."
+  },
+  {
+    "id": "hold-b18",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "For det meste kører jeg på arbejde og lyttede til radioen undervejs.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "lyttede",
+        "accepted_replacements": [
+          "lytter"
+        ]
+      }
+    ],
+    "corrected": "For det meste kører jeg på arbejde og lytter til radioen undervejs.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"lyttede\" rettes til nutid, \"lytter\", ikke datid."
+  },
+  {
+    "id": "hold-b19",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Hver tirsdag træner holdet udendørs og løb ti omgange om banen.",
+    "error_spans": [
+      {
+        "start_token": 6,
+        "end_token": 6,
+        "original": "løb",
+        "accepted_replacements": [
+          "løber"
+        ]
+      }
+    ],
+    "corrected": "Hver tirsdag træner holdet udendørs og løber ti omgange om banen.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"løb\" rettes til nutid, \"løber\", ikke datid."
+  },
+  {
+    "id": "hold-b20",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Om morgenen laver jeg kaffe og læste nyhederne på telefonen.",
+    "error_spans": [
+      {
+        "start_token": 6,
+        "end_token": 6,
+        "original": "læste",
+        "accepted_replacements": [
+          "læser"
+        ]
+      }
+    ],
+    "corrected": "Om morgenen laver jeg kaffe og læser nyhederne på telefonen.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"læste\" rettes til nutid, \"læser\", ikke datid."
+  },
+  {
+    "id": "hold-b21",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "Normalt renser vi akvariet hver måned og skiftede vandet helt.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "skiftede",
+        "accepted_replacements": [
+          "skifter"
+        ]
+      }
+    ],
+    "corrected": "Normalt renser vi akvariet hver måned og skifter vandet helt.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"skiftede\" rettes til nutid, \"skifter\", ikke datid."
+  },
+  {
+    "id": "hold-b22",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Hver vinter tager familien på skiferie og boede på det samme hotel.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 7,
+        "original": "boede",
+        "accepted_replacements": [
+          "bor"
+        ]
+      }
+    ],
+    "corrected": "Hver vinter tager familien på skiferie og bor på det samme hotel.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"boede\" rettes til nutid, \"bor\", ikke datid."
+  },
+  {
+    "id": "hold-b23",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Om eftermiddagen henter jeg børnene fra skole og lavede snack til dem.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "lavede",
+        "accepted_replacements": [
+          "laver"
+        ]
+      }
+    ],
+    "corrected": "Om eftermiddagen henter jeg børnene fra skole og laver snack til dem.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"lavede\" rettes til nutid, \"laver\", ikke datid."
+  },
+  {
+    "id": "hold-b24",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "For det meste arbejder Lise om natten og sov om dagen i stedet.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 8,
+        "original": "sov",
+        "accepted_replacements": [
+          "sover"
+        ]
+      }
+    ],
+    "corrected": "For det meste arbejder Lise om natten og sover om dagen i stedet.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"sov\" rettes til nutid, \"sover\", ikke datid."
+  },
+  {
+    "id": "hold-b25",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Hver måned betaler vi husleje og tjekkede kontoudtoget bagefter.",
+    "error_spans": [
+      {
+        "start_token": 6,
+        "end_token": 6,
+        "original": "tjekkede",
+        "accepted_replacements": [
+          "tjekker"
+        ]
+      }
+    ],
+    "corrected": "Hver måned betaler vi husleje og tjekker kontoudtoget bagefter.",
+    "note": "Teksten beskriver en vane eller et fast mønster i nutid; derfor skal \"tjekkede\" rettes til nutid, \"tjekker\", ikke datid."
+  },
+  {
+    "id": "hold-c01",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "I går mødte jeg min gamle ven, og vi har snakket i flere timer.",
+    "error_spans": [
+      {
+        "start_token": 9,
+        "end_token": 10,
+        "original": "har snakket",
+        "accepted_replacements": [
+          "snakkede"
+        ]
+      }
+    ],
+    "corrected": "I går mødte jeg min gamle ven, og vi snakkede i flere timer.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har snakket\" til \"snakkede\"."
+  },
+  {
+    "id": "hold-c02",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "Sidste uge besøgte vi museet, og vi har set mange spændende udstillinger.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 8,
+        "original": "har set",
+        "accepted_replacements": [
+          "så"
+        ]
+      }
+    ],
+    "corrected": "Sidste uge besøgte vi museet, og vi så mange spændende udstillinger.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har set\" til \"så\"."
+  },
+  {
+    "id": "hold-c03",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "For to år siden flyttede familien til Odense, og de har fundet et dejligt hus med det samme.",
+    "error_spans": [
+      {
+        "start_token": 10,
+        "end_token": 11,
+        "original": "har fundet",
+        "accepted_replacements": [
+          "fandt"
+        ]
+      }
+    ],
+    "corrected": "For to år siden flyttede familien til Odense, og de fandt et dejligt hus med det samme.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har fundet\" til \"fandt\"."
+  },
+  {
+    "id": "hold-c04",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "I onsdags holdt vi møde, og chefen har præsenteret det nye projekt.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 8,
+        "original": "har præsenteret",
+        "accepted_replacements": [
+          "præsenterede"
+        ]
+      }
+    ],
+    "corrected": "I onsdags holdt vi møde, og chefen præsenterede det nye projekt.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har præsenteret\" til \"præsenterede\"."
+  },
+  {
+    "id": "hold-c05",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "Sidste sommer rejste vi til Italien, og vi har besøgt Rom og Firenze.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 9,
+        "original": "har besøgt",
+        "accepted_replacements": [
+          "besøgte"
+        ]
+      }
+    ],
+    "corrected": "Sidste sommer rejste vi til Italien, og vi besøgte Rom og Firenze.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har besøgt\" til \"besøgte\"."
+  },
+  {
+    "id": "hold-c06",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "For en måned siden startede Søren i det nye job, og han har mødt mange nye kolleger.",
+    "error_spans": [
+      {
+        "start_token": 12,
+        "end_token": 13,
+        "original": "har mødt",
+        "accepted_replacements": [
+          "mødte"
+        ]
+      }
+    ],
+    "corrected": "For en måned siden startede Søren i det nye job, og han mødte mange nye kolleger.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har mødt\" til \"mødte\"."
+  },
+  {
+    "id": "hold-c07",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "I går aftes lavede jeg mad til hele familien, og alle har spist med god appetit.",
+    "error_spans": [
+      {
+        "start_token": 11,
+        "end_token": 12,
+        "original": "har spist",
+        "accepted_replacements": [
+          "spiste"
+        ]
+      }
+    ],
+    "corrected": "I går aftes lavede jeg mad til hele familien, og alle spiste med god appetit.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har spist\" til \"spiste\"."
+  },
+  {
+    "id": "hold-c08",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "Sidste weekend malede vi hele stuen, og det har taget hele lørdagen.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 9,
+        "original": "har taget",
+        "accepted_replacements": [
+          "tog"
+        ]
+      }
+    ],
+    "corrected": "Sidste weekend malede vi hele stuen, og det tog hele lørdagen.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har taget\" til \"tog\"."
+  },
+  {
+    "id": "hold-c09",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "For tre dage siden mistede jeg min pung, og politiet har fundet den i parken.",
+    "error_spans": [
+      {
+        "start_token": 10,
+        "end_token": 11,
+        "original": "har fundet",
+        "accepted_replacements": [
+          "fandt"
+        ]
+      }
+    ],
+    "corrected": "For tre dage siden mistede jeg min pung, og politiet fandt den i parken.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har fundet\" til \"fandt\"."
+  },
+  {
+    "id": "hold-c10",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "I mandags begyndte kurset, og underviseren har forklaret reglerne grundigt.",
+    "error_spans": [
+      {
+        "start_token": 6,
+        "end_token": 7,
+        "original": "har forklaret",
+        "accepted_replacements": [
+          "forklarede"
+        ]
+      }
+    ],
+    "corrected": "I mandags begyndte kurset, og underviseren forklarede reglerne grundigt.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har forklaret\" til \"forklarede\"."
+  },
+  {
+    "id": "hold-c11",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "Sidste år vandt holdet turneringen, og træneren har fejret det med hele holdet.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 8,
+        "original": "har fejret",
+        "accepted_replacements": [
+          "fejrede"
+        ]
+      }
+    ],
+    "corrected": "Sidste år vandt holdet turneringen, og træneren fejrede det med hele holdet.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har fejret\" til \"fejrede\"."
+  },
+  {
+    "id": "hold-c12",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "For en uge siden ankom gæsterne, og vi har vist dem hele byen.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 9,
+        "original": "har vist",
+        "accepted_replacements": [
+          "viste"
+        ]
+      }
+    ],
+    "corrected": "For en uge siden ankom gæsterne, og vi viste dem hele byen.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har vist\" til \"viste\"."
+  },
+  {
+    "id": "hold-c13",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "I går eftermiddags faldt Peter på cyklen, og lægen har undersøgt hans arm.",
+    "error_spans": [
+      {
+        "start_token": 9,
+        "end_token": 10,
+        "original": "har undersøgt",
+        "accepted_replacements": [
+          "undersøgte"
+        ]
+      }
+    ],
+    "corrected": "I går eftermiddags faldt Peter på cyklen, og lægen undersøgte hans arm.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har undersøgt\" til \"undersøgte\"."
+  },
+  {
+    "id": "hold-c14",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "Sidste tirsdag afleverede jeg opgaven, og læreren har rettet den samme eftermiddag.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 8,
+        "original": "har rettet",
+        "accepted_replacements": [
+          "rettede"
+        ]
+      }
+    ],
+    "corrected": "Sidste tirsdag afleverede jeg opgaven, og læreren rettede den samme eftermiddag.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har rettet\" til \"rettede\"."
+  },
+  {
+    "id": "hold-c15",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "For to uger siden solgte vi vores gamle bil, og køberen har hentet den samme dag.",
+    "error_spans": [
+      {
+        "start_token": 11,
+        "end_token": 12,
+        "original": "har hentet",
+        "accepted_replacements": [
+          "hentede"
+        ]
+      }
+    ],
+    "corrected": "For to uger siden solgte vi vores gamle bil, og køberen hentede den samme dag.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har hentet\" til \"hentede\"."
+  },
+  {
+    "id": "hold-c16",
+    "level": "C1",
+    "mode": "tense_consistency",
+    "original": "I går morges ringede alarmen klokken seks, og jeg har stået straks op.",
+    "error_spans": [
+      {
+        "start_token": 9,
+        "end_token": 10,
+        "original": "har stået",
+        "accepted_replacements": [
+          "stod"
+        ]
+      }
+    ],
+    "corrected": "I går morges ringede alarmen klokken seks, og jeg stod straks op.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har stået\" til \"stod\"."
+  },
+  {
+    "id": "hold-c17",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "Sidste fredag mødtes vi til frokost, og vi har talt om gamle minder.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 9,
+        "original": "har talt",
+        "accepted_replacements": [
+          "talte"
+        ]
+      }
+    ],
+    "corrected": "Sidste fredag mødtes vi til frokost, og vi talte om gamle minder.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har talt\" til \"talte\"."
+  },
+  {
+    "id": "hold-c18",
+    "level": "C1",
+    "mode": "tense_consistency",
+    "original": "For fem år siden byggede de et sommerhus, og hele familien har nydt den første sommer der sammen.",
+    "error_spans": [
+      {
+        "start_token": 11,
+        "end_token": 12,
+        "original": "har nydt",
+        "accepted_replacements": [
+          "nød"
+        ]
+      }
+    ],
+    "corrected": "For fem år siden byggede de et sommerhus, og hele familien nød den første sommer der sammen.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har nydt\" til \"nød\"."
+  },
+  {
+    "id": "hold-c19",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "I går aftes bagte min mor boller, og vi har smagt dem alle sammen.",
+    "error_spans": [
+      {
+        "start_token": 9,
+        "end_token": 10,
+        "original": "har smagt",
+        "accepted_replacements": [
+          "smagte"
+        ]
+      }
+    ],
+    "corrected": "I går aftes bagte min mor boller, og vi smagte dem alle sammen.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har smagt\" til \"smagte\"."
+  },
+  {
+    "id": "hold-c20",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "Sidste lørdag ryddede vi op i garagen, og vi har fundet mange gamle fotografier.",
+    "error_spans": [
+      {
+        "start_token": 9,
+        "end_token": 10,
+        "original": "har fundet",
+        "accepted_replacements": [
+          "fandt"
+        ]
+      }
+    ],
+    "corrected": "Sidste lørdag ryddede vi op i garagen, og vi fandt mange gamle fotografier.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har fundet\" til \"fandt\"."
+  },
+  {
+    "id": "hold-c21",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "I tirsdags mødte jeg naboen, og vi har diskuteret havearbejdet i lang tid.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 8,
+        "original": "har diskuteret",
+        "accepted_replacements": [
+          "diskuterede"
+        ]
+      }
+    ],
+    "corrected": "I tirsdags mødte jeg naboen, og vi diskuterede havearbejdet i lang tid.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har diskuteret\" til \"diskuterede\"."
+  },
+  {
+    "id": "hold-c22",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Sidste uge testede vi den nye opskrift, og familien har elsket resultatet.",
+    "error_spans": [
+      {
+        "start_token": 9,
+        "end_token": 10,
+        "original": "har elsket",
+        "accepted_replacements": [
+          "elskede"
+        ]
+      }
+    ],
+    "corrected": "Sidste uge testede vi den nye opskrift, og familien elskede resultatet.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har elsket\" til \"elskede\"."
+  },
+  {
+    "id": "hold-c23",
+    "level": "C1",
+    "mode": "tense_consistency",
+    "original": "For en måned siden begyndte jeg på et kursus, og underviseren har gennemgået det hele pensum den første dag.",
+    "error_spans": [
+      {
+        "start_token": 11,
+        "end_token": 12,
+        "original": "har gennemgået",
+        "accepted_replacements": [
+          "gennemgik"
+        ]
+      }
+    ],
+    "corrected": "For en måned siden begyndte jeg på et kursus, og underviseren gennemgik det hele pensum den første dag.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har gennemgået\" til \"gennemgik\"."
+  },
+  {
+    "id": "hold-c24",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "I går formiddags ankom håndværkerne, og de har repareret taget inden frokost.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 8,
+        "original": "har repareret",
+        "accepted_replacements": [
+          "reparerede"
+        ]
+      }
+    ],
+    "corrected": "I går formiddags ankom håndværkerne, og de reparerede taget inden frokost.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har repareret\" til \"reparerede\"."
+  },
+  {
+    "id": "hold-c25",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Sidste lørdag spillede vi brætspil, og børnene har vundet hver gang.",
+    "error_spans": [
+      {
+        "start_token": 7,
+        "end_token": 8,
+        "original": "har vundet",
+        "accepted_replacements": [
+          "vandt"
+        ]
+      }
+    ],
+    "corrected": "Sidste lørdag spillede vi brætspil, og børnene vandt hver gang.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har vundet\" til \"vandt\"."
+  },
+  {
+    "id": "hold-c26",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "For tre uger siden plantede vi grøntsager, og de har spiret allerede efter en uge.",
+    "error_spans": [
+      {
+        "start_token": 9,
+        "end_token": 10,
+        "original": "har spiret",
+        "accepted_replacements": [
+          "spirede"
+        ]
+      }
+    ],
+    "corrected": "For tre uger siden plantede vi grøntsager, og de spirede allerede efter en uge.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har spiret\" til \"spirede\"."
+  },
+  {
+    "id": "hold-c27",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "I onsdags mødte jeg lægen til kontrol, og hun har forklaret resultaterne tydeligt.",
+    "error_spans": [
+      {
+        "start_token": 9,
+        "end_token": 10,
+        "original": "har forklaret",
+        "accepted_replacements": [
+          "forklarede"
+        ]
+      }
+    ],
+    "corrected": "I onsdags mødte jeg lægen til kontrol, og hun forklarede resultaterne tydeligt.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har forklaret\" til \"forklarede\"."
+  },
+  {
+    "id": "hold-c28",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "Sidste sommer deltog vi i en konkurrence, og vores hold har vundet førstepræmien.",
+    "error_spans": [
+      {
+        "start_token": 10,
+        "end_token": 11,
+        "original": "har vundet",
+        "accepted_replacements": [
+          "vandt"
+        ]
+      }
+    ],
+    "corrected": "Sidste sommer deltog vi i en konkurrence, og vores hold vandt førstepræmien.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har vundet\" til \"vandt\"."
+  },
+  {
+    "id": "hold-c29",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "For en time siden kom posten, og jeg har åbnet alle pakkerne med det samme.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 9,
+        "original": "har åbnet",
+        "accepted_replacements": [
+          "åbnede"
+        ]
+      }
+    ],
+    "corrected": "For en time siden kom posten, og jeg åbnede alle pakkerne med det samme.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har åbnet\" til \"åbnede\"."
+  },
+  {
+    "id": "hold-c30",
+    "level": "C1",
+    "mode": "tense_consistency",
+    "original": "I går eftermiddags holdt vi generalforsamling, og formanden har præsenteret årsregnskabet.",
+    "error_spans": [
+      {
+        "start_token": 8,
+        "end_token": 9,
+        "original": "har præsenteret",
+        "accepted_replacements": [
+          "præsenterede"
+        ]
+      }
+    ],
+    "corrected": "I går eftermiddags holdt vi generalforsamling, og formanden præsenterede årsregnskabet.",
+    "note": "Et bestemt, afgrænset tidspunkt i fortiden kræver datid, ikke førnutid; derfor rettes \"har præsenteret\" til \"præsenterede\"."
+  },
+  {
+    "id": "hold-d01",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "Da gæsterne ankom, dækkede vi allerede bordet.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 3,
+        "original": "dækkede",
+        "accepted_replacements": [
+          "havde dækket"
+        ]
+      }
+    ],
+    "corrected": "Da gæsterne ankom, havde dækket vi allerede bordet.",
+    "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"dækkede\" til \"havde dækket\"."
+  },
+  {
+    "id": "hold-d02",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "Da filmen begyndte, fandt vi allerede vores pladser.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 3,
+        "original": "fandt",
+        "accepted_replacements": [
+          "havde fundet"
+        ]
+      }
+    ],
+    "corrected": "Da filmen begyndte, havde fundet vi allerede vores pladser.",
+    "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"fandt\" til \"havde fundet\"."
+  },
+  {
+    "id": "hold-d03",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "Da læreren kom ind, afsluttede eleverne allerede opgaven.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 4,
+        "original": "afsluttede",
+        "accepted_replacements": [
+          "havde afsluttet"
+        ]
+      }
+    ],
+    "corrected": "Da læreren kom ind, havde afsluttet eleverne allerede opgaven.",
+    "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"afsluttede\" til \"havde afsluttet\"."
+  },
+  {
+    "id": "hold-d04",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "Da toget kørte fra perronen, satte vi os allerede ned.",
+    "error_spans": [
+      {
+        "start_token": 5,
+        "end_token": 5,
+        "original": "satte",
+        "accepted_replacements": [
+          "havde sat"
+        ]
+      }
+    ],
+    "corrected": "Da toget kørte fra perronen, havde sat vi os allerede ned.",
+    "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"satte\" til \"havde sat\"."
+  },
+  {
+    "id": "hold-d05",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Da jeg vågnede, lavede min mor allerede morgenmad.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 3,
+        "original": "lavede",
+        "accepted_replacements": [
+          "havde lavet"
+        ]
+      }
+    ],
+    "corrected": "Da jeg vågnede, havde lavet min mor allerede morgenmad.",
+    "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"lavede\" til \"havde lavet\"."
+  },
+  {
+    "id": "hold-d06",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "Da chefen ringede, sendte jeg allerede rapporten af sted.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 3,
+        "original": "sendte",
+        "accepted_replacements": [
+          "havde sendt"
+        ]
+      }
+    ],
+    "corrected": "Da chefen ringede, havde sendt jeg allerede rapporten af sted.",
+    "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"sendte\" til \"havde sendt\"."
+  },
+  {
+    "id": "hold-d07",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Da bussen ankom, købte vi allerede billetterne.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 3,
+        "original": "købte",
+        "accepted_replacements": [
+          "havde købt"
+        ]
+      }
+    ],
+    "corrected": "Da bussen ankom, havde købt vi allerede billetterne.",
+    "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"købte\" til \"havde købt\"."
+  },
+  {
+    "id": "hold-d08",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "Da regnen stoppede, pakkede børnene allerede legetøjet sammen.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 3,
+        "original": "pakkede",
+        "accepted_replacements": [
+          "havde pakket"
+        ]
+      }
+    ],
+    "corrected": "Da regnen stoppede, havde pakket børnene allerede legetøjet sammen.",
+    "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"pakkede\" til \"havde pakket\"."
+  },
+  {
+    "id": "hold-d09",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "Da festen sluttede, ryddede værterne allerede op i køkkenet.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 3,
+        "original": "ryddede",
+        "accepted_replacements": [
+          "havde ryddet"
+        ]
+      }
+    ],
+    "corrected": "Da festen sluttede, havde ryddet værterne allerede op i køkkenet.",
+    "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"ryddede\" til \"havde ryddet\"."
+  },
+  {
+    "id": "hold-d10",
+    "level": "C1",
+    "mode": "tense_consistency",
+    "original": "Da solen stod op, forlod fiskerne allerede havnen.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 4,
+        "original": "forlod",
+        "accepted_replacements": [
+          "havde forladt"
+        ]
+      }
+    ],
+    "corrected": "Da solen stod op, havde forladt fiskerne allerede havnen.",
+    "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"forlod\" til \"havde forladt\"."
+  },
+  {
+    "id": "hold-d11",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "Da dommeren fløjtede af, scorede holdet allerede tre mål.",
+    "error_spans": [
+      {
+        "start_token": 4,
+        "end_token": 4,
+        "original": "scorede",
+        "accepted_replacements": [
+          "havde scoret"
+        ]
+      }
+    ],
+    "corrected": "Da dommeren fløjtede af, havde scoret holdet allerede tre mål.",
+    "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"scorede\" til \"havde scoret\"."
+  },
+  {
+    "id": "hold-d12",
+    "level": "B2",
+    "mode": "tense_consistency",
+    "original": "Da lægen kom ind på stuen, undersøgte sygeplejersken allerede patienten.",
+    "error_spans": [
+      {
+        "start_token": 6,
+        "end_token": 6,
+        "original": "undersøgte",
+        "accepted_replacements": [
+          "havde undersøgt"
+        ]
+      }
+    ],
+    "corrected": "Da lægen kom ind på stuen, havde undersøgt sygeplejersken allerede patienten.",
+    "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"undersøgte\" til \"havde undersøgt\"."
+  },
+  {
+    "id": "hold-d13",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Da jeg kom hjem fra arbejde, lavede min søn allerede sine lektier.",
+    "error_spans": [
+      {
+        "start_token": 6,
+        "end_token": 6,
+        "original": "lavede",
+        "accepted_replacements": [
+          "havde lavet"
+        ]
+      }
+    ],
+    "corrected": "Da jeg kom hjem fra arbejde, havde lavet min søn allerede sine lektier.",
+    "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"lavede\" til \"havde lavet\"."
+  },
+  {
+    "id": "hold-d14",
+    "level": "C1",
+    "mode": "tense_consistency",
+    "original": "Da brandvæsnet ankom, slukkede naboerne allerede det meste af ilden.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 3,
+        "original": "slukkede",
+        "accepted_replacements": [
+          "havde slukket"
+        ]
+      }
+    ],
+    "corrected": "Da brandvæsnet ankom, havde slukket naboerne allerede det meste af ilden.",
+    "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"slukkede\" til \"havde slukket\"."
+  },
+  {
+    "id": "hold-d15",
+    "level": "B1",
+    "mode": "tense_consistency",
+    "original": "Da flyet landede, hentede vi allerede bagagen.",
+    "error_spans": [
+      {
+        "start_token": 3,
+        "end_token": 3,
+        "original": "hentede",
+        "accepted_replacements": [
+          "havde hentet"
+        ]
+      }
+    ],
+    "corrected": "Da flyet landede, havde hentet vi allerede bagagen.",
+    "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"hentede\" til \"havde hentet\"."
+  }
+]

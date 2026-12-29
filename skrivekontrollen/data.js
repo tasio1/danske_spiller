@@ -10046,10 +10046,2268 @@
   ];
 
 
+  var SENTENCE_BOUNDARY = [
+    {
+      "id": "sb-splice-01",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "comma_splice",
+      "original": "Jeg kom for sent, bussen var forsinket.",
+      "options": [
+        "Jeg kom for sent, fordi bussen var forsinket.",
+        "Jeg kom for sent, bussen var forsinket.",
+        "Jeg kom for sent, selvom bussen var forsinket."
+      ],
+      "correct": "Jeg kom for sent, fordi bussen var forsinket.",
+      "note": "Komma splice rettes med en begrundende ledsætning (\"fordi\"); \"selvom\" ville betyde det modsatte (indrømmelse)."
+    },
+    {
+      "id": "sb-splice-02",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "comma_splice",
+      "original": "Hun var træt, hun gik tidligt i seng.",
+      "options": [
+        "Hun var træt, så hun gik tidligt i seng.",
+        "Hun var træt, hun gik tidligt i seng.",
+        "Hun var træt, men hun gik tidligt i seng."
+      ],
+      "correct": "Hun var træt, så hun gik tidligt i seng.",
+      "note": "\"så\" udtrykker konsekvens; \"men\" angiver forkert en modsætning, der ikke findes i sætningen."
+    },
+    {
+      "id": "sb-splice-03",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "comma_splice",
+      "original": "Det regnede, vi blev hjemme.",
+      "options": [
+        "Det regnede, så vi blev hjemme.",
+        "Det regnede, vi blev hjemme.",
+        "Det regnede, før vi blev hjemme."
+      ],
+      "correct": "Det regnede, så vi blev hjemme.",
+      "note": "\"så\" viser resultat; \"før\" skaber en tidslig betydning, der ikke giver mening her."
+    },
+    {
+      "id": "sb-splice-04",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "comma_splice",
+      "original": "Han var syg, han blev hjemme fra arbejde.",
+      "options": [
+        "Han var syg, så han blev hjemme fra arbejde.",
+        "Han var syg, han blev hjemme fra arbejde.",
+        "Han var syg, mens han blev hjemme fra arbejde."
+      ],
+      "correct": "Han var syg, så han blev hjemme fra arbejde.",
+      "note": "\"mens\" beskriver samtidighed, ikke årsag-virkning; det giver ikke mening her."
+    },
+    {
+      "id": "sb-splice-05",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "comma_splice",
+      "original": "Vi skyndte os, toget kørte om to minutter.",
+      "options": [
+        "Vi skyndte os, fordi toget kørte om to minutter.",
+        "Vi skyndte os, toget kørte om to minutter.",
+        "Vi skyndte os, efter toget kørte om to minutter."
+      ],
+      "correct": "Vi skyndte os, fordi toget kørte om to minutter.",
+      "note": "\"efter\" vender rækkefølgen om; grunden til at skynde sig var toget, ikke en senere handling."
+    },
+    {
+      "id": "sb-splice-06",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "comma_splice",
+      "original": "Hun smilede, hun var glad for nyheden.",
+      "options": [
+        "Hun smilede, fordi hun var glad for nyheden.",
+        "Hun smilede, hun var glad for nyheden.",
+        "Hun smilede, selvom hun var glad for nyheden."
+      ],
+      "correct": "Hun smilede, fordi hun var glad for nyheden.",
+      "note": "\"selvom\" indebærer en modsætning; her er der ingen modsætning mellem at smile og at være glad."
+    },
+    {
+      "id": "sb-splice-07",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "comma_splice",
+      "original": "Det var mørkt, vi tændte lyset.",
+      "options": [
+        "Det var mørkt, så vi tændte lyset.",
+        "Det var mørkt, vi tændte lyset.",
+        "Det var mørkt, fordi vi tændte lyset."
+      ],
+      "correct": "Det var mørkt, så vi tændte lyset.",
+      "note": "\"fordi\" vender årsag og virkning om; mørket er årsagen, ikke en følge af at tænde lys."
+    },
+    {
+      "id": "sb-splice-08",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "comma_splice",
+      "original": "Bussen var forsinket, jeg kom for sent til mødet.",
+      "options": [
+        "Bussen var forsinket, så jeg kom for sent til mødet.",
+        "Bussen var forsinket, jeg kom for sent til mødet.",
+        "Bussen var forsinket, men jeg kom for sent til mødet."
+      ],
+      "correct": "Bussen var forsinket, så jeg kom for sent til mødet.",
+      "note": "Der er ingen modsætning her, kun en konsekvens."
+    },
+    {
+      "id": "sb-splice-09",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "comma_splice",
+      "original": "Han glemte paraplyen, han blev våd.",
+      "options": [
+        "Han glemte paraplyen, så han blev våd.",
+        "Han glemte paraplyen, han blev våd.",
+        "Han glemte paraplyen, før han blev våd."
+      ],
+      "correct": "Han glemte paraplyen, så han blev våd.",
+      "note": "\"før\" antyder forkert rækkefølge; at glemme paraplyen er årsagen til at blive våd."
+    },
+    {
+      "id": "sb-splice-10",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "comma_splice",
+      "original": "Vi havde ikke penge nok, vi tog ikke på ferie.",
+      "options": [
+        "Vi havde ikke penge nok, så vi tog ikke på ferie.",
+        "Vi havde ikke penge nok, vi tog ikke på ferie.",
+        "Vi havde ikke penge nok, selvom vi tog ikke på ferie."
+      ],
+      "correct": "Vi havde ikke penge nok, så vi tog ikke på ferie.",
+      "note": "\"selvom\" ville betyde, at de tog på ferie alligevel, hvilket modsiger sætningen."
+    },
+    {
+      "id": "sb-splice-11",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "comma_splice",
+      "original": "Hun øvede hver dag, hun blev bedre til klaver.",
+      "options": [
+        "Hun øvede hver dag, så hun blev bedre til klaver.",
+        "Hun øvede hver dag, hun blev bedre til klaver.",
+        "Hun øvede hver dag, fordi hun blev bedre til klaver."
+      ],
+      "correct": "Hun øvede hver dag, så hun blev bedre til klaver.",
+      "note": "\"fordi\" vender årsag og virkning om; øvelsen er årsagen til forbedringen."
+    },
+    {
+      "id": "sb-splice-12",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "comma_splice",
+      "original": "Vejret var godt, vi gik en lang tur.",
+      "options": [
+        "Vejret var godt, så vi gik en lang tur.",
+        "Vejret var godt, vi gik en lang tur.",
+        "Vejret var godt, mens vi gik en lang tur."
+      ],
+      "correct": "Vejret var godt, så vi gik en lang tur.",
+      "note": "\"mens\" beskriver kun samtidighed og udtrykker ikke, at det gode vejr var grunden til turen."
+    },
+    {
+      "id": "sb-splice-13",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "comma_splice",
+      "original": "Han havde glemt sin telefon, han kunne ikke ringe.",
+      "options": [
+        "Han havde glemt sin telefon, så han kunne ikke ringe.",
+        "Han havde glemt sin telefon, han kunne ikke ringe.",
+        "Han havde glemt sin telefon, men han kunne ikke ringe."
+      ],
+      "correct": "Han havde glemt sin telefon, så han kunne ikke ringe.",
+      "note": "Der er ingen modsætning, kun en følge."
+    },
+    {
+      "id": "sb-splice-14",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "comma_splice",
+      "original": "Hun var allergisk over for katte, hun kunne ikke besøge sin veninde.",
+      "options": [
+        "Hun var allergisk over for katte, så hun kunne ikke besøge sin veninde.",
+        "Hun var allergisk over for katte, hun kunne ikke besøge sin veninde.",
+        "Hun var allergisk over for katte, selvom hun kunne ikke besøge sin veninde."
+      ],
+      "correct": "Hun var allergisk over for katte, så hun kunne ikke besøge sin veninde.",
+      "note": "\"selvom\" ville betyde, at hun alligevel besøgte veninden, hvilket er forkert."
+    },
+    {
+      "id": "sb-splice-15",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "comma_splice",
+      "original": "Prisen steg, færre kunder købte produktet.",
+      "options": [
+        "Prisen steg, så færre kunder købte produktet.",
+        "Prisen steg, færre kunder købte produktet.",
+        "Prisen steg, før færre kunder købte produktet."
+      ],
+      "correct": "Prisen steg, så færre kunder købte produktet.",
+      "note": "\"før\" vender rækkefølgen; prisstigningen er årsagen til det faldende salg."
+    },
+    {
+      "id": "sb-splice-16",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "comma_splice",
+      "original": "Motoren brød sammen, vi måtte stoppe midt på motorvejen.",
+      "options": [
+        "Motoren brød sammen, så vi måtte stoppe midt på motorvejen.",
+        "Motoren brød sammen, vi måtte stoppe midt på motorvejen.",
+        "Motoren brød sammen, mens vi måtte stoppe midt på motorvejen."
+      ],
+      "correct": "Motoren brød sammen, så vi måtte stoppe midt på motorvejen.",
+      "note": "\"mens\" angiver samtidighed og dækker ikke årsagssammenhængen."
+    },
+    {
+      "id": "sb-splice-17",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "comma_splice",
+      "original": "Hun fik frynsegoder, hun var glad for sit nye job.",
+      "options": [
+        "Hun fik frynsegoder, så hun var glad for sit nye job.",
+        "Hun fik frynsegoder, hun var glad for sit nye job.",
+        "Hun fik frynsegoder, fordi hun var glad for sit nye job."
+      ],
+      "correct": "Hun fik frynsegoder, så hun var glad for sit nye job.",
+      "note": "\"fordi\" vender årsag og virkning om."
+    },
+    {
+      "id": "sb-splice-18",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "comma_splice",
+      "original": "Det var koldt udenfor, børnene legede inde hele dagen.",
+      "options": [
+        "Det var koldt udenfor, så børnene legede inde hele dagen.",
+        "Det var koldt udenfor, børnene legede inde hele dagen.",
+        "Det var koldt udenfor, selvom børnene legede inde hele dagen."
+      ],
+      "correct": "Det var koldt udenfor, så børnene legede inde hele dagen.",
+      "note": "\"selvom\" giver en forkert modsætning; der er en klar årsagssammenhæng."
+    },
+    {
+      "id": "sb-splice-19",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "comma_splice",
+      "original": "Han manglede erfaring, han fik ikke jobbet.",
+      "options": [
+        "Han manglede erfaring, så han fik ikke jobbet.",
+        "Han manglede erfaring, han fik ikke jobbet.",
+        "Han manglede erfaring, men han fik ikke jobbet."
+      ],
+      "correct": "Han manglede erfaring, så han fik ikke jobbet.",
+      "note": "Ingen modsætning, kun en følge."
+    },
+    {
+      "id": "sb-splice-20",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "comma_splice",
+      "original": "Toget var forsinket en time, mange passagerer missede deres forbindelse.",
+      "options": [
+        "Toget var forsinket en time, så mange passagerer missede deres forbindelse.",
+        "Toget var forsinket en time, mange passagerer missede deres forbindelse.",
+        "Toget var forsinket en time, før mange passagerer missede deres forbindelse."
+      ],
+      "correct": "Toget var forsinket en time, så mange passagerer missede deres forbindelse.",
+      "note": "\"før\" vender rækkefølgen om; forsinkelsen er årsagen."
+    },
+    {
+      "id": "sb-splice-21",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "comma_splice",
+      "original": "Hun læste bogen to gange, hun forstod den stadig ikke.",
+      "options": [
+        "Hun læste bogen to gange, men hun forstod den stadig ikke.",
+        "Hun læste bogen to gange, hun forstod den stadig ikke.",
+        "Hun læste bogen to gange, så hun forstod den stadig ikke."
+      ],
+      "correct": "Hun læste bogen to gange, men hun forstod den stadig ikke.",
+      "note": "Her er der en modsætning (hun læste den, men forstod den alligevel ikke), ikke en logisk følge."
+    },
+    {
+      "id": "sb-splice-22",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "comma_splice",
+      "original": "Han var træt af at vente, han gik hjem uden at sige farvel.",
+      "options": [
+        "Han var træt af at vente, så han gik hjem uden at sige farvel.",
+        "Han var træt af at vente, han gik hjem uden at sige farvel.",
+        "Han var træt af at vente, selvom han gik hjem uden at sige farvel."
+      ],
+      "correct": "Han var træt af at vente, så han gik hjem uden at sige farvel.",
+      "note": "\"selvom\" giver en forkert modsætning; det er en direkte følge."
+    },
+    {
+      "id": "sb-splice-23",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "comma_splice",
+      "original": "Firmaet tabte penge i tre år, de måtte fyre halvdelen af de ansatte.",
+      "options": [
+        "Firmaet tabte penge i tre år, så de måtte fyre halvdelen af de ansatte.",
+        "Firmaet tabte penge i tre år, de måtte fyre halvdelen af de ansatte.",
+        "Firmaet tabte penge i tre år, mens de måtte fyre halvdelen af de ansatte."
+      ],
+      "correct": "Firmaet tabte penge i tre år, så de måtte fyre halvdelen af de ansatte.",
+      "note": "\"mens\" angiver samtidighed, ikke den årsagssammenhæng, sætningen beskriver."
+    },
+    {
+      "id": "sb-splice-24",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "comma_splice",
+      "original": "Hun sagde undskyld, han blev ikke vred længere.",
+      "options": [
+        "Hun sagde undskyld, så han blev ikke vred længere.",
+        "Hun sagde undskyld, han blev ikke vred længere.",
+        "Hun sagde undskyld, fordi han blev ikke vred længere."
+      ],
+      "correct": "Hun sagde undskyld, så han blev ikke vred længere.",
+      "note": "\"fordi\" vender årsag og virkning om."
+    },
+    {
+      "id": "sb-runon-01",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "run_on",
+      "original": "Jeg stod op klokken seks jeg lavede morgenmad til hele familien.",
+      "options": [
+        "Jeg stod op klokken seks. Jeg lavede morgenmad til hele familien.",
+        "Jeg stod op klokken seks jeg lavede morgenmad til hele familien.",
+        "Jeg stod op klokken seks jeg lavede. Morgenmad til hele familien."
+      ],
+      "correct": "Jeg stod op klokken seks. Jeg lavede morgenmad til hele familien.",
+      "note": "En løbende sætning deles mellem to selvstændige helsætninger, ikke midt i et led."
+    },
+    {
+      "id": "sb-runon-02",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "run_on",
+      "original": "Hun arbejdede hele natten hun var udmattet om morgenen.",
+      "options": [
+        "Hun arbejdede hele natten. Hun var udmattet om morgenen.",
+        "Hun arbejdede hele natten hun var udmattet om morgenen.",
+        "Hun arbejdede hele natten hun. Var udmattet om morgenen."
+      ],
+      "correct": "Hun arbejdede hele natten. Hun var udmattet om morgenen.",
+      "note": "Punktummet skal stå mellem to hele sætninger, ikke mellem subjekt og verbum."
+    },
+    {
+      "id": "sb-runon-03",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "run_on",
+      "original": "Vi gik en tur i skoven vi så tre rådyr.",
+      "options": [
+        "Vi gik en tur i skoven. Vi så tre rådyr.",
+        "Vi gik en tur i skoven vi så tre rådyr.",
+        "Vi gik en tur i. Skoven vi så tre rådyr."
+      ],
+      "correct": "Vi gik en tur i skoven. Vi så tre rådyr.",
+      "note": "Sætningsgrænsen skal ligge, hvor den første helsætning slutter."
+    },
+    {
+      "id": "sb-runon-04",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "run_on",
+      "original": "Han ringede til sin mor hun var ikke hjemme.",
+      "options": [
+        "Han ringede til sin mor. Hun var ikke hjemme.",
+        "Han ringede til sin mor hun var ikke hjemme.",
+        "Han ringede til sin. Mor hun var ikke hjemme."
+      ],
+      "correct": "Han ringede til sin mor. Hun var ikke hjemme.",
+      "note": "Man kan ikke dele en sætning midt i et navneord og dets bestemmelse."
+    },
+    {
+      "id": "sb-runon-05",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "run_on",
+      "original": "Butikken lukkede klokken fem vi nåede lige at handle ind.",
+      "options": [
+        "Butikken lukkede klokken fem. Vi nåede lige at handle ind.",
+        "Butikken lukkede klokken fem vi nåede lige at handle ind.",
+        "Butikken lukkede klokken. Fem vi nåede lige at handle ind."
+      ],
+      "correct": "Butikken lukkede klokken fem. Vi nåede lige at handle ind.",
+      "note": "Tidsangivelsen hører til den første sætning og skal ikke adskilles fra verbet."
+    },
+    {
+      "id": "sb-runon-06",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "run_on",
+      "original": "Det begyndte at regne vi løb hjem så hurtigt vi kunne.",
+      "options": [
+        "Det begyndte at regne. Vi løb hjem så hurtigt vi kunne.",
+        "Det begyndte at regne vi løb hjem så hurtigt vi kunne.",
+        "Det begyndte at. Regne vi løb hjem så hurtigt vi kunne."
+      ],
+      "correct": "Det begyndte at regne. Vi løb hjem så hurtigt vi kunne.",
+      "note": "Det finitte verbum og dets styrelse hører sammen og må ikke adskilles af et punktum."
+    },
+    {
+      "id": "sb-runon-07",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "run_on",
+      "original": "Hun studerede medicin i fem år hun blev endelig læge.",
+      "options": [
+        "Hun studerede medicin i fem år. Hun blev endelig læge.",
+        "Hun studerede medicin i fem år hun blev endelig læge.",
+        "Hun studerede medicin i fem. År hun blev endelig læge."
+      ],
+      "correct": "Hun studerede medicin i fem år. Hun blev endelig læge.",
+      "note": "Et talord og dets efterfølgende navneord hører sammen."
+    },
+    {
+      "id": "sb-runon-08",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "run_on",
+      "original": "Drengen tabte sin bold den rullede ud på vejen.",
+      "options": [
+        "Drengen tabte sin bold. Den rullede ud på vejen.",
+        "Drengen tabte sin bold den rullede ud på vejen.",
+        "Drengen tabte sin. Bold den rullede ud på vejen."
+      ],
+      "correct": "Drengen tabte sin bold. Den rullede ud på vejen.",
+      "note": "Subjekt og objekt hører til samme helsætning."
+    },
+    {
+      "id": "sb-runon-09",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "run_on",
+      "original": "Vi ventede i en time toget kom aldrig.",
+      "options": [
+        "Vi ventede i en time. Toget kom aldrig.",
+        "Vi ventede i en time toget kom aldrig.",
+        "Vi ventede i en. Time toget kom aldrig."
+      ],
+      "correct": "Vi ventede i en time. Toget kom aldrig.",
+      "note": "Tidsudtrykket \"en time\" må ikke splittes."
+    },
+    {
+      "id": "sb-runon-10",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "run_on",
+      "original": "Hun lavede kaffe til alle gæsterne drak den med glæde.",
+      "options": [
+        "Hun lavede kaffe til alle. Gæsterne drak den med glæde.",
+        "Hun lavede kaffe til alle gæsterne drak den med glæde.",
+        "Hun lavede kaffe til. Alle gæsterne drak den med glæde."
+      ],
+      "correct": "Hun lavede kaffe til alle. Gæsterne drak den med glæde.",
+      "note": "Sætningsgrænsen skal falde efter en hel helsætning, ikke midt i en præpositionsforbindelse."
+    },
+    {
+      "id": "sb-runon-11",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "run_on",
+      "original": "Han skrev et langt brev han sendte det aldrig.",
+      "options": [
+        "Han skrev et langt brev. Han sendte det aldrig.",
+        "Han skrev et langt brev han sendte det aldrig.",
+        "Han skrev et langt. Brev han sendte det aldrig."
+      ],
+      "correct": "Han skrev et langt brev. Han sendte det aldrig.",
+      "note": "Adjektiv og navneord hører sammen og må ikke skilles af et punktum."
+    },
+    {
+      "id": "sb-runon-12",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "run_on",
+      "original": "Familien flyttede til Aarhus børnene startede i ny skole.",
+      "options": [
+        "Familien flyttede til Aarhus. Børnene startede i ny skole.",
+        "Familien flyttede til Aarhus børnene startede i ny skole.",
+        "Familien flyttede til. Aarhus børnene startede i ny skole."
+      ],
+      "correct": "Familien flyttede til Aarhus. Børnene startede i ny skole.",
+      "note": "Stedsangivelsen hører til den første sætning."
+    },
+    {
+      "id": "sb-runon-13",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "run_on",
+      "original": "Hun mistede sit job hun søgte straks nyt arbejde.",
+      "options": [
+        "Hun mistede sit job. Hun søgte straks nyt arbejde.",
+        "Hun mistede sit job hun søgte straks nyt arbejde.",
+        "Hun mistede sit. Job hun søgte straks nyt arbejde."
+      ],
+      "correct": "Hun mistede sit job. Hun søgte straks nyt arbejde.",
+      "note": "Possessivt pronomen og det tilhørende navneord hører sammen."
+    },
+    {
+      "id": "sb-runon-14",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "run_on",
+      "original": "Vejret blev dårligt vi aflyste grillfesten.",
+      "options": [
+        "Vejret blev dårligt. Vi aflyste grillfesten.",
+        "Vejret blev dårligt vi aflyste grillfesten.",
+        "Vejret blev. Dårligt vi aflyste grillfesten."
+      ],
+      "correct": "Vejret blev dårligt. Vi aflyste grillfesten.",
+      "note": "Finit verbum og dets prædikativ hører sammen."
+    },
+    {
+      "id": "sb-runon-15",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "run_on",
+      "original": "Han øvede sig hver dag han vandt til sidst konkurrencen.",
+      "options": [
+        "Han øvede sig hver dag. Han vandt til sidst konkurrencen.",
+        "Han øvede sig hver dag han vandt til sidst konkurrencen.",
+        "Han øvede sig hver. Dag han vandt til sidst konkurrencen."
+      ],
+      "correct": "Han øvede sig hver dag. Han vandt til sidst konkurrencen.",
+      "note": "Adjektivet \"hver\" hører sammen med det efterfølgende navneord."
+    },
+    {
+      "id": "sb-runon-16",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "run_on",
+      "original": "Hunden gøede hele natten naboerne klagede til sidst.",
+      "options": [
+        "Hunden gøede hele natten. Naboerne klagede til sidst.",
+        "Hunden gøede hele natten naboerne klagede til sidst.",
+        "Hunden gøede hele. Natten naboerne klagede til sidst."
+      ],
+      "correct": "Hunden gøede hele natten. Naboerne klagede til sidst.",
+      "note": "Adjektiv og navneord i tidsudtrykket hører sammen."
+    },
+    {
+      "id": "sb-runon-17",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "run_on",
+      "original": "Vi mistede forbindelsen midtvejs i samtalen hun ringede aldrig tilbage.",
+      "options": [
+        "Vi mistede forbindelsen midtvejs i samtalen. Hun ringede aldrig tilbage.",
+        "Vi mistede forbindelsen midtvejs i samtalen hun ringede aldrig tilbage.",
+        "Vi mistede forbindelsen midtvejs i. Samtalen hun ringede aldrig tilbage."
+      ],
+      "correct": "Vi mistede forbindelsen midtvejs i samtalen. Hun ringede aldrig tilbage.",
+      "note": "Præpositionsleddet hører sammen med sit styrelsesord."
+    },
+    {
+      "id": "sb-runon-18",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "run_on",
+      "original": "Han glemte sin kode han måtte nulstille sin adgangskonto.",
+      "options": [
+        "Han glemte sin kode. Han måtte nulstille sin adgangskonto.",
+        "Han glemte sin kode han måtte nulstille sin adgangskonto.",
+        "Han glemte sin. Kode han måtte nulstille sin adgangskonto."
+      ],
+      "correct": "Han glemte sin kode. Han måtte nulstille sin adgangskonto.",
+      "note": "Possessivt pronomen og navneord hører sammen."
+    },
+    {
+      "id": "sb-runon-19",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "run_on",
+      "original": "Prisen på benzin steg markant mange valgte at cykle til arbejde i stedet.",
+      "options": [
+        "Prisen på benzin steg markant. Mange valgte at cykle til arbejde i stedet.",
+        "Prisen på benzin steg markant mange valgte at cykle til arbejde i stedet.",
+        "Prisen på benzin steg. Markant mange valgte at cykle til arbejde i stedet."
+      ],
+      "correct": "Prisen på benzin steg markant. Mange valgte at cykle til arbejde i stedet.",
+      "note": "Adverbiet \"markant\" hører til den første helsætning og kan ikke flyttes til den næste."
+    },
+    {
+      "id": "sb-runon-20",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "run_on",
+      "original": "Byrådet vedtog den nye plan borgerne protesterede alligevel.",
+      "options": [
+        "Byrådet vedtog den nye plan. Borgerne protesterede alligevel.",
+        "Byrådet vedtog den nye plan borgerne protesterede alligevel.",
+        "Byrådet vedtog den nye. Plan borgerne protesterede alligevel."
+      ],
+      "correct": "Byrådet vedtog den nye plan. Borgerne protesterede alligevel.",
+      "note": "Adjektiv og navneord hører sammen."
+    },
+    {
+      "id": "sb-runon-21",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "run_on",
+      "original": "Hun pakkede kufferten aftenen før hun nåede flyet med et kvarter tilbage.",
+      "options": [
+        "Hun pakkede kufferten aftenen før. Hun nåede flyet med et kvarter tilbage.",
+        "Hun pakkede kufferten aftenen før hun nåede flyet med et kvarter tilbage.",
+        "Hun pakkede kufferten aftenen. Før hun nåede flyet med et kvarter tilbage."
+      ],
+      "correct": "Hun pakkede kufferten aftenen før. Hun nåede flyet med et kvarter tilbage.",
+      "note": "Tidsadverbiet \"før\" hører til den første sætning her og må ikke rykkes over i den næste."
+    },
+    {
+      "id": "sb-runon-22",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "run_on",
+      "original": "Computeren gik ned midt i præsentationen han måtte starte forfra.",
+      "options": [
+        "Computeren gik ned midt i præsentationen. Han måtte starte forfra.",
+        "Computeren gik ned midt i præsentationen han måtte starte forfra.",
+        "Computeren gik ned midt i. Præsentationen han måtte starte forfra."
+      ],
+      "correct": "Computeren gik ned midt i præsentationen. Han måtte starte forfra.",
+      "note": "Præpositionsleddet hører sammen med sit styrelsesord."
+    },
+    {
+      "id": "sb-runon-23",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "run_on",
+      "original": "Vi stod i kø i tre kvarter billetterne var udsolgt da vi nåede frem.",
+      "options": [
+        "Vi stod i kø i tre kvarter. Billetterne var udsolgt, da vi nåede frem.",
+        "Vi stod i kø i tre kvarter billetterne var udsolgt da vi nåede frem.",
+        "Vi stod i kø i tre. Kvarter billetterne var udsolgt da vi nåede frem."
+      ],
+      "correct": "Vi stod i kø i tre kvarter. Billetterne var udsolgt, da vi nåede frem.",
+      "note": "Talordet og det tilhørende navneord hører sammen."
+    },
+    {
+      "id": "sb-frag-01",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "fragment",
+      "original": "Hun elsker at rejse. Og opleve nye kulturer.",
+      "options": [
+        "Hun elsker at rejse og opleve nye kulturer.",
+        "Hun elsker at rejse. Og opleve nye kulturer.",
+        "Hun elsker at rejse, og opleve nye kulturer."
+      ],
+      "correct": "Hun elsker at rejse og opleve nye kulturer.",
+      "note": "Der sættes ikke komma foran \"og\", når det forbinder to udsagnsled, der deler samme subjekt og \"at\"; sætningen er ikke to selvstændige helsætninger."
+    },
+    {
+      "id": "sb-frag-02",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "fragment",
+      "original": "Han håber at bestå eksamen. Og komme videre på studiet.",
+      "options": [
+        "Han håber at bestå eksamen og komme videre på studiet.",
+        "Han håber at bestå eksamen. Og komme videre på studiet.",
+        "Han håber at bestå eksamen, og komme videre på studiet."
+      ],
+      "correct": "Han håber at bestå eksamen og komme videre på studiet.",
+      "note": "Fragmentet er del af samme \"at\"-konstruktion og skal ikke stå som egen sætning eller med komma foran \"og\"."
+    },
+    {
+      "id": "sb-frag-03",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "fragment",
+      "original": "Vi planlægger at male stuen. Og skifte gulvet i weekenden.",
+      "options": [
+        "Vi planlægger at male stuen og skifte gulvet i weekenden.",
+        "Vi planlægger at male stuen. Og skifte gulvet i weekenden.",
+        "Vi planlægger at male stuen, og skifte gulvet i weekenden."
+      ],
+      "correct": "Vi planlægger at male stuen og skifte gulvet i weekenden.",
+      "note": "To udsagnsled under samme \"at\" hører til én helsætning uden komma foran \"og\"."
+    },
+    {
+      "id": "sb-frag-04",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "fragment",
+      "original": "De håber at tage på ferie. Og besøge familien i Spanien.",
+      "options": [
+        "De håber at tage på ferie og besøge familien i Spanien.",
+        "De håber at tage på ferie. Og besøge familien i Spanien.",
+        "De håber at tage på ferie, og besøge familien i Spanien."
+      ],
+      "correct": "De håber at tage på ferie og besøge familien i Spanien.",
+      "note": "Fragmentet hører sammen med hovedsætningen og skal ikke adskilles af punktum eller komma."
+    },
+    {
+      "id": "sb-frag-05",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "fragment",
+      "original": "Hun drømmer om at lære fransk. Og bo i udlandet et år.",
+      "options": [
+        "Hun drømmer om at lære fransk og bo i udlandet et år.",
+        "Hun drømmer om at lære fransk. Og bo i udlandet et år.",
+        "Hun drømmer om at lære fransk, og bo i udlandet et år."
+      ],
+      "correct": "Hun drømmer om at lære fransk og bo i udlandet et år.",
+      "note": "De to udsagnsled deler samme \"om at\"-konstruktion og må ikke splittes."
+    },
+    {
+      "id": "sb-frag-06",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "fragment",
+      "original": "De besluttede at spare op. Og købe en lejlighed næste år.",
+      "options": [
+        "De besluttede at spare op og købe en lejlighed næste år.",
+        "De besluttede at spare op. Og købe en lejlighed næste år.",
+        "De besluttede at spare op, og købe en lejlighed næste år."
+      ],
+      "correct": "De besluttede at spare op og købe en lejlighed næste år.",
+      "note": "Udsagnsleddene hører sammen under samme \"at\" og skal ikke adskilles."
+    },
+    {
+      "id": "sb-frag-07",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "fragment",
+      "original": "Hun nyder at lave mad. Og bage brød i weekenden.",
+      "options": [
+        "Hun nyder at lave mad og bage brød i weekenden.",
+        "Hun nyder at lave mad. Og bage brød i weekenden.",
+        "Hun nyder at lave mad, og bage brød i weekenden."
+      ],
+      "correct": "Hun nyder at lave mad og bage brød i weekenden.",
+      "note": "To sideordnede udsagnsled under samme \"at\" udgør én helsætning."
+    },
+    {
+      "id": "sb-frag-08",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "fragment",
+      "original": "Han trænede for at vinde konkurrencen. Og gøre sin familie stolt.",
+      "options": [
+        "Han trænede for at vinde konkurrencen og gøre sin familie stolt.",
+        "Han trænede for at vinde konkurrencen. Og gøre sin familie stolt.",
+        "Han trænede for at vinde konkurrencen, og gøre sin familie stolt."
+      ],
+      "correct": "Han trænede for at vinde konkurrencen og gøre sin familie stolt.",
+      "note": "Fragmentet hører til \"for at\"-konstruktionen og skal ikke stå alene."
+    },
+    {
+      "id": "sb-frag-09",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "fragment",
+      "original": "Hun håber at skrive en bog. Og udgive den selv.",
+      "options": [
+        "Hun håber at skrive en bog og udgive den selv.",
+        "Hun håber at skrive en bog. Og udgive den selv.",
+        "Hun håber at skrive en bog, og udgive den selv."
+      ],
+      "correct": "Hun håber at skrive en bog og udgive den selv.",
+      "note": "De to udsagnsled hører sammen under samme \"at\"."
+    },
+    {
+      "id": "sb-frag-10",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "fragment",
+      "original": "De overvejer at flytte til udlandet. Og finde nyt arbejde der.",
+      "options": [
+        "De overvejer at flytte til udlandet og finde nyt arbejde der.",
+        "De overvejer at flytte til udlandet. Og finde nyt arbejde der.",
+        "De overvejer at flytte til udlandet, og finde nyt arbejde der."
+      ],
+      "correct": "De overvejer at flytte til udlandet og finde nyt arbejde der.",
+      "note": "Fragmentet er ikke en selvstændig helsætning, men del af samme konstruktion."
+    },
+    {
+      "id": "sb-frag-11",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "fragment",
+      "original": "Han ønsker at sælge huset. Og rejse jorden rundt.",
+      "options": [
+        "Han ønsker at sælge huset og rejse jorden rundt.",
+        "Han ønsker at sælge huset. Og rejse jorden rundt.",
+        "Han ønsker at sælge huset, og rejse jorden rundt."
+      ],
+      "correct": "Han ønsker at sælge huset og rejse jorden rundt.",
+      "note": "To udsagnsled under samme \"at\" skal skrives som én helsætning."
+    },
+    {
+      "id": "sb-frag-12",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "fragment",
+      "original": "Hun planlægger at åbne egen butik. Og sælge hjemmelavede smykker.",
+      "options": [
+        "Hun planlægger at åbne egen butik og sælge hjemmelavede smykker.",
+        "Hun planlægger at åbne egen butik. Og sælge hjemmelavede smykker.",
+        "Hun planlægger at åbne egen butik, og sælge hjemmelavede smykker."
+      ],
+      "correct": "Hun planlægger at åbne egen butik og sælge hjemmelavede smykker.",
+      "note": "Fragmentet hører til \"at\"-konstruktionen og må ikke splittes fra den."
+    },
+    {
+      "id": "sb-frag-13",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "fragment",
+      "original": "Han håber at blive færdig med uddannelsen. Og søge job i udlandet.",
+      "options": [
+        "Han håber at blive færdig med uddannelsen og søge job i udlandet.",
+        "Han håber at blive færdig med uddannelsen. Og søge job i udlandet.",
+        "Han håber at blive færdig med uddannelsen, og søge job i udlandet."
+      ],
+      "correct": "Han håber at blive færdig med uddannelsen og søge job i udlandet.",
+      "note": "De to udsagnsled hører sammen under samme \"at\"."
+    },
+    {
+      "id": "sb-frag-14",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "fragment",
+      "original": "Hun skal til at tage kørekort. Og købe sin første bil.",
+      "options": [
+        "Hun skal til at tage kørekort og købe sin første bil.",
+        "Hun skal til at tage kørekort. Og købe sin første bil.",
+        "Hun skal til at tage kørekort, og købe sin første bil."
+      ],
+      "correct": "Hun skal til at tage kørekort og købe sin første bil.",
+      "note": "Fragmentet er del af samme konstruktion og skal ikke stå som egen sætning."
+    },
+    {
+      "id": "sb-frag-15",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "fragment",
+      "original": "De besluttede at lære at svømme. Og deltage i en triatlon.",
+      "options": [
+        "De besluttede at lære at svømme og deltage i en triatlon.",
+        "De besluttede at lære at svømme. Og deltage i en triatlon.",
+        "De besluttede at lære at svømme, og deltage i en triatlon."
+      ],
+      "correct": "De besluttede at lære at svømme og deltage i en triatlon.",
+      "note": "To sideordnede udsagnsled under samme \"at\" udgør én helsætning."
+    },
+    {
+      "id": "sb-frag-16",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "fragment",
+      "original": "Han valgte at starte egen virksomhed. Og ansætte flere medarbejdere.",
+      "options": [
+        "Han valgte at starte egen virksomhed og ansætte flere medarbejdere.",
+        "Han valgte at starte egen virksomhed. Og ansætte flere medarbejdere.",
+        "Han valgte at starte egen virksomhed, og ansætte flere medarbejdere."
+      ],
+      "correct": "Han valgte at starte egen virksomhed og ansætte flere medarbejdere.",
+      "note": "Fragmentet hører til \"at\"-konstruktionen."
+    },
+    {
+      "id": "sb-frag-17",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "fragment",
+      "original": "Hun besluttede at holde op med at ryge. Og spare penge i stedet.",
+      "options": [
+        "Hun besluttede at holde op med at ryge og spare penge i stedet.",
+        "Hun besluttede at holde op med at ryge. Og spare penge i stedet.",
+        "Hun besluttede at holde op med at ryge, og spare penge i stedet."
+      ],
+      "correct": "Hun besluttede at holde op med at ryge og spare penge i stedet.",
+      "note": "De to udsagnsled hører sammen under samme \"at\"."
+    },
+    {
+      "id": "sb-frag-18",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "fragment",
+      "original": "De valgte at renovere køkkenet. Og invitere venner på middag bagefter.",
+      "options": [
+        "De valgte at renovere køkkenet og invitere venner på middag bagefter.",
+        "De valgte at renovere køkkenet. Og invitere venner på middag bagefter.",
+        "De valgte at renovere køkkenet, og invitere venner på middag bagefter."
+      ],
+      "correct": "De valgte at renovere køkkenet og invitere venner på middag bagefter.",
+      "note": "Fragmentet er ikke en selvstændig helsætning."
+    },
+    {
+      "id": "sb-frag-19",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "fragment",
+      "original": "Hun ønsker at besøge Japan. Og lære lidt japansk inden.",
+      "options": [
+        "Hun ønsker at besøge Japan og lære lidt japansk inden.",
+        "Hun ønsker at besøge Japan. Og lære lidt japansk inden.",
+        "Hun ønsker at besøge Japan, og lære lidt japansk inden."
+      ],
+      "correct": "Hun ønsker at besøge Japan og lære lidt japansk inden.",
+      "note": "To udsagnsled under samme \"at\" skal skrives som én helsætning."
+    },
+    {
+      "id": "sb-frag-20",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "fragment",
+      "original": "De overvejede at adoptere en hund. Og gå lange ture hver dag.",
+      "options": [
+        "De overvejede at adoptere en hund og gå lange ture hver dag.",
+        "De overvejede at adoptere en hund. Og gå lange ture hver dag.",
+        "De overvejede at adoptere en hund, og gå lange ture hver dag."
+      ],
+      "correct": "De overvejede at adoptere en hund og gå lange ture hver dag.",
+      "note": "Fragmentet hører til \"at\"-konstruktionen og skal ikke stå alene."
+    },
+    {
+      "id": "sb-frag-21",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "fragment",
+      "original": "Hun besluttede at skifte karriere. Og blive lærer i stedet.",
+      "options": [
+        "Hun besluttede at skifte karriere og blive lærer i stedet.",
+        "Hun besluttede at skifte karriere. Og blive lærer i stedet.",
+        "Hun besluttede at skifte karriere, og blive lærer i stedet."
+      ],
+      "correct": "Hun besluttede at skifte karriere og blive lærer i stedet.",
+      "note": "De to udsagnsled hører sammen under samme \"at\"."
+    },
+    {
+      "id": "sb-frag-22",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "fragment",
+      "original": "Han valgte at vinde præmien og donere pengene. Til velgørenhed bagefter.",
+      "options": [
+        "Han valgte at vinde præmien og donere pengene til velgørenhed bagefter.",
+        "Han valgte at vinde præmien og donere pengene. Til velgørenhed bagefter.",
+        "Han valgte at vinde præmien og donere pengene, til velgørenhed bagefter."
+      ],
+      "correct": "Han valgte at vinde præmien og donere pengene til velgørenhed bagefter.",
+      "note": "Det afsluttende præpositionsled hører til hovedsætningen og skal ikke stå som egen sætning."
+    },
+    {
+      "id": "sb-frag-23",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "fragment",
+      "original": "Hun håber at lære at spille guitar. Og optræde til festen i sommer.",
+      "options": [
+        "Hun håber at lære at spille guitar og optræde til festen i sommer.",
+        "Hun håber at lære at spille guitar. Og optræde til festen i sommer.",
+        "Hun håber at lære at spille guitar, og optræde til festen i sommer."
+      ],
+      "correct": "Hun håber at lære at spille guitar og optræde til festen i sommer.",
+      "note": "To udsagnsled under samme \"at\" udgør én helsætning."
+    },
+    {
+      "id": "sb-finite-01",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "missing_finite_verb",
+      "original": "Hun til arbejde hver dag med bus.",
+      "options": [
+        "Hun tager til arbejde hver dag med bus.",
+        "Hun til arbejde hver dag med bus.",
+        "Hun har taget til arbejde hver dag med bus."
+      ],
+      "correct": "Hun tager til arbejde hver dag med bus.",
+      "note": "En helsætning skal have et finit verbum i den rette tid; \"har taget\" passer ikke til en vanehandling i nutid."
+    },
+    {
+      "id": "sb-finite-02",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "missing_finite_verb",
+      "original": "Vi middag klokken syv hver aften.",
+      "options": [
+        "Vi spiser middag klokken syv hver aften.",
+        "Vi middag klokken syv hver aften.",
+        "Vi spist middag klokken syv hver aften."
+      ],
+      "correct": "Vi spiser middag klokken syv hver aften.",
+      "note": "\"spist\" er et participium og kan ikke stå alene som finit verbum."
+    },
+    {
+      "id": "sb-finite-03",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "missing_finite_verb",
+      "original": "Han altid sent hjem fra arbejde.",
+      "options": [
+        "Han kommer altid sent hjem fra arbejde.",
+        "Han altid sent hjem fra arbejde.",
+        "Han altid sent komme hjem fra arbejde."
+      ],
+      "correct": "Han kommer altid sent hjem fra arbejde.",
+      "note": "Infinitiv (\"komme\") kan ikke bruges som sætningens finitte verbum."
+    },
+    {
+      "id": "sb-finite-04",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "missing_finite_verb",
+      "original": "De tre børn og en hund derhjemme.",
+      "options": [
+        "De har tre børn og en hund derhjemme.",
+        "De tre børn og en hund derhjemme.",
+        "De haft tre børn og en hund derhjemme."
+      ],
+      "correct": "De har tre børn og en hund derhjemme.",
+      "note": "Participium kan ikke stå alene som finit verbum; sætningen mangler et egentligt finit udsagnsled."
+    },
+    {
+      "id": "sb-finite-05",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "missing_finite_verb",
+      "original": "Jeg meget glad for min nye lejlighed.",
+      "options": [
+        "Jeg er meget glad for min nye lejlighed.",
+        "Jeg meget glad for min nye lejlighed.",
+        "Jeg været meget glad for min nye lejlighed."
+      ],
+      "correct": "Jeg er meget glad for min nye lejlighed.",
+      "note": "Participium \"været\" kan ikke erstatte det finitte verbum \"er\"."
+    },
+    {
+      "id": "sb-finite-06",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "missing_finite_verb",
+      "original": "Hun studerende på universitetet i København.",
+      "options": [
+        "Hun studerer på universitetet i København.",
+        "Hun studerende på universitetet i København.",
+        "Hun studere på universitetet i København."
+      ],
+      "correct": "Hun studerer på universitetet i København.",
+      "note": "Formen \"studere\" er navneform, ikke finit nutidsform; det finitte verbum er \"studerer\"."
+    },
+    {
+      "id": "sb-finite-07",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "missing_finite_verb",
+      "original": "Vi glade for at se jer i morgen.",
+      "options": [
+        "Vi er glade for at se jer i morgen.",
+        "Vi glade for at se jer i morgen.",
+        "Vi var glade for at se jer i morgen."
+      ],
+      "correct": "Vi er glade for at se jer i morgen.",
+      "note": "For en fremtidig begivenhed skal det finitte verbum stå i nutid (\"er\"), ikke datid."
+    },
+    {
+      "id": "sb-finite-08",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "missing_finite_verb",
+      "original": "De deres lektier færdige inden middag.",
+      "options": [
+        "De gjorde deres lektier færdige inden middag.",
+        "De deres lektier færdige inden middag.",
+        "De gøre deres lektier færdige inden middag."
+      ],
+      "correct": "De gjorde deres lektier færdige inden middag.",
+      "note": "\"gøre\" er navneform og kan ikke stå som sætningens finitte verbum."
+    },
+    {
+      "id": "sb-finite-09",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "missing_finite_verb",
+      "original": "Han ked af at høre om ulykken.",
+      "options": [
+        "Han er ked af at høre om ulykken.",
+        "Han ked af at høre om ulykken.",
+        "Han blive ked af at høre om ulykken."
+      ],
+      "correct": "Han er ked af at høre om ulykken.",
+      "note": "\"blive\" i navneform kan ikke stå som finit verbum; her kræves \"er\" eller \"blev\"."
+    },
+    {
+      "id": "sb-finite-10",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "missing_finite_verb",
+      "original": "Jeg sikker på at hun kommer i morgen.",
+      "options": [
+        "Jeg er sikker på, at hun kommer i morgen.",
+        "Jeg sikker på at hun kommer i morgen.",
+        "Jeg vær sikker på, at hun kommer i morgen."
+      ],
+      "correct": "Jeg er sikker på, at hun kommer i morgen.",
+      "note": "\"vær\" er en bydeform og passer ikke som finit verbum i en udsagnssætning."
+    },
+    {
+      "id": "sb-finite-11",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "missing_finite_verb",
+      "original": "Vi klar til at tage af sted nu.",
+      "options": [
+        "Vi er klar til at tage af sted nu.",
+        "Vi klar til at tage af sted nu.",
+        "Vi være klar til at tage af sted nu."
+      ],
+      "correct": "Vi er klar til at tage af sted nu.",
+      "note": "Navneformen \"være\" kan ikke stå alene som sætningens finitte verbum."
+    },
+    {
+      "id": "sb-finite-12",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "missing_finite_verb",
+      "original": "Hun bange for edderkopper siden hun var barn.",
+      "options": [
+        "Hun har været bange for edderkopper, siden hun var barn.",
+        "Hun bange for edderkopper siden hun var barn.",
+        "Hun bange for edderkopper siden hun var barn haft."
+      ],
+      "correct": "Hun har været bange for edderkopper, siden hun var barn.",
+      "note": "Sætningen mangler helt et finit verbum; en tilfældig eftersat form retter ikke problemet."
+    },
+    {
+      "id": "sb-finite-13",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "missing_finite_verb",
+      "original": "Han interesseret i gamle biler og motorcykler.",
+      "options": [
+        "Han er interesseret i gamle biler og motorcykler.",
+        "Han interesseret i gamle biler og motorcykler.",
+        "Han blev interesseret i gamle biler og motorcykler altid."
+      ],
+      "correct": "Han er interesseret i gamle biler og motorcykler.",
+      "note": "\"altid\" passer ikke med datid \"blev\"; den rette løsning er nutid \"er\"."
+    },
+    {
+      "id": "sb-finite-14",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "missing_finite_verb",
+      "original": "De stolte af deres søns eksamen.",
+      "options": [
+        "De er stolte af deres søns eksamen.",
+        "De stolte af deres søns eksamen.",
+        "De vare stolte af deres søns eksamen."
+      ],
+      "correct": "De er stolte af deres søns eksamen.",
+      "note": "\"vare\" findes ikke som bøjningsform af \"være\"; den korrekte form er \"var\" eller her nutid \"er\"."
+    },
+    {
+      "id": "sb-finite-15",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "missing_finite_verb",
+      "original": "Jeg træt efter den lange rejse.",
+      "options": [
+        "Jeg er træt efter den lange rejse.",
+        "Jeg træt efter den lange rejse.",
+        "Jeg trætte efter den lange rejse."
+      ],
+      "correct": "Jeg er træt efter den lange rejse.",
+      "note": "\"trætte\" er en bøjning af adjektivet, ikke et verbum; sætningen mangler det finitte verbum \"er\"."
+    },
+    {
+      "id": "sb-finite-16",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "missing_finite_verb",
+      "original": "Vi færdige med projektet til tiden.",
+      "options": [
+        "Vi blev færdige med projektet til tiden.",
+        "Vi færdige med projektet til tiden.",
+        "Vi færdiggøre projektet til tiden."
+      ],
+      "correct": "Vi blev færdige med projektet til tiden.",
+      "note": "\"færdiggøre\" er navneform og kan ikke stå alene som finit verbum."
+    },
+    {
+      "id": "sb-finite-17",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "missing_finite_verb",
+      "original": "Hun nervøs før den store præsentation.",
+      "options": [
+        "Hun var nervøs før den store præsentation.",
+        "Hun nervøs før den store præsentation.",
+        "Hun nervøse før den store præsentation."
+      ],
+      "correct": "Hun var nervøs før den store præsentation.",
+      "note": "\"nervøse\" er en bøjning af adjektivet, ikke et verbum; sætningen mangler \"var\" eller \"er\"."
+    },
+    {
+      "id": "sb-finite-18",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "missing_finite_verb",
+      "original": "De enige om at sælge huset.",
+      "options": [
+        "De blev enige om at sælge huset.",
+        "De enige om at sælge huset.",
+        "De enes om at sælge huset selv."
+      ],
+      "correct": "De blev enige om at sælge huset.",
+      "note": "\"enes\" er navneform/bydeform og dækker ikke en afsluttet handling her."
+    },
+    {
+      "id": "sb-finite-19",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "missing_finite_verb",
+      "original": "Jeg overbevist om at han har ret.",
+      "options": [
+        "Jeg er overbevist om, at han har ret.",
+        "Jeg overbevist om at han har ret.",
+        "Jeg overbevise om, at han har ret."
+      ],
+      "correct": "Jeg er overbevist om, at han har ret.",
+      "note": "\"overbevise\" er navneform og kan ikke stå som finit verbum."
+    },
+    {
+      "id": "sb-finite-20",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "missing_finite_verb",
+      "original": "Han ansvarlig for hele projektet nu.",
+      "options": [
+        "Han er ansvarlig for hele projektet nu.",
+        "Han ansvarlig for hele projektet nu.",
+        "Han ansvarlige for hele projektet nu."
+      ],
+      "correct": "Han er ansvarlig for hele projektet nu.",
+      "note": "\"ansvarlige\" er en bøjningsform af adjektivet, ikke et verbum."
+    },
+    {
+      "id": "sb-finite-21",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "missing_finite_verb",
+      "original": "Vi uenige om hvor vi skal holde ferie.",
+      "options": [
+        "Vi er uenige om, hvor vi skal holde ferie.",
+        "Vi uenige om hvor vi skal holde ferie.",
+        "Vi uenes om, hvor vi skal holde ferie."
+      ],
+      "correct": "Vi er uenige om, hvor vi skal holde ferie.",
+      "note": "\"uenes\" findes ikke som en brugelig verbalform her; sætningen mangler \"er\"."
+    },
+    {
+      "id": "sb-finite-22",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "missing_finite_verb",
+      "original": "Hun forelsket i ham fra første øjeblik.",
+      "options": [
+        "Hun blev forelsket i ham fra første øjeblik.",
+        "Hun forelsket i ham fra første øjeblik.",
+        "Hun forelske i ham fra første øjeblik."
+      ],
+      "correct": "Hun blev forelsket i ham fra første øjeblik.",
+      "note": "\"forelske\" er navneform og kan ikke stå alene som finit verbum."
+    },
+    {
+      "id": "sb-finite-23",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "missing_finite_verb",
+      "original": "De spændte på resultatet af valget.",
+      "options": [
+        "De var spændte på resultatet af valget.",
+        "De spændte på resultatet af valget.",
+        "De spænde på resultatet af valget."
+      ],
+      "correct": "De var spændte på resultatet af valget.",
+      "note": "\"spænde\" er navneform; sætningen mangler et finit verbum som \"var\" eller \"er\"."
+    },
+    {
+      "id": "sb-finite-24",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "missing_finite_verb",
+      "original": "Virksomheden overbevist om at strategien ville virke.",
+      "options": [
+        "Virksomheden var overbevist om, at strategien ville virke.",
+        "Virksomheden overbevist om at strategien ville virke.",
+        "Virksomheden overbevise om, at strategien ville virke."
+      ],
+      "correct": "Virksomheden var overbevist om, at strategien ville virke.",
+      "note": "\"overbevise\" er navneform og kan ikke stå alene som finit verbum."
+    },
+    {
+      "id": "sb-split-01",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "accidental_sentence_splitting",
+      "original": "Hun gik en tur i parken. Med sin hund om morgenen.",
+      "options": [
+        "Hun gik en tur i parken med sin hund om morgenen.",
+        "Hun gik en tur i parken. Med sin hund om morgenen.",
+        "Hun gik en tur i parken med sin. Hund om morgenen."
+      ],
+      "correct": "Hun gik en tur i parken med sin hund om morgenen.",
+      "note": "Et præpositionsled hører til hovedsætningen og skal ikke stå som sin egen sætning."
+    },
+    {
+      "id": "sb-split-02",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "accidental_sentence_splitting",
+      "original": "Vi så filmen. For anden gang i denne måned.",
+      "options": [
+        "Vi så filmen for anden gang i denne måned.",
+        "Vi så filmen. For anden gang i denne måned.",
+        "Vi så filmen for anden. Gang i denne måned."
+      ],
+      "correct": "Vi så filmen for anden gang i denne måned.",
+      "note": "Tidsudtrykket hører til hovedsætningen."
+    },
+    {
+      "id": "sb-split-03",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "accidental_sentence_splitting",
+      "original": "Han arbejdede over. Hver dag i den sidste uge.",
+      "options": [
+        "Han arbejdede over hver dag i den sidste uge.",
+        "Han arbejdede over. Hver dag i den sidste uge.",
+        "Han arbejdede over hver. Dag i den sidste uge."
+      ],
+      "correct": "Han arbejdede over hver dag i den sidste uge.",
+      "note": "Adverbialet hører til hovedsætningen og skal ikke adskilles af et punktum."
+    },
+    {
+      "id": "sb-split-04",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "accidental_sentence_splitting",
+      "original": "Hun savnede sin familie. Meget mere end hun havde ventet.",
+      "options": [
+        "Hun savnede sin familie meget mere end hun havde ventet.",
+        "Hun savnede sin familie. Meget mere end hun havde ventet.",
+        "Hun savnede sin familie meget. Mere end hun havde ventet."
+      ],
+      "correct": "Hun savnede sin familie meget mere end hun havde ventet.",
+      "note": "Sammenligningsleddet hører sammen og skal ikke splittes."
+    },
+    {
+      "id": "sb-split-05",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "accidental_sentence_splitting",
+      "original": "De rejste til Italien. Sammen med deres to børn.",
+      "options": [
+        "De rejste til Italien sammen med deres to børn.",
+        "De rejste til Italien. Sammen med deres to børn.",
+        "De rejste til Italien sammen med. Deres to børn."
+      ],
+      "correct": "De rejste til Italien sammen med deres to børn.",
+      "note": "Præpositionsleddet hører til hovedsætningen."
+    },
+    {
+      "id": "sb-split-06",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "accidental_sentence_splitting",
+      "original": "Vi spiste på den nye restaurant. I weekenden med hele familien.",
+      "options": [
+        "Vi spiste på den nye restaurant i weekenden med hele familien.",
+        "Vi spiste på den nye restaurant. I weekenden med hele familien.",
+        "Vi spiste på den nye restaurant i. Weekenden med hele familien."
+      ],
+      "correct": "Vi spiste på den nye restaurant i weekenden med hele familien.",
+      "note": "Tidsleddet hører til hovedsætningen."
+    },
+    {
+      "id": "sb-split-07",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "accidental_sentence_splitting",
+      "original": "Han øvede klaver. Hver eneste dag efter skole.",
+      "options": [
+        "Han øvede klaver hver eneste dag efter skole.",
+        "Han øvede klaver. Hver eneste dag efter skole.",
+        "Han øvede klaver hver. Eneste dag efter skole."
+      ],
+      "correct": "Han øvede klaver hver eneste dag efter skole.",
+      "note": "Adverbialet hører til hovedsætningen og må ikke splittes."
+    },
+    {
+      "id": "sb-split-08",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "accidental_sentence_splitting",
+      "original": "Hun læste bogen færdig. Lige inden hun gik i seng.",
+      "options": [
+        "Hun læste bogen færdig lige inden hun gik i seng.",
+        "Hun læste bogen færdig. Lige inden hun gik i seng.",
+        "Hun læste bogen færdig lige. Inden hun gik i seng."
+      ],
+      "correct": "Hun læste bogen færdig lige inden hun gik i seng.",
+      "note": "Tidsadverbialet hører til hovedsætningen og skal ikke deles midt i leddet."
+    },
+    {
+      "id": "sb-split-09",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "accidental_sentence_splitting",
+      "original": "De malede hele huset. I løbet af sommerferien.",
+      "options": [
+        "De malede hele huset i løbet af sommerferien.",
+        "De malede hele huset. I løbet af sommerferien.",
+        "De malede hele huset i løbet af. Sommerferien."
+      ],
+      "correct": "De malede hele huset i løbet af sommerferien.",
+      "note": "Tidsleddet hører til hovedsætningen."
+    },
+    {
+      "id": "sb-split-10",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "accidental_sentence_splitting",
+      "original": "Jeg glemte min nøgle. Inde på kontoret i morges.",
+      "options": [
+        "Jeg glemte min nøgle inde på kontoret i morges.",
+        "Jeg glemte min nøgle. Inde på kontoret i morges.",
+        "Jeg glemte min nøgle inde på. Kontoret i morges."
+      ],
+      "correct": "Jeg glemte min nøgle inde på kontoret i morges.",
+      "note": "Stedsleddet hører til hovedsætningen."
+    },
+    {
+      "id": "sb-split-11",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "accidental_sentence_splitting",
+      "original": "Hun ringede til sin søster. Lige efter hun kom hjem.",
+      "options": [
+        "Hun ringede til sin søster lige efter hun kom hjem.",
+        "Hun ringede til sin søster. Lige efter hun kom hjem.",
+        "Hun ringede til sin søster lige. Efter hun kom hjem."
+      ],
+      "correct": "Hun ringede til sin søster lige efter hun kom hjem.",
+      "note": "Tidsleddet hører til hovedsætningen og må ikke splittes."
+    },
+    {
+      "id": "sb-split-12",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "accidental_sentence_splitting",
+      "original": "Vi ventede på bussen. I over tyve minutter i kulden.",
+      "options": [
+        "Vi ventede på bussen i over tyve minutter i kulden.",
+        "Vi ventede på bussen. I over tyve minutter i kulden.",
+        "Vi ventede på bussen i over tyve. Minutter i kulden."
+      ],
+      "correct": "Vi ventede på bussen i over tyve minutter i kulden.",
+      "note": "Tidsudtrykket hører sammen og må ikke deles."
+    },
+    {
+      "id": "sb-split-13",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "accidental_sentence_splitting",
+      "original": "Han fortalte historien. For tredje gang samme aften.",
+      "options": [
+        "Han fortalte historien for tredje gang samme aften.",
+        "Han fortalte historien. For tredje gang samme aften.",
+        "Han fortalte historien for tredje. Gang samme aften."
+      ],
+      "correct": "Han fortalte historien for tredje gang samme aften.",
+      "note": "Leddet hører til hovedsætningen."
+    },
+    {
+      "id": "sb-split-14",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "accidental_sentence_splitting",
+      "original": "De flyttede møblerne. Op på det nye loftsværelse.",
+      "options": [
+        "De flyttede møblerne op på det nye loftsværelse.",
+        "De flyttede møblerne. Op på det nye loftsværelse.",
+        "De flyttede møblerne op på det nye. Loftsværelse."
+      ],
+      "correct": "De flyttede møblerne op på det nye loftsværelse.",
+      "note": "Stedsleddet hører sammen og skal ikke splittes af et punktum."
+    },
+    {
+      "id": "sb-split-15",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "accidental_sentence_splitting",
+      "original": "Hun skrev brevet færdigt. Sent om aftenen ved køkkenbordet.",
+      "options": [
+        "Hun skrev brevet færdigt sent om aftenen ved køkkenbordet.",
+        "Hun skrev brevet færdigt. Sent om aftenen ved køkkenbordet.",
+        "Hun skrev brevet færdigt sent om. Aftenen ved køkkenbordet."
+      ],
+      "correct": "Hun skrev brevet færdigt sent om aftenen ved køkkenbordet.",
+      "note": "Tidsleddet hører til hovedsætningen."
+    },
+    {
+      "id": "sb-split-16",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "accidental_sentence_splitting",
+      "original": "Vi plantede nye roser. Langs hele havens sydvendte hæk.",
+      "options": [
+        "Vi plantede nye roser langs hele havens sydvendte hæk.",
+        "Vi plantede nye roser. Langs hele havens sydvendte hæk.",
+        "Vi plantede nye roser langs hele havens. Sydvendte hæk."
+      ],
+      "correct": "Vi plantede nye roser langs hele havens sydvendte hæk.",
+      "note": "Stedsleddet hører sammen og skal ikke deles."
+    },
+    {
+      "id": "sb-split-17",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "accidental_sentence_splitting",
+      "original": "Han trænede hårdt. Op til det store stævne i august.",
+      "options": [
+        "Han trænede hårdt op til det store stævne i august.",
+        "Han trænede hårdt. Op til det store stævne i august.",
+        "Han trænede hårdt op til det store. Stævne i august."
+      ],
+      "correct": "Han trænede hårdt op til det store stævne i august.",
+      "note": "Leddet hører til hovedsætningen og skal ikke splittes midt i navneordsgruppen."
+    },
+    {
+      "id": "sb-split-18",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "accidental_sentence_splitting",
+      "original": "De holdt møde. Med hele afdelingen tidligt om morgenen.",
+      "options": [
+        "De holdt møde med hele afdelingen tidligt om morgenen.",
+        "De holdt møde. Med hele afdelingen tidligt om morgenen.",
+        "De holdt møde med hele afdelingen tidligt om. Morgenen."
+      ],
+      "correct": "De holdt møde med hele afdelingen tidligt om morgenen.",
+      "note": "Tidsleddet hører sammen og skal ikke splittes."
+    },
+    {
+      "id": "sb-split-19",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "accidental_sentence_splitting",
+      "original": "Hun hentede pakken. Nede i receptionen efter frokost.",
+      "options": [
+        "Hun hentede pakken nede i receptionen efter frokost.",
+        "Hun hentede pakken. Nede i receptionen efter frokost.",
+        "Hun hentede pakken nede i. Receptionen efter frokost."
+      ],
+      "correct": "Hun hentede pakken nede i receptionen efter frokost.",
+      "note": "Stedsleddet hører til hovedsætningen."
+    },
+    {
+      "id": "sb-split-20",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "accidental_sentence_splitting",
+      "original": "Vi diskuterede planen. I detaljer hele eftermiddagen.",
+      "options": [
+        "Vi diskuterede planen i detaljer hele eftermiddagen.",
+        "Vi diskuterede planen. I detaljer hele eftermiddagen.",
+        "Vi diskuterede planen i. Detaljer hele eftermiddagen."
+      ],
+      "correct": "Vi diskuterede planen i detaljer hele eftermiddagen.",
+      "note": "Leddet hører sammen og skal ikke splittes."
+    },
+    {
+      "id": "sb-split-21",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "accidental_sentence_splitting",
+      "original": "Han reparerede cyklen. Ude i garagen om søndagen.",
+      "options": [
+        "Han reparerede cyklen ude i garagen om søndagen.",
+        "Han reparerede cyklen. Ude i garagen om søndagen.",
+        "Han reparerede cyklen ude i. Garagen om søndagen."
+      ],
+      "correct": "Han reparerede cyklen ude i garagen om søndagen.",
+      "note": "Stedsleddet hører til hovedsætningen."
+    },
+    {
+      "id": "sb-split-22",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "accidental_sentence_splitting",
+      "original": "De fejrede fødselsdagen. Med kage og gaver om eftermiddagen.",
+      "options": [
+        "De fejrede fødselsdagen med kage og gaver om eftermiddagen.",
+        "De fejrede fødselsdagen. Med kage og gaver om eftermiddagen.",
+        "De fejrede fødselsdagen med kage og. Gaver om eftermiddagen."
+      ],
+      "correct": "De fejrede fødselsdagen med kage og gaver om eftermiddagen.",
+      "note": "Det opremsende led hører sammen og skal ikke splittes af et punktum."
+    },
+    {
+      "id": "sb-chain-01",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "overlong_clause_chain",
+      "original": "Vi stod op tidligt og vi spiste morgenmad sammen og bagefter kørte vi til lufthavnen og vi nåede flyet i sidste øjeblik.",
+      "options": [
+        "Vi stod op tidligt og spiste morgenmad sammen. Bagefter kørte vi til lufthavnen, og vi nåede flyet i sidste øjeblik.",
+        "Vi stod op tidligt og vi spiste morgenmad sammen og bagefter kørte vi til lufthavnen og vi nåede flyet i sidste øjeblik.",
+        "Vi stod op tidligt og vi spiste morgenmad sammen og bagefter kørte vi til. Lufthavnen og vi nåede flyet i sidste øjeblik."
+      ],
+      "correct": "Vi stod op tidligt og spiste morgenmad sammen. Bagefter kørte vi til lufthavnen, og vi nåede flyet i sidste øjeblik.",
+      "note": "En lang kæde af helsætninger forbundet med \"og\" bør deles i to sætninger ved en naturlig grænse, ikke midt i et led."
+    },
+    {
+      "id": "sb-chain-02",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "overlong_clause_chain",
+      "original": "Hun ryddede op i hele lejligheden og hun vaskede tøj og hun lavede mad til hele ugen og til sidst satte hun sig ned med en bog.",
+      "options": [
+        "Hun ryddede op i hele lejligheden, vaskede tøj og lavede mad til hele ugen. Til sidst satte hun sig ned med en bog.",
+        "Hun ryddede op i hele lejligheden og hun vaskede tøj og hun lavede mad til hele ugen og til sidst satte hun sig ned med en bog.",
+        "Hun ryddede op i hele lejligheden og hun vaskede tøj og hun lavede mad til hele. Ugen og til sidst satte hun sig ned med en bog."
+      ],
+      "correct": "Hun ryddede op i hele lejligheden, vaskede tøj og lavede mad til hele ugen. Til sidst satte hun sig ned med en bog.",
+      "note": "En alt for lang kæde af sideordnede helsætninger bør deles op ved en naturlig grænse, ikke midt i et led."
+    },
+    {
+      "id": "sb-chain-03",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "overlong_clause_chain",
+      "original": "Vi kørte til sommerhuset og vi pakkede ud og vi gik en tur på stranden og om aftenen tændte vi op i grillen.",
+      "options": [
+        "Vi kørte til sommerhuset, pakkede ud og gik en tur på stranden. Om aftenen tændte vi op i grillen.",
+        "Vi kørte til sommerhuset og vi pakkede ud og vi gik en tur på stranden og om aftenen tændte vi op i grillen.",
+        "Vi kørte til sommerhuset og vi pakkede ud og vi gik en tur på. Stranden og om aftenen tændte vi op i grillen."
+      ],
+      "correct": "Vi kørte til sommerhuset, pakkede ud og gik en tur på stranden. Om aftenen tændte vi op i grillen.",
+      "note": "Den lange kæde bør deles i to sætninger ved en naturlig grænse, ikke midt i et navneord."
+    },
+    {
+      "id": "sb-chain-04",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "overlong_clause_chain",
+      "original": "Han studerede hele weekenden og han skrev noter og han læste pensum igennem to gange og om mandagen bestod han eksamen med topkarakter.",
+      "options": [
+        "Han studerede hele weekenden, skrev noter og læste pensum igennem to gange. Om mandagen bestod han eksamen med topkarakter.",
+        "Han studerede hele weekenden og han skrev noter og han læste pensum igennem to gange og om mandagen bestod han eksamen med topkarakter.",
+        "Han studerede hele weekenden og han skrev noter og han læste pensum igennem to. Gange og om mandagen bestod han eksamen med topkarakter."
+      ],
+      "correct": "Han studerede hele weekenden, skrev noter og læste pensum igennem to gange. Om mandagen bestod han eksamen med topkarakter.",
+      "note": "Kæden af handlinger bør deles op ved en naturlig grænse, ikke midt i et talord og dets navneord."
+    },
+    {
+      "id": "sb-chain-05",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "overlong_clause_chain",
+      "original": "Vi besøgte bedsteforældrene og vi spiste frokost sammen og vi så gamle fotografier og om eftermiddagen kørte vi hjem igen.",
+      "options": [
+        "Vi besøgte bedsteforældrene, spiste frokost sammen og så gamle fotografier. Om eftermiddagen kørte vi hjem igen.",
+        "Vi besøgte bedsteforældrene og vi spiste frokost sammen og vi så gamle fotografier og om eftermiddagen kørte vi hjem igen.",
+        "Vi besøgte bedsteforældrene og vi spiste frokost sammen og vi så gamle. Fotografier og om eftermiddagen kørte vi hjem igen."
+      ],
+      "correct": "Vi besøgte bedsteforældrene, spiste frokost sammen og så gamle fotografier. Om eftermiddagen kørte vi hjem igen.",
+      "note": "Den overlange kæde bør deles ved en naturlig grænse mellem helsætninger."
+    },
+    {
+      "id": "sb-chain-06",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "overlong_clause_chain",
+      "original": "Hun skrev ansøgningen om natten og hun rettede den flere gange og hun sendte den endelig af sted og to uger senere fik hun jobbet.",
+      "options": [
+        "Hun skrev ansøgningen om natten og rettede den flere gange. Hun sendte den endelig af sted, og to uger senere fik hun jobbet.",
+        "Hun skrev ansøgningen om natten og hun rettede den flere gange og hun sendte den endelig af sted og to uger senere fik hun jobbet.",
+        "Hun skrev ansøgningen om natten og hun rettede den flere gange og hun sendte den endelig af. Sted og to uger senere fik hun jobbet."
+      ],
+      "correct": "Hun skrev ansøgningen om natten og rettede den flere gange. Hun sendte den endelig af sted, og to uger senere fik hun jobbet.",
+      "note": "Kæden bør deles ved en naturlig grænse, ikke midt i et fast udtryk."
+    },
+    {
+      "id": "sb-chain-07",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "overlong_clause_chain",
+      "original": "Vi malede stuen og vi skiftede gulvtæppet og vi flyttede alle møblerne tilbage og om søndagen inviterede vi venner på besøg.",
+      "options": [
+        "Vi malede stuen, skiftede gulvtæppet og flyttede alle møblerne tilbage. Om søndagen inviterede vi venner på besøg.",
+        "Vi malede stuen og vi skiftede gulvtæppet og vi flyttede alle møblerne tilbage og om søndagen inviterede vi venner på besøg.",
+        "Vi malede stuen og vi skiftede gulvtæppet og vi flyttede alle møblerne. Tilbage og om søndagen inviterede vi venner på besøg."
+      ],
+      "correct": "Vi malede stuen, skiftede gulvtæppet og flyttede alle møblerne tilbage. Om søndagen inviterede vi venner på besøg.",
+      "note": "Den lange kæde bør deles op ved en naturlig grænse mellem helsætninger."
+    },
+    {
+      "id": "sb-chain-08",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "overlong_clause_chain",
+      "original": "Han pakkede sin rygsæk og han tjekkede sit pas og han sagde farvel til familien og klokken seks kørte han til lufthavnen.",
+      "options": [
+        "Han pakkede sin rygsæk, tjekkede sit pas og sagde farvel til familien. Klokken seks kørte han til lufthavnen.",
+        "Han pakkede sin rygsæk og han tjekkede sit pas og han sagde farvel til familien og klokken seks kørte han til lufthavnen.",
+        "Han pakkede sin rygsæk og han tjekkede sit pas og han sagde farvel til. Familien og klokken seks kørte han til lufthavnen."
+      ],
+      "correct": "Han pakkede sin rygsæk, tjekkede sit pas og sagde farvel til familien. Klokken seks kørte han til lufthavnen.",
+      "note": "Kæden bør deles op ved en naturlig grænse, ikke midt i et led."
+    },
+    {
+      "id": "sb-chain-09",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "overlong_clause_chain",
+      "original": "Vi ryddede haven og vi klippede hækken og vi fejede stierne og til sidst satte vi os ud og nød solen.",
+      "options": [
+        "Vi ryddede haven, klippede hækken og fejede stierne. Til sidst satte vi os ud og nød solen.",
+        "Vi ryddede haven og vi klippede hækken og vi fejede stierne og til sidst satte vi os ud og nød solen.",
+        "Vi ryddede haven og vi klippede hækken og vi fejede. Stierne og til sidst satte vi os ud og nød solen."
+      ],
+      "correct": "Vi ryddede haven, klippede hækken og fejede stierne. Til sidst satte vi os ud og nød solen.",
+      "note": "Den overlange kæde bør deles ved en naturlig grænse mellem helsætninger."
+    },
+    {
+      "id": "sb-chain-10",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "overlong_clause_chain",
+      "original": "Hun trænede hver morgen og hun fulgte en striks kostplan og hun sov otte timer hver nat og efter tre måneder mærkede hun stor forskel.",
+      "options": [
+        "Hun trænede hver morgen, fulgte en striks kostplan og sov otte timer hver nat. Efter tre måneder mærkede hun stor forskel.",
+        "Hun trænede hver morgen og hun fulgte en striks kostplan og hun sov otte timer hver nat og efter tre måneder mærkede hun stor forskel.",
+        "Hun trænede hver morgen og hun fulgte en striks kostplan og hun sov otte. Timer hver nat og efter tre måneder mærkede hun stor forskel."
+      ],
+      "correct": "Hun trænede hver morgen, fulgte en striks kostplan og sov otte timer hver nat. Efter tre måneder mærkede hun stor forskel.",
+      "note": "Kæden bør deles op ved en naturlig grænse, ikke midt i et talord og dets navneord."
+    },
+    {
+      "id": "sb-chain-11",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "overlong_clause_chain",
+      "original": "Vi samlede hele familien og vi lavede mad sammen og vi spillede spil hele aftenen og klokken elleve gik alle trætte i seng.",
+      "options": [
+        "Vi samlede hele familien, lavede mad sammen og spillede spil hele aftenen. Klokken elleve gik alle trætte i seng.",
+        "Vi samlede hele familien og vi lavede mad sammen og vi spillede spil hele aftenen og klokken elleve gik alle trætte i seng.",
+        "Vi samlede hele familien og vi lavede mad sammen og vi spillede spil hele. Aftenen og klokken elleve gik alle trætte i seng."
+      ],
+      "correct": "Vi samlede hele familien, lavede mad sammen og spillede spil hele aftenen. Klokken elleve gik alle trætte i seng.",
+      "note": "Den lange kæde bør deles op ved en naturlig grænse mellem helsætninger."
+    },
+    {
+      "id": "sb-chain-12",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "overlong_clause_chain",
+      "original": "Han reparerede taget og han malede facaden og han ryddede op i garagen og til sidst solgte han huset med god fortjeneste.",
+      "options": [
+        "Han reparerede taget, malede facaden og ryddede op i garagen. Til sidst solgte han huset med god fortjeneste.",
+        "Han reparerede taget og han malede facaden og han ryddede op i garagen og til sidst solgte han huset med god fortjeneste.",
+        "Han reparerede taget og han malede facaden og han ryddede op i. Garagen og til sidst solgte han huset med god fortjeneste."
+      ],
+      "correct": "Han reparerede taget, malede facaden og ryddede op i garagen. Til sidst solgte han huset med god fortjeneste.",
+      "note": "Kæden bør deles op ved en naturlig grænse, ikke midt i et led."
+    },
+    {
+      "id": "sb-chain-13",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "overlong_clause_chain",
+      "original": "Vi kørte langs kysten og vi stoppede ved flere små byer og vi spiste frokost i solen og om aftenen nåede vi endelig frem til hotellet.",
+      "options": [
+        "Vi kørte langs kysten, stoppede ved flere små byer og spiste frokost i solen. Om aftenen nåede vi endelig frem til hotellet.",
+        "Vi kørte langs kysten og vi stoppede ved flere små byer og vi spiste frokost i solen og om aftenen nåede vi endelig frem til hotellet.",
+        "Vi kørte langs kysten og vi stoppede ved flere små byer og vi spiste frokost i. Solen og om aftenen nåede vi endelig frem til hotellet."
+      ],
+      "correct": "Vi kørte langs kysten, stoppede ved flere små byer og spiste frokost i solen. Om aftenen nåede vi endelig frem til hotellet.",
+      "note": "Den overlange kæde bør deles ved en naturlig grænse mellem helsætninger."
+    },
+    {
+      "id": "sb-chain-14",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "overlong_clause_chain",
+      "original": "Hun læste bogen færdig og hun skrev en anmeldelse og hun delte den på sin blog og mange læsere skrev tilbage med spørgsmål.",
+      "options": [
+        "Hun læste bogen færdig, skrev en anmeldelse og delte den på sin blog. Mange læsere skrev tilbage med spørgsmål.",
+        "Hun læste bogen færdig og hun skrev en anmeldelse og hun delte den på sin blog og mange læsere skrev tilbage med spørgsmål.",
+        "Hun læste bogen færdig og hun skrev en anmeldelse og hun delte den på sin. Blog og mange læsere skrev tilbage med spørgsmål."
+      ],
+      "correct": "Hun læste bogen færdig, skrev en anmeldelse og delte den på sin blog. Mange læsere skrev tilbage med spørgsmål.",
+      "note": "Kæden bør deles op ved en naturlig grænse, ikke midt i et led."
+    },
+    {
+      "id": "sb-chain-15",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "overlong_clause_chain",
+      "original": "Vi planlagde bryllupet i månedsvis og vi bookede lokale og vi inviterede over hundrede gæster og dagen blev smukkere end vi havde drømt om.",
+      "options": [
+        "Vi planlagde bryllupet i månedsvis, bookede lokale og inviterede over hundrede gæster. Dagen blev smukkere end vi havde drømt om.",
+        "Vi planlagde bryllupet i månedsvis og vi bookede lokale og vi inviterede over hundrede gæster og dagen blev smukkere end vi havde drømt om.",
+        "Vi planlagde bryllupet i månedsvis og vi bookede lokale og vi inviterede over hundrede. Gæster og dagen blev smukkere end vi havde drømt om."
+      ],
+      "correct": "Vi planlagde bryllupet i månedsvis, bookede lokale og inviterede over hundrede gæster. Dagen blev smukkere end vi havde drømt om.",
+      "note": "Den lange kæde bør deles op ved en naturlig grænse mellem helsætninger."
+    },
+    {
+      "id": "sb-chain-16",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "overlong_clause_chain",
+      "original": "Han startede sin egen virksomhed og han ansatte tre medarbejdere og han åbnede en butik i centrum og efter et år doblede han omsætningen.",
+      "options": [
+        "Han startede sin egen virksomhed, ansatte tre medarbejdere og åbnede en butik i centrum. Efter et år doblede han omsætningen.",
+        "Han startede sin egen virksomhed og han ansatte tre medarbejdere og han åbnede en butik i centrum og efter et år doblede han omsætningen.",
+        "Han startede sin egen virksomhed og han ansatte tre medarbejdere og han åbnede en butik i. Centrum og efter et år doblede han omsætningen."
+      ],
+      "correct": "Han startede sin egen virksomhed, ansatte tre medarbejdere og åbnede en butik i centrum. Efter et år doblede han omsætningen.",
+      "note": "Kæden bør deles op ved en naturlig grænse, ikke midt i et led."
+    },
+    {
+      "id": "sb-chain-17",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "overlong_clause_chain",
+      "original": "Vi vandrede op ad bjerget i fire timer og vi holdt flere pauser undervejs og vi nåede toppen lige inden solnedgang og udsigten var det hele værd.",
+      "options": [
+        "Vi vandrede op ad bjerget i fire timer og holdt flere pauser undervejs. Vi nåede toppen lige inden solnedgang, og udsigten var det hele værd.",
+        "Vi vandrede op ad bjerget i fire timer og vi holdt flere pauser undervejs og vi nåede toppen lige inden solnedgang og udsigten var det hele værd.",
+        "Vi vandrede op ad bjerget i fire timer og vi holdt flere pauser undervejs og vi nåede toppen lige inden sol. Nedgang og udsigten var det hele værd."
+      ],
+      "correct": "Vi vandrede op ad bjerget i fire timer og holdt flere pauser undervejs. Vi nåede toppen lige inden solnedgang, og udsigten var det hele værd.",
+      "note": "Kæden bør deles op ved en naturlig grænse, ikke midt i et sammensat ord."
+    },
+    {
+      "id": "sb-chain-18",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "overlong_clause_chain",
+      "original": "Hun øvede sin tale i flere uger og hun skrev kortene om igen og igen og hun stod foran spejlet hver aften og til sidst klarede hun sig flot.",
+      "options": [
+        "Hun øvede sin tale i flere uger og skrev kortene om igen og igen. Hun stod foran spejlet hver aften, og til sidst klarede hun sig flot.",
+        "Hun øvede sin tale i flere uger og hun skrev kortene om igen og igen og hun stod foran spejlet hver aften og til sidst klarede hun sig flot.",
+        "Hun øvede sin tale i flere uger og hun skrev kortene om igen og igen og hun stod foran. Spejlet hver aften og til sidst klarede hun sig flot."
+      ],
+      "correct": "Hun øvede sin tale i flere uger og skrev kortene om igen og igen. Hun stod foran spejlet hver aften, og til sidst klarede hun sig flot.",
+      "note": "Kæden bør deles op ved en naturlig grænse, ikke midt i et led."
+    },
+    {
+      "id": "sb-chain-19",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "overlong_clause_chain",
+      "original": "Vi ryddede hele kælderen og vi sorterede alle kasserne og vi kørte tre læs til genbrugspladsen og om aftenen var vi helt udmattede.",
+      "options": [
+        "Vi ryddede hele kælderen, sorterede alle kasserne og kørte tre læs til genbrugspladsen. Om aftenen var vi helt udmattede.",
+        "Vi ryddede hele kælderen og vi sorterede alle kasserne og vi kørte tre læs til genbrugspladsen og om aftenen var vi helt udmattede.",
+        "Vi ryddede hele kælderen og vi sorterede alle kasserne og vi kørte tre læs til. Genbrugspladsen og om aftenen var vi helt udmattede."
+      ],
+      "correct": "Vi ryddede hele kælderen, sorterede alle kasserne og kørte tre læs til genbrugspladsen. Om aftenen var vi helt udmattede.",
+      "note": "Den overlange kæde bør deles ved en naturlig grænse mellem helsætninger."
+    },
+    {
+      "id": "sb-chain-20",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "overlong_clause_chain",
+      "original": "Han lærte sig selv at kode om aftenen og han byggede flere små projekter og han lagde dem ud på nettet og til sidst fik han sit første job som programmør.",
+      "options": [
+        "Han lærte sig selv at kode om aftenen og byggede flere små projekter. Han lagde dem ud på nettet, og til sidst fik han sit første job som programmør.",
+        "Han lærte sig selv at kode om aftenen og han byggede flere små projekter og han lagde dem ud på nettet og til sidst fik han sit første job som programmør.",
+        "Han lærte sig selv at kode om aftenen og han byggede flere små projekter og han lagde dem ud på. Nettet og til sidst fik han sit første job som programmør."
+      ],
+      "correct": "Han lærte sig selv at kode om aftenen og byggede flere små projekter. Han lagde dem ud på nettet, og til sidst fik han sit første job som programmør.",
+      "note": "Kæden bør deles op ved en naturlig grænse, ikke midt i et led."
+    },
+    {
+      "id": "sb-chain-21",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "overlong_clause_chain",
+      "original": "Vi samlede ind til velgørenhed hele sommeren og vi holdt loppemarked hver lørdag og vi bagte kager til salg og til sidst nåede vi vores mål.",
+      "options": [
+        "Vi samlede ind til velgørenhed hele sommeren, holdt loppemarked hver lørdag og bagte kager til salg. Til sidst nåede vi vores mål.",
+        "Vi samlede ind til velgørenhed hele sommeren og vi holdt loppemarked hver lørdag og vi bagte kager til salg og til sidst nåede vi vores mål.",
+        "Vi samlede ind til velgørenhed hele sommeren og vi holdt loppemarked hver lørdag og vi bagte kager til. Salg og til sidst nåede vi vores mål."
+      ],
+      "correct": "Vi samlede ind til velgørenhed hele sommeren, holdt loppemarked hver lørdag og bagte kager til salg. Til sidst nåede vi vores mål.",
+      "note": "Den lange kæde bør deles op ved en naturlig grænse mellem helsætninger."
+    },
+    {
+      "id": "sb-chain-22",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "overlong_clause_chain",
+      "original": "Hun flyttede til en ny by og hun fandt sig et nyt job og hun lærte nye venner at kende og efter et år følte hun sig endelig hjemme.",
+      "options": [
+        "Hun flyttede til en ny by, fandt sig et nyt job og lærte nye venner at kende. Efter et år følte hun sig endelig hjemme.",
+        "Hun flyttede til en ny by og hun fandt sig et nyt job og hun lærte nye venner at kende og efter et år følte hun sig endelig hjemme.",
+        "Hun flyttede til en ny by og hun fandt sig et nyt job og hun lærte nye venner at. Kende og efter et år følte hun sig endelig hjemme."
+      ],
+      "correct": "Hun flyttede til en ny by, fandt sig et nyt job og lærte nye venner at kende. Efter et år følte hun sig endelig hjemme.",
+      "note": "Kæden bør deles op ved en naturlig grænse, ikke midt i et fast udtryk."
+    },
+    {
+      "id": "sb-coord-01",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "coordination_vs_subordination",
+      "original": "Hun var syg, og hun gik i seng tidligt.",
+      "options": [
+        "Hun gik i seng tidligt, fordi hun var syg.",
+        "Hun var syg, og hun gik i seng tidligt.",
+        "Hun gik i seng tidligt, selvom hun var syg."
+      ],
+      "correct": "Hun gik i seng tidligt, fordi hun var syg.",
+      "note": "Sætningen udtrykker en årsag, der kræver en ledsætning med \"fordi\", ikke blot sideordning med \"og\"."
+    },
+    {
+      "id": "sb-coord-02",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "coordination_vs_subordination",
+      "original": "Det regnede meget, og vi blev hjemme hele dagen.",
+      "options": [
+        "Vi blev hjemme hele dagen, fordi det regnede meget.",
+        "Det regnede meget, og vi blev hjemme hele dagen.",
+        "Vi blev hjemme hele dagen, selvom det regnede meget."
+      ],
+      "correct": "Vi blev hjemme hele dagen, fordi det regnede meget.",
+      "note": "Årsagssammenhængen kræver \"fordi\"; \"selvom\" ville betyde det modsatte."
+    },
+    {
+      "id": "sb-coord-03",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "coordination_vs_subordination",
+      "original": "Han var meget træt, og han tog på arbejde alligevel.",
+      "options": [
+        "Han tog på arbejde, selvom han var meget træt.",
+        "Han var meget træt, og han tog på arbejde alligevel.",
+        "Han tog på arbejde, fordi han var meget træt."
+      ],
+      "correct": "Han tog på arbejde, selvom han var meget træt.",
+      "note": "Her er der en modsætning (trods trætheden tog han afsted), som kræver \"selvom\", ikke \"fordi\"."
+    },
+    {
+      "id": "sb-coord-04",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "coordination_vs_subordination",
+      "original": "Hun havde ikke tid, og hun hjalp sin ven alligevel.",
+      "options": [
+        "Hun hjalp sin ven, selvom hun ikke havde tid.",
+        "Hun havde ikke tid, og hun hjalp sin ven alligevel.",
+        "Hun hjalp sin ven, fordi hun ikke havde tid."
+      ],
+      "correct": "Hun hjalp sin ven, selvom hun ikke havde tid.",
+      "note": "Modsætningen kræver \"selvom\"."
+    },
+    {
+      "id": "sb-coord-05",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "coordination_vs_subordination",
+      "original": "Vejret bliver godt i morgen, og vi tager til stranden.",
+      "options": [
+        "Hvis vejret bliver godt i morgen, tager vi til stranden.",
+        "Vejret bliver godt i morgen, og vi tager til stranden.",
+        "Selvom vejret bliver godt i morgen, tager vi til stranden."
+      ],
+      "correct": "Hvis vejret bliver godt i morgen, tager vi til stranden.",
+      "note": "Sætningen udtrykker en betingelse og kræver \"hvis\", ikke en indrømmelse med \"selvom\"."
+    },
+    {
+      "id": "sb-coord-06",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "coordination_vs_subordination",
+      "original": "Du skynder dig, og du når toget.",
+      "options": [
+        "Hvis du skynder dig, når du toget.",
+        "Du skynder dig, og du når toget.",
+        "Fordi du skynder dig, når du toget."
+      ],
+      "correct": "Hvis du skynder dig, når du toget.",
+      "note": "Sætningen er en betingelse (\"hvis\"), ikke en allerede opfyldt årsag (\"fordi\")."
+    },
+    {
+      "id": "sb-coord-07",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "coordination_vs_subordination",
+      "original": "Han studerede hårdt, og han bestod eksamen.",
+      "options": [
+        "Han bestod eksamen, fordi han studerede hårdt.",
+        "Han studerede hårdt, og han bestod eksamen.",
+        "Han bestod eksamen, selvom han studerede hårdt."
+      ],
+      "correct": "Han bestod eksamen, fordi han studerede hårdt.",
+      "note": "Der er en klar årsagssammenhæng, der kræver \"fordi\"; \"selvom\" giver en forkert modsætning."
+    },
+    {
+      "id": "sb-coord-08",
+      "level": "B1",
+      "mode": "sentence_boundary",
+      "issue_type": "coordination_vs_subordination",
+      "original": "Prisen var høj, og de købte huset alligevel.",
+      "options": [
+        "De købte huset, selvom prisen var høj.",
+        "Prisen var høj, og de købte huset alligevel.",
+        "De købte huset, fordi prisen var høj."
+      ],
+      "correct": "De købte huset, selvom prisen var høj.",
+      "note": "Her er det en indrømmelse (\"selvom\"), ikke en årsag."
+    },
+    {
+      "id": "sb-coord-09",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "coordination_vs_subordination",
+      "original": "Hun øvede meget, og hun blev bedre til tennis.",
+      "options": [
+        "Hun blev bedre til tennis, fordi hun øvede meget.",
+        "Hun øvede meget, og hun blev bedre til tennis.",
+        "Hun blev bedre til tennis, selvom hun øvede meget."
+      ],
+      "correct": "Hun blev bedre til tennis, fordi hun øvede meget.",
+      "note": "Øvelsen er årsagen til forbedringen."
+    },
+    {
+      "id": "sb-coord-10",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "coordination_vs_subordination",
+      "original": "Det var meget koldt, og børnene legede udenfor alligevel.",
+      "options": [
+        "Børnene legede udenfor, selvom det var meget koldt.",
+        "Det var meget koldt, og børnene legede udenfor alligevel.",
+        "Børnene legede udenfor, fordi det var meget koldt."
+      ],
+      "correct": "Børnene legede udenfor, selvom det var meget koldt.",
+      "note": "Modsætning kræver \"selvom\"."
+    },
+    {
+      "id": "sb-coord-11",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "coordination_vs_subordination",
+      "original": "Du ringer til mig, og jeg kommer med det samme.",
+      "options": [
+        "Hvis du ringer til mig, kommer jeg med det samme.",
+        "Du ringer til mig, og jeg kommer med det samme.",
+        "Selvom du ringer til mig, kommer jeg med det samme."
+      ],
+      "correct": "Hvis du ringer til mig, kommer jeg med det samme.",
+      "note": "Sætningen udtrykker en betingelse, der passer bedst med \"hvis\"; \"selvom\" ville betyde, at opkaldet ikke gør nogen forskel."
+    },
+    {
+      "id": "sb-coord-12",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "coordination_vs_subordination",
+      "original": "Hun manglede penge, og hun lånte af sin bror.",
+      "options": [
+        "Hun lånte af sin bror, fordi hun manglede penge.",
+        "Hun manglede penge, og hun lånte af sin bror.",
+        "Hun lånte af sin bror, selvom hun manglede penge."
+      ],
+      "correct": "Hun lånte af sin bror, fordi hun manglede penge.",
+      "note": "Pengemanglen er årsagen til lånet."
+    },
+    {
+      "id": "sb-coord-13",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "coordination_vs_subordination",
+      "original": "Toget var forsinket, og vi nåede mødet til tiden alligevel.",
+      "options": [
+        "Vi nåede mødet til tiden, selvom toget var forsinket.",
+        "Toget var forsinket, og vi nåede mødet til tiden alligevel.",
+        "Vi nåede mødet til tiden, fordi toget var forsinket."
+      ],
+      "correct": "Vi nåede mødet til tiden, selvom toget var forsinket.",
+      "note": "Forsinkelsen burde have forhindret rettidig ankomst; derfor kræves \"selvom\"."
+    },
+    {
+      "id": "sb-coord-14",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "coordination_vs_subordination",
+      "original": "Du arbejder hårdt, og du får en forfremmelse.",
+      "options": [
+        "Hvis du arbejder hårdt, får du en forfremmelse.",
+        "Du arbejder hårdt, og du får en forfremmelse.",
+        "Fordi du arbejder hårdt, får du en forfremmelse."
+      ],
+      "correct": "Hvis du arbejder hårdt, får du en forfremmelse.",
+      "note": "Sætningen udtrykker en fremtidig betingelse, ikke en allerede indtruffet årsag."
+    },
+    {
+      "id": "sb-coord-15",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "coordination_vs_subordination",
+      "original": "Hun var bange for flyvning, og hun rejste til Japan alene.",
+      "options": [
+        "Hun rejste til Japan alene, selvom hun var bange for flyvning.",
+        "Hun var bange for flyvning, og hun rejste til Japan alene.",
+        "Hun rejste til Japan alene, fordi hun var bange for flyvning."
+      ],
+      "correct": "Hun rejste til Japan alene, selvom hun var bange for flyvning.",
+      "note": "Frygten burde have holdt hende hjemme; derfor kræves modsætningskonjunktionen \"selvom\"."
+    },
+    {
+      "id": "sb-coord-16",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "coordination_vs_subordination",
+      "original": "Han glemte sin nøgle, og han kom alligevel ind i huset.",
+      "options": [
+        "Han kom ind i huset, selvom han glemte sin nøgle.",
+        "Han glemte sin nøgle, og han kom alligevel ind i huset.",
+        "Han kom ind i huset, fordi han glemte sin nøgle."
+      ],
+      "correct": "Han kom ind i huset, selvom han glemte sin nøgle.",
+      "note": "Det at glemme nøglen burde have forhindret ham i at komme ind; derfor \"selvom\"."
+    },
+    {
+      "id": "sb-coord-17",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "coordination_vs_subordination",
+      "original": "Butikken har udsalg, og priserne falder med halvdelen.",
+      "options": [
+        "Fordi butikken har udsalg, falder priserne med halvdelen.",
+        "Butikken har udsalg, og priserne falder med halvdelen.",
+        "Selvom butikken har udsalg, falder priserne med halvdelen."
+      ],
+      "correct": "Fordi butikken har udsalg, falder priserne med halvdelen.",
+      "note": "Udsalget er årsagen til prisfaldet."
+    },
+    {
+      "id": "sb-coord-18",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "coordination_vs_subordination",
+      "original": "Hun sov dårligt, og hun var fuld af energi hele dagen.",
+      "options": [
+        "Hun var fuld af energi hele dagen, selvom hun sov dårligt.",
+        "Hun sov dårligt, og hun var fuld af energi hele dagen.",
+        "Hun var fuld af energi hele dagen, fordi hun sov dårligt."
+      ],
+      "correct": "Hun var fuld af energi hele dagen, selvom hun sov dårligt.",
+      "note": "Dårlig søvn burde normalt give lavt energiniveau; derfor kræves \"selvom\"."
+    },
+    {
+      "id": "sb-coord-19",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "coordination_vs_subordination",
+      "original": "Vejret bliver dårligt i weekenden, og vi aflyser turen.",
+      "options": [
+        "Hvis vejret bliver dårligt i weekenden, aflyser vi turen.",
+        "Vejret bliver dårligt i weekenden, og vi aflyser turen.",
+        "Fordi vejret bliver dårligt i weekenden, aflyser vi turen."
+      ],
+      "correct": "Hvis vejret bliver dårligt i weekenden, aflyser vi turen.",
+      "note": "Sætningen er en fremtidig betingelse, ikke en allerede kendt årsag."
+    },
+    {
+      "id": "sb-coord-20",
+      "level": "B2",
+      "mode": "sentence_boundary",
+      "issue_type": "coordination_vs_subordination",
+      "original": "Han havde aldrig lavet mad før, og retten blev en succes.",
+      "options": [
+        "Retten blev en succes, selvom han aldrig havde lavet mad før.",
+        "Han havde aldrig lavet mad før, og retten blev en succes.",
+        "Retten blev en succes, fordi han aldrig havde lavet mad før."
+      ],
+      "correct": "Retten blev en succes, selvom han aldrig havde lavet mad før.",
+      "note": "Manglende erfaring burde have gjort resultatet dårligere; derfor kræves \"selvom\"."
+    },
+    {
+      "id": "sb-coord-21",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "coordination_vs_subordination",
+      "original": "Du læser bogen igennem, og du forstår handlingen bedre.",
+      "options": [
+        "Hvis du læser bogen igennem, forstår du handlingen bedre.",
+        "Du læser bogen igennem, og du forstår handlingen bedre.",
+        "Selvom du læser bogen igennem, forstår du handlingen bedre."
+      ],
+      "correct": "Hvis du læser bogen igennem, forstår du handlingen bedre.",
+      "note": "Sætningen udtrykker en betingelse for bedre forståelse, ikke en modsætning."
+    },
+    {
+      "id": "sb-coord-22",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "coordination_vs_subordination",
+      "original": "Hun fik dårlig kritik af sin chef, og hun blev forfremmet senere samme år.",
+      "options": [
+        "Hun blev forfremmet senere samme år, selvom hun fik dårlig kritik af sin chef.",
+        "Hun fik dårlig kritik af sin chef, og hun blev forfremmet senere samme år.",
+        "Hun blev forfremmet senere samme år, fordi hun fik dårlig kritik af sin chef."
+      ],
+      "correct": "Hun blev forfremmet senere samme år, selvom hun fik dårlig kritik af sin chef.",
+      "note": "Dårlig kritik burde normalt ikke føre til forfremmelse; derfor kræves modsætningskonjunktionen \"selvom\"."
+    },
+    {
+      "id": "sb-coord-23",
+      "level": "C1",
+      "mode": "sentence_boundary",
+      "issue_type": "coordination_vs_subordination",
+      "original": "Hun trænede ikke i flere måneder, og hun vandt stadig løbet.",
+      "options": [
+        "Hun vandt stadig løbet, selvom hun ikke havde trænet i flere måneder.",
+        "Hun trænede ikke i flere måneder, og hun vandt stadig løbet.",
+        "Hun vandt stadig løbet, fordi hun ikke havde trænet i flere måneder."
+      ],
+      "correct": "Hun vandt stadig løbet, selvom hun ikke havde trænet i flere måneder.",
+      "note": "Manglende træning burde normalt forhindre en sejr; derfor kræves modsætningskonjunktionen \"selvom\"."
+    }
+  ];
+
+
   global.SKRIVEKONTROLLEN_DATA = {
     find_error: FIND_ERROR,
     comma: COMMA,
-    sentence_boundary: [],
+    sentence_boundary: SENTENCE_BOUNDARY,
     tense_consistency: [],
     reference: [],
     edit_text: [],

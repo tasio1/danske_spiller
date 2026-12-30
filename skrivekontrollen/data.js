@@ -14203,14 +14203,14 @@
     "error_spans": [
       {
         "start_token": 3,
-        "end_token": 3,
-        "original": "dækkede",
+        "end_token": 6,
+        "original": "dækkede vi allerede bordet.",
         "accepted_replacements": [
-          "havde dækket"
+          "havde vi allerede dækket bordet."
         ]
       }
     ],
-    "corrected": "Da gæsterne ankom, havde dækket vi allerede bordet.",
+    "corrected": "Da gæsterne ankom, havde vi allerede dækket bordet.",
     "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"dækkede\" til \"havde dækket\"."
   },
   {
@@ -14221,14 +14221,14 @@
     "error_spans": [
       {
         "start_token": 3,
-        "end_token": 3,
-        "original": "fandt",
+        "end_token": 7,
+        "original": "fandt vi allerede vores pladser.",
         "accepted_replacements": [
-          "havde fundet"
+          "havde vi allerede fundet vores pladser."
         ]
       }
     ],
-    "corrected": "Da filmen begyndte, havde fundet vi allerede vores pladser.",
+    "corrected": "Da filmen begyndte, havde vi allerede fundet vores pladser.",
     "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"fandt\" til \"havde fundet\"."
   },
   {
@@ -14239,14 +14239,14 @@
     "error_spans": [
       {
         "start_token": 4,
-        "end_token": 4,
-        "original": "afsluttede",
+        "end_token": 7,
+        "original": "afsluttede eleverne allerede opgaven.",
         "accepted_replacements": [
-          "havde afsluttet"
+          "havde eleverne allerede afsluttet opgaven."
         ]
       }
     ],
-    "corrected": "Da læreren kom ind, havde afsluttet eleverne allerede opgaven.",
+    "corrected": "Da læreren kom ind, havde eleverne allerede afsluttet opgaven.",
     "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"afsluttede\" til \"havde afsluttet\"."
   },
   {
@@ -14257,14 +14257,14 @@
     "error_spans": [
       {
         "start_token": 5,
-        "end_token": 5,
-        "original": "satte",
+        "end_token": 9,
+        "original": "satte vi os allerede ned.",
         "accepted_replacements": [
-          "havde sat"
+          "havde vi os allerede sat ned."
         ]
       }
     ],
-    "corrected": "Da toget kørte fra perronen, havde sat vi os allerede ned.",
+    "corrected": "Da toget kørte fra perronen, havde vi os allerede sat ned.",
     "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"satte\" til \"havde sat\"."
   },
   {
@@ -14275,14 +14275,14 @@
     "error_spans": [
       {
         "start_token": 3,
-        "end_token": 3,
-        "original": "lavede",
+        "end_token": 7,
+        "original": "lavede min mor allerede morgenmad.",
         "accepted_replacements": [
-          "havde lavet"
+          "havde min mor allerede lavet morgenmad."
         ]
       }
     ],
-    "corrected": "Da jeg vågnede, havde lavet min mor allerede morgenmad.",
+    "corrected": "Da jeg vågnede, havde min mor allerede lavet morgenmad.",
     "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"lavede\" til \"havde lavet\"."
   },
   {
@@ -14293,14 +14293,14 @@
     "error_spans": [
       {
         "start_token": 3,
-        "end_token": 3,
-        "original": "sendte",
+        "end_token": 8,
+        "original": "sendte jeg allerede rapporten af sted.",
         "accepted_replacements": [
-          "havde sendt"
+          "havde jeg allerede sendt rapporten af sted."
         ]
       }
     ],
-    "corrected": "Da chefen ringede, havde sendt jeg allerede rapporten af sted.",
+    "corrected": "Da chefen ringede, havde jeg allerede sendt rapporten af sted.",
     "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"sendte\" til \"havde sendt\"."
   },
   {
@@ -14311,14 +14311,14 @@
     "error_spans": [
       {
         "start_token": 3,
-        "end_token": 3,
-        "original": "købte",
+        "end_token": 6,
+        "original": "købte vi allerede billetterne.",
         "accepted_replacements": [
-          "havde købt"
+          "havde vi allerede købt billetterne."
         ]
       }
     ],
-    "corrected": "Da bussen ankom, havde købt vi allerede billetterne.",
+    "corrected": "Da bussen ankom, havde vi allerede købt billetterne.",
     "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"købte\" til \"havde købt\"."
   },
   {
@@ -14329,14 +14329,14 @@
     "error_spans": [
       {
         "start_token": 3,
-        "end_token": 3,
-        "original": "pakkede",
+        "end_token": 7,
+        "original": "pakkede børnene allerede legetøjet sammen.",
         "accepted_replacements": [
-          "havde pakket"
+          "havde børnene allerede pakket legetøjet sammen."
         ]
       }
     ],
-    "corrected": "Da regnen stoppede, havde pakket børnene allerede legetøjet sammen.",
+    "corrected": "Da regnen stoppede, havde børnene allerede pakket legetøjet sammen.",
     "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"pakkede\" til \"havde pakket\"."
   },
   {
@@ -14347,14 +14347,14 @@
     "error_spans": [
       {
         "start_token": 3,
-        "end_token": 3,
-        "original": "ryddede",
+        "end_token": 8,
+        "original": "ryddede værterne allerede op i køkkenet.",
         "accepted_replacements": [
-          "havde ryddet"
+          "havde værterne allerede ryddet op i køkkenet."
         ]
       }
     ],
-    "corrected": "Da festen sluttede, havde ryddet værterne allerede op i køkkenet.",
+    "corrected": "Da festen sluttede, havde værterne allerede ryddet op i køkkenet.",
     "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"ryddede\" til \"havde ryddet\"."
   },
   {
@@ -14365,14 +14365,14 @@
     "error_spans": [
       {
         "start_token": 4,
-        "end_token": 4,
-        "original": "forlod",
+        "end_token": 7,
+        "original": "forlod fiskerne allerede havnen.",
         "accepted_replacements": [
-          "havde forladt"
+          "havde fiskerne allerede forladt havnen."
         ]
       }
     ],
-    "corrected": "Da solen stod op, havde forladt fiskerne allerede havnen.",
+    "corrected": "Da solen stod op, havde fiskerne allerede forladt havnen.",
     "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"forlod\" til \"havde forladt\"."
   },
   {
@@ -14383,14 +14383,14 @@
     "error_spans": [
       {
         "start_token": 4,
-        "end_token": 4,
-        "original": "scorede",
+        "end_token": 8,
+        "original": "scorede holdet allerede tre mål.",
         "accepted_replacements": [
-          "havde scoret"
+          "havde holdet allerede scoret tre mål."
         ]
       }
     ],
-    "corrected": "Da dommeren fløjtede af, havde scoret holdet allerede tre mål.",
+    "corrected": "Da dommeren fløjtede af, havde holdet allerede scoret tre mål.",
     "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"scorede\" til \"havde scoret\"."
   },
   {
@@ -14401,14 +14401,14 @@
     "error_spans": [
       {
         "start_token": 6,
-        "end_token": 6,
-        "original": "undersøgte",
+        "end_token": 9,
+        "original": "undersøgte sygeplejersken allerede patienten.",
         "accepted_replacements": [
-          "havde undersøgt"
+          "havde sygeplejersken allerede undersøgt patienten."
         ]
       }
     ],
-    "corrected": "Da lægen kom ind på stuen, havde undersøgt sygeplejersken allerede patienten.",
+    "corrected": "Da lægen kom ind på stuen, havde sygeplejersken allerede undersøgt patienten.",
     "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"undersøgte\" til \"havde undersøgt\"."
   },
   {
@@ -14419,14 +14419,14 @@
     "error_spans": [
       {
         "start_token": 6,
-        "end_token": 6,
-        "original": "lavede",
+        "end_token": 11,
+        "original": "lavede min søn allerede sine lektier.",
         "accepted_replacements": [
-          "havde lavet"
+          "havde min søn allerede lavet sine lektier."
         ]
       }
     ],
-    "corrected": "Da jeg kom hjem fra arbejde, havde lavet min søn allerede sine lektier.",
+    "corrected": "Da jeg kom hjem fra arbejde, havde min søn allerede lavet sine lektier.",
     "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"lavede\" til \"havde lavet\"."
   },
   {
@@ -14437,14 +14437,14 @@
     "error_spans": [
       {
         "start_token": 3,
-        "end_token": 3,
-        "original": "slukkede",
+        "end_token": 9,
+        "original": "slukkede naboerne allerede det meste af ilden.",
         "accepted_replacements": [
-          "havde slukket"
+          "havde naboerne allerede slukket det meste af ilden."
         ]
       }
     ],
-    "corrected": "Da brandvæsnet ankom, havde slukket naboerne allerede det meste af ilden.",
+    "corrected": "Da brandvæsnet ankom, havde naboerne allerede slukket det meste af ilden.",
     "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"slukkede\" til \"havde slukket\"."
   },
   {
@@ -14455,14 +14455,14 @@
     "error_spans": [
       {
         "start_token": 3,
-        "end_token": 3,
-        "original": "hentede",
+        "end_token": 6,
+        "original": "hentede vi allerede bagagen.",
         "accepted_replacements": [
-          "havde hentet"
+          "havde vi allerede hentet bagagen."
         ]
       }
     ],
-    "corrected": "Da flyet landede, havde hentet vi allerede bagagen.",
+    "corrected": "Da flyet landede, havde vi allerede hentet bagagen.",
     "note": "Handlingen var allerede sket, før den anden handling i sætningen indtraf, og skal derfor stå i førdatid; derfor rettes \"hentede\" til \"havde hentet\"."
   }
 ];

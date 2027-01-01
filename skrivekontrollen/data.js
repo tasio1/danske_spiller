@@ -14468,12 +14468,2115 @@
 ];
 
 
+var REFERENCE = [
+  {
+    "id": "ref-dd-01",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Peter solgte sin gamle bil i går.",
+    "original": "Det stod i carporten i tre år.",
+    "options": [
+      "Den stod i carporten i tre år.",
+      "Det stod i carporten i tre år.",
+      "De stod i carporten i tre år."
+    ],
+    "correct": "Den stod i carporten i tre år.",
+    "note": "\"bil\" er et en-ord, derfor skal det henvisende pronomen være \"den\", ikke \"det\" eller \"de\"."
+  },
+  {
+    "id": "ref-dd-02",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Maria arvede et hus af sin bedstemor.",
+    "original": "Den ligger ude på landet.",
+    "options": [
+      "Det ligger ude på landet.",
+      "Den ligger ude på landet.",
+      "De ligger ude på landet."
+    ],
+    "correct": "Det ligger ude på landet.",
+    "note": "\"hus\" er et et-ord, derfor skal det henvisende pronomen være \"det\", ikke \"den\" eller \"de\"."
+  },
+  {
+    "id": "ref-dd-03",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Søren fandt sin gamle cykel på loftet.",
+    "original": "Det havde ikke været brugt i årevis.",
+    "options": [
+      "Den havde ikke været brugt i årevis.",
+      "Det havde ikke været brugt i årevis.",
+      "De havde ikke været brugt i årevis."
+    ],
+    "correct": "Den havde ikke været brugt i årevis.",
+    "note": "\"cykel\" er et en-ord, derfor skal det henvisende pronomen være \"den\", ikke \"det\" eller \"de\"."
+  },
+  {
+    "id": "ref-dd-04",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Anna indrettede et nyt værelse til sin datter.",
+    "original": "Den lå ved siden af køkkenet.",
+    "options": [
+      "Det lå ved siden af køkkenet.",
+      "Den lå ved siden af køkkenet.",
+      "De lå ved siden af køkkenet."
+    ],
+    "correct": "Det lå ved siden af køkkenet.",
+    "note": "\"værelse\" er et et-ord, derfor skal det henvisende pronomen være \"det\", ikke \"den\" eller \"de\"."
+  },
+  {
+    "id": "ref-dd-05",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Lars mistede sin telefon på stationen.",
+    "original": "Det blev aldrig fundet.",
+    "options": [
+      "Den blev aldrig fundet.",
+      "Det blev aldrig fundet.",
+      "De blev aldrig fundet."
+    ],
+    "correct": "Den blev aldrig fundet.",
+    "note": "\"telefon\" er et en-ord, derfor skal det henvisende pronomen være \"den\", ikke \"det\" eller \"de\"."
+  },
+  {
+    "id": "ref-dd-06",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Mette købte et skab til entréen.",
+    "original": "Den skulle samles selv.",
+    "options": [
+      "Det skulle samles selv.",
+      "Den skulle samles selv.",
+      "De skulle samles selv."
+    ],
+    "correct": "Det skulle samles selv.",
+    "note": "\"skab\" er et et-ord, derfor skal det henvisende pronomen være \"det\", ikke \"den\" eller \"de\"."
+  },
+  {
+    "id": "ref-dd-07",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Thomas lånte en bog på biblioteket.",
+    "original": "Det skulle afleveres om to uger.",
+    "options": [
+      "Den skulle afleveres om to uger.",
+      "Det skulle afleveres om to uger.",
+      "De skulle afleveres om to uger."
+    ],
+    "correct": "Den skulle afleveres om to uger.",
+    "note": "\"bog\" er et en-ord, derfor skal det henvisende pronomen være \"den\", ikke \"det\" eller \"de\"."
+  },
+  {
+    "id": "ref-dd-08",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Sofie byggede et bord af gammelt træ.",
+    "original": "Den stod nu i haven.",
+    "options": [
+      "Det stod nu i haven.",
+      "Den stod nu i haven.",
+      "De stod nu i haven."
+    ],
+    "correct": "Det stod nu i haven.",
+    "note": "\"bord\" er et et-ord, derfor skal det henvisende pronomen være \"det\", ikke \"den\" eller \"de\"."
+  },
+  {
+    "id": "ref-dd-09",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Nikolaj abonnerede på en avis for et år siden.",
+    "original": "Det kom hver morgen.",
+    "options": [
+      "Den kom hver morgen.",
+      "Det kom hver morgen.",
+      "De kom hver morgen."
+    ],
+    "correct": "Den kom hver morgen.",
+    "note": "\"avis\" er et en-ord, derfor skal det henvisende pronomen være \"den\", ikke \"det\" eller \"de\"."
+  },
+  {
+    "id": "ref-dd-10",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Ida fandt et gammelt kort i en skuffe.",
+    "original": "Den viste hele byen.",
+    "options": [
+      "Det viste hele byen.",
+      "Den viste hele byen.",
+      "De viste hele byen."
+    ],
+    "correct": "Det viste hele byen.",
+    "note": "\"kort\" er et et-ord, derfor skal det henvisende pronomen være \"det\", ikke \"den\" eller \"de\"."
+  },
+  {
+    "id": "ref-dd-11",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Jonas pakkede en stor kuffert til rejsen.",
+    "original": "Det vejede alt for meget.",
+    "options": [
+      "Den vejede alt for meget.",
+      "Det vejede alt for meget.",
+      "De vejede alt for meget."
+    ],
+    "correct": "Den vejede alt for meget.",
+    "note": "\"kuffert\" er et en-ord, derfor skal det henvisende pronomen være \"den\", ikke \"det\" eller \"de\"."
+  },
+  {
+    "id": "ref-dd-12",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Camilla fornyede sit pas inden ferien.",
+    "original": "Den var udløbet sidste måned.",
+    "options": [
+      "Det var udløbet sidste måned.",
+      "Den var udløbet sidste måned.",
+      "De var udløbet sidste måned."
+    ],
+    "correct": "Det var udløbet sidste måned.",
+    "note": "\"pas\" er et et-ord, derfor skal det henvisende pronomen være \"det\", ikke \"den\" eller \"de\"."
+  },
+  {
+    "id": "ref-dd-13",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Frederik tændte en lampe på kontoret.",
+    "original": "Det blev stående hele natten.",
+    "options": [
+      "Den blev stående hele natten.",
+      "Det blev stående hele natten.",
+      "De blev stående hele natten."
+    ],
+    "correct": "Den blev stående hele natten.",
+    "note": "\"lampe\" er et en-ord, derfor skal det henvisende pronomen være \"den\", ikke \"det\" eller \"de\"."
+  },
+  {
+    "id": "ref-dd-14",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Laura vaskede et tæppe fra stuen.",
+    "original": "Den tørrede på altanen.",
+    "options": [
+      "Det tørrede på altanen.",
+      "Den tørrede på altanen.",
+      "De tørrede på altanen."
+    ],
+    "correct": "Det tørrede på altanen.",
+    "note": "\"tæppe\" er et et-ord, derfor skal det henvisende pronomen være \"det\", ikke \"den\" eller \"de\"."
+  },
+  {
+    "id": "ref-dd-15",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Emil flyttede en seng ind på værelset.",
+    "original": "Det fyldte hele rummet.",
+    "options": [
+      "Den fyldte hele rummet.",
+      "Det fyldte hele rummet.",
+      "De fyldte hele rummet."
+    ],
+    "correct": "Den fyldte hele rummet.",
+    "note": "\"seng\" er et en-ord, derfor skal det henvisende pronomen være \"den\", ikke \"det\" eller \"de\"."
+  },
+  {
+    "id": "ref-dd-16",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Clara knuste et glas i køkkenet.",
+    "original": "Den lå i skår på gulvet.",
+    "options": [
+      "Det lå i skår på gulvet.",
+      "Den lå i skår på gulvet.",
+      "De lå i skår på gulvet."
+    ],
+    "correct": "Det lå i skår på gulvet.",
+    "note": "\"glas\" er et et-ord, derfor skal det henvisende pronomen være \"det\", ikke \"den\" eller \"de\"."
+  },
+  {
+    "id": "ref-dd-17",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Peter opdaterede en computer på arbejdet.",
+    "original": "Det blev hurtigere bagefter.",
+    "options": [
+      "Den blev hurtigere bagefter.",
+      "Det blev hurtigere bagefter.",
+      "De blev hurtigere bagefter."
+    ],
+    "correct": "Den blev hurtigere bagefter.",
+    "note": "\"computer\" er et en-ord, derfor skal det henvisende pronomen være \"den\", ikke \"det\" eller \"de\"."
+  },
+  {
+    "id": "ref-dd-18",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Maria abonnerede på et blad om have.",
+    "original": "Den udkom hver måned.",
+    "options": [
+      "Det udkom hver måned.",
+      "Den udkom hver måned.",
+      "De udkom hver måned."
+    ],
+    "correct": "Det udkom hver måned.",
+    "note": "\"blad\" er et et-ord, derfor skal det henvisende pronomen være \"det\", ikke \"den\" eller \"de\"."
+  },
+  {
+    "id": "ref-dd-19",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Søren hængte en jakke i entréen.",
+    "original": "Det tilhørte hans bror.",
+    "options": [
+      "Den tilhørte hans bror.",
+      "Det tilhørte hans bror.",
+      "De tilhørte hans bror."
+    ],
+    "correct": "Den tilhørte hans bror.",
+    "note": "\"jakke\" er et en-ord, derfor skal det henvisende pronomen være \"den\", ikke \"det\" eller \"de\"."
+  },
+  {
+    "id": "ref-dd-20",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Anna åbnede et vindue i soveværelset.",
+    "original": "Den var gået i stykker.",
+    "options": [
+      "Det var gået i stykker.",
+      "Den var gået i stykker.",
+      "De var gået i stykker."
+    ],
+    "correct": "Det var gået i stykker.",
+    "note": "\"vindue\" er et et-ord, derfor skal det henvisende pronomen være \"det\", ikke \"den\" eller \"de\"."
+  },
+  {
+    "id": "ref-dd-21",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Lars skænkede en kop kaffe til sin gæst.",
+    "original": "Det stod stadig på bordet.",
+    "options": [
+      "Den stod stadig på bordet.",
+      "Det stod stadig på bordet.",
+      "De stod stadig på bordet."
+    ],
+    "correct": "Den stod stadig på bordet.",
+    "note": "\"kop\" er et en-ord, derfor skal det henvisende pronomen være \"den\", ikke \"det\" eller \"de\"."
+  },
+  {
+    "id": "ref-dd-22",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Mette tog et billede af solnedgangen.",
+    "original": "Den hang nu på væggen.",
+    "options": [
+      "Det hang nu på væggen.",
+      "Den hang nu på væggen.",
+      "De hang nu på væggen."
+    ],
+    "correct": "Det hang nu på væggen.",
+    "note": "\"billede\" er et et-ord, derfor skal det henvisende pronomen være \"det\", ikke \"den\" eller \"de\"."
+  },
+  {
+    "id": "ref-dd-23",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Thomas pakkede en taske til skolen.",
+    "original": "Det blev glemt i bussen.",
+    "options": [
+      "Den blev glemt i bussen.",
+      "Det blev glemt i bussen.",
+      "De blev glemt i bussen."
+    ],
+    "correct": "Den blev glemt i bussen.",
+    "note": "\"taske\" er et en-ord, derfor skal det henvisende pronomen være \"den\", ikke \"det\" eller \"de\"."
+  },
+  {
+    "id": "ref-dd-24",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Sofie hængte et spejl op i gangen.",
+    "original": "Den faldt ned om natten.",
+    "options": [
+      "Det faldt ned om natten.",
+      "Den faldt ned om natten.",
+      "De faldt ned om natten."
+    ],
+    "correct": "Det faldt ned om natten.",
+    "note": "\"spejl\" er et et-ord, derfor skal det henvisende pronomen være \"det\", ikke \"den\" eller \"de\"."
+  },
+  {
+    "id": "ref-dd-25",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "den_det_de",
+    "context": "Nikolaj mistede en nøgle til lejligheden.",
+    "original": "Det dukkede aldrig op igen.",
+    "options": [
+      "Den dukkede aldrig op igen.",
+      "Det dukkede aldrig op igen.",
+      "De dukkede aldrig op igen."
+    ],
+    "correct": "Den dukkede aldrig op igen.",
+    "note": "\"nøgle\" er et en-ord, derfor skal det henvisende pronomen være \"den\", ikke \"det\" eller \"de\"."
+  },
+  {
+    "id": "ref-shh-01",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Peter cyklede hjem fra arbejde i går.",
+    "original": "Sin cykel havde et fladt dæk.",
+    "options": [
+      "Hans cykel havde et fladt dæk.",
+      "Sin cykel havde et fladt dæk.",
+      "Hendes cykel havde et fladt dæk."
+    ],
+    "correct": "Hans cykel havde et fladt dæk.",
+    "note": "\"sin\" kan kun referere til subjektet i sin egen sætning; da ejeren er personen, der blev nævnt i den foregående sætning, skal det hedde \"hans\"."
+  },
+  {
+    "id": "ref-shh-02",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Maria handlede ind i det nye supermarked.",
+    "original": "Sin indkøbsvogn var næsten fuld.",
+    "options": [
+      "Hendes indkøbsvogn var næsten fuld.",
+      "Sin indkøbsvogn var næsten fuld.",
+      "Hans indkøbsvogn var næsten fuld."
+    ],
+    "correct": "Hendes indkøbsvogn var næsten fuld.",
+    "note": "\"sin\" kan kun referere til subjektet i sin egen sætning; da ejeren er personen, der blev nævnt i den foregående sætning, skal det hedde \"hendes\"."
+  },
+  {
+    "id": "ref-shh-03",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Lars og Anne flyttede til en ny lejlighed i weekenden.",
+    "original": "sine kasser stod stadig upakkede.",
+    "options": [
+      "Deres kasser stod stadig upakkede.",
+      "sine kasser stod stadig upakkede.",
+      "Hans kasser stod stadig upakkede."
+    ],
+    "correct": "Deres kasser stod stadig upakkede.",
+    "note": "\"sine\" kan kun referere til subjektet i sin egen sætning; da ejeren er de to personer, der blev nævnt i den foregående sætning, skal det hedde \"deres\"."
+  },
+  {
+    "id": "ref-shh-04",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Søren ringede til chefen tidligt om morgenen.",
+    "original": "Sin besked blev aldrig besvaret.",
+    "options": [
+      "Hans besked blev aldrig besvaret.",
+      "Sin besked blev aldrig besvaret.",
+      "Hendes besked blev aldrig besvaret."
+    ],
+    "correct": "Hans besked blev aldrig besvaret.",
+    "note": "\"sin\" kan kun referere til subjektet i sin egen sætning; da ejeren er personen, der blev nævnt i den foregående sætning, skal det hedde \"hans\"."
+  },
+  {
+    "id": "ref-shh-05",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Camilla skyndte sig ud ad døren om morgenen.",
+    "original": "Sin telefon ringede hele vejen til stationen.",
+    "options": [
+      "Hendes telefon ringede hele vejen til stationen.",
+      "Sin telefon ringede hele vejen til stationen.",
+      "Hans telefon ringede hele vejen til stationen."
+    ],
+    "correct": "Hendes telefon ringede hele vejen til stationen.",
+    "note": "\"sin\" kan kun referere til subjektet i sin egen sætning; da ejeren er personen, der blev nævnt i den foregående sætning, skal det hedde \"hendes\"."
+  },
+  {
+    "id": "ref-shh-06",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Jonas rejste alene til København i sidste uge.",
+    "original": "Sin taske blev væk i lufthavnen.",
+    "options": [
+      "Hans taske blev væk i lufthavnen.",
+      "Sin taske blev væk i lufthavnen.",
+      "Hendes taske blev væk i lufthavnen."
+    ],
+    "correct": "Hans taske blev væk i lufthavnen.",
+    "note": "\"sin\" kan kun referere til subjektet i sin egen sætning; da ejeren er personen, der blev nævnt i den foregående sætning, skal det hedde \"hans\"."
+  },
+  {
+    "id": "ref-shh-07",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Ida parkerede foran butikken et øjeblik.",
+    "original": "Sin bil blev slæbt væk kort efter.",
+    "options": [
+      "Hendes bil blev slæbt væk kort efter.",
+      "Sin bil blev slæbt væk kort efter.",
+      "Hans bil blev slæbt væk kort efter."
+    ],
+    "correct": "Hendes bil blev slæbt væk kort efter.",
+    "note": "\"sin\" kan kun referere til subjektet i sin egen sætning; da ejeren er personen, der blev nævnt i den foregående sætning, skal det hedde \"hendes\"."
+  },
+  {
+    "id": "ref-shh-08",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Thomas og Sofie tog på ferie i sidste måned.",
+    "original": "sine nøgler lå glemt på køkkenbordet.",
+    "options": [
+      "Deres nøgler lå glemt på køkkenbordet.",
+      "sine nøgler lå glemt på køkkenbordet.",
+      "Hans nøgler lå glemt på køkkenbordet."
+    ],
+    "correct": "Deres nøgler lå glemt på køkkenbordet.",
+    "note": "\"sine\" kan kun referere til subjektet i sin egen sætning; da ejeren er de to personer, der blev nævnt i den foregående sætning, skal det hedde \"deres\"."
+  },
+  {
+    "id": "ref-shh-09",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Frederik arbejdede hjemmefra hele ugen.",
+    "original": "Sin computer gik ned om onsdagen.",
+    "options": [
+      "Hans computer gik ned om onsdagen.",
+      "Sin computer gik ned om onsdagen.",
+      "Hendes computer gik ned om onsdagen."
+    ],
+    "correct": "Hans computer gik ned om onsdagen.",
+    "note": "\"sin\" kan kun referere til subjektet i sin egen sætning; da ejeren er personen, der blev nævnt i den foregående sætning, skal det hedde \"hans\"."
+  },
+  {
+    "id": "ref-shh-10",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Laura flyttede ind i en ny lejlighed i januar.",
+    "original": "Sin regning kom en måned for sent.",
+    "options": [
+      "Hendes regning kom en måned for sent.",
+      "Sin regning kom en måned for sent.",
+      "Hans regning kom en måned for sent."
+    ],
+    "correct": "Hendes regning kom en måned for sent.",
+    "note": "\"sin\" kan kun referere til subjektet i sin egen sætning; da ejeren er personen, der blev nævnt i den foregående sætning, skal det hedde \"hendes\"."
+  },
+  {
+    "id": "ref-shh-11",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Emil startede i et nyt job i mandags.",
+    "original": "Sin uniform passede slet ikke.",
+    "options": [
+      "Hans uniform passede slet ikke.",
+      "Sin uniform passede slet ikke.",
+      "Hendes uniform passede slet ikke."
+    ],
+    "correct": "Hans uniform passede slet ikke.",
+    "note": "\"sin\" kan kun referere til subjektet i sin egen sætning; da ejeren er personen, der blev nævnt i den foregående sætning, skal det hedde \"hans\"."
+  },
+  {
+    "id": "ref-shh-12",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Clara blev forfremmet sidste efterår.",
+    "original": "Sit kontor lå nu på tredje sal.",
+    "options": [
+      "Hendes kontor lå nu på tredje sal.",
+      "Sit kontor lå nu på tredje sal.",
+      "Hans kontor lå nu på tredje sal."
+    ],
+    "correct": "Hendes kontor lå nu på tredje sal.",
+    "note": "\"sit\" kan kun referere til subjektet i sin egen sætning; da ejeren er personen, der blev nævnt i den foregående sætning, skal det hedde \"hendes\"."
+  },
+  {
+    "id": "ref-shh-13",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Nikolaj gik forbi biblioteket hver dag.",
+    "original": "Sin bog blev afleveret for sent.",
+    "options": [
+      "Hans bog blev afleveret for sent.",
+      "Sin bog blev afleveret for sent.",
+      "Hendes bog blev afleveret for sent."
+    ],
+    "correct": "Hans bog blev afleveret for sent.",
+    "note": "\"sin\" kan kun referere til subjektet i sin egen sætning; da ejeren er personen, der blev nævnt i den foregående sætning, skal det hedde \"hans\"."
+  },
+  {
+    "id": "ref-shh-14",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Mette rejste til Italien i sommerferien.",
+    "original": "Sit pas var næsten udløbet.",
+    "options": [
+      "Hendes pas var næsten udløbet.",
+      "Sit pas var næsten udløbet.",
+      "Hans pas var næsten udløbet."
+    ],
+    "correct": "Hendes pas var næsten udløbet.",
+    "note": "\"sit\" kan kun referere til subjektet i sin egen sætning; da ejeren er personen, der blev nævnt i den foregående sætning, skal det hedde \"hendes\"."
+  },
+  {
+    "id": "ref-shh-15",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Lars filmede hele koncerten fra scenekanten.",
+    "original": "Sit kamera løb tør for batteri.",
+    "options": [
+      "Hans kamera løb tør for batteri.",
+      "Sit kamera løb tør for batteri.",
+      "Hendes kamera løb tør for batteri."
+    ],
+    "correct": "Hans kamera løb tør for batteri.",
+    "note": "\"sit\" kan kun referere til subjektet i sin egen sætning; da ejeren er personen, der blev nævnt i den foregående sætning, skal det hedde \"hans\"."
+  },
+  {
+    "id": "ref-shh-16",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Anna cyklede til arbejde hver dag om sommeren.",
+    "original": "Sin cykelhjelm var revnet for neden.",
+    "options": [
+      "Hendes cykelhjelm var revnet for neden.",
+      "Sin cykelhjelm var revnet for neden.",
+      "Hans cykelhjelm var revnet for neden."
+    ],
+    "correct": "Hendes cykelhjelm var revnet for neden.",
+    "note": "\"sin\" kan kun referere til subjektet i sin egen sætning; da ejeren er personen, der blev nævnt i den foregående sætning, skal det hedde \"hendes\"."
+  },
+  {
+    "id": "ref-shh-17",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Peter og Maria gik en tur i regnvejr.",
+    "original": "Sin paraply vendte om i blæsten.",
+    "options": [
+      "Deres paraply vendte om i blæsten.",
+      "Sin paraply vendte om i blæsten.",
+      "Hans paraply vendte om i blæsten."
+    ],
+    "correct": "Deres paraply vendte om i blæsten.",
+    "note": "\"sin\" kan kun referere til subjektet i sin egen sætning; da ejeren er de to personer, der blev nævnt i den foregående sætning, skal det hedde \"deres\"."
+  },
+  {
+    "id": "ref-shh-18",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Søren arbejdede en ekstra vagt i weekenden.",
+    "original": "Sin vagtplan blev ændret i sidste øjeblik.",
+    "options": [
+      "Hans vagtplan blev ændret i sidste øjeblik.",
+      "Sin vagtplan blev ændret i sidste øjeblik.",
+      "Hendes vagtplan blev ændret i sidste øjeblik."
+    ],
+    "correct": "Hans vagtplan blev ændret i sidste øjeblik.",
+    "note": "\"sin\" kan kun referere til subjektet i sin egen sætning; da ejeren er personen, der blev nævnt i den foregående sætning, skal det hedde \"hans\"."
+  },
+  {
+    "id": "ref-shh-19",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Sofie søgte drømmejobbet i sidste uge.",
+    "original": "Sin ansøgning blev aldrig besvaret.",
+    "options": [
+      "Hendes ansøgning blev aldrig besvaret.",
+      "Sin ansøgning blev aldrig besvaret.",
+      "Hans ansøgning blev aldrig besvaret."
+    ],
+    "correct": "Hendes ansøgning blev aldrig besvaret.",
+    "note": "\"sin\" kan kun referere til subjektet i sin egen sætning; da ejeren er personen, der blev nævnt i den foregående sætning, skal det hedde \"hendes\"."
+  },
+  {
+    "id": "ref-shh-20",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Thomas tjekkede ind i lufthavnen i god tid.",
+    "original": "Sin kuffert blev væk undervejs.",
+    "options": [
+      "Hans kuffert blev væk undervejs.",
+      "Sin kuffert blev væk undervejs.",
+      "Hendes kuffert blev væk undervejs."
+    ],
+    "correct": "Hans kuffert blev væk undervejs.",
+    "note": "\"sin\" kan kun referere til subjektet i sin egen sætning; da ejeren er personen, der blev nævnt i den foregående sætning, skal det hedde \"hans\"."
+  },
+  {
+    "id": "ref-shh-21",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Ida og Jonas skulle til koncert om aftenen.",
+    "original": "Sin billet lå glemt derhjemme.",
+    "options": [
+      "Deres billet lå glemt derhjemme.",
+      "Sin billet lå glemt derhjemme.",
+      "Hans billet lå glemt derhjemme."
+    ],
+    "correct": "Deres billet lå glemt derhjemme.",
+    "note": "\"sin\" kan kun referere til subjektet i sin egen sætning; da ejeren er de to personer, der blev nævnt i den foregående sætning, skal det hedde \"deres\"."
+  },
+  {
+    "id": "ref-shh-22",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Camilla ankom til festen lidt sent.",
+    "original": "Sin jakke blev væk i garderoben.",
+    "options": [
+      "Hendes jakke blev væk i garderoben.",
+      "Sin jakke blev væk i garderoben.",
+      "Hans jakke blev væk i garderoben."
+    ],
+    "correct": "Hendes jakke blev væk i garderoben.",
+    "note": "\"sin\" kan kun referere til subjektet i sin egen sætning; da ejeren er personen, der blev nævnt i den foregående sætning, skal det hedde \"hendes\"."
+  },
+  {
+    "id": "ref-shh-23",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Frederik betalte altid kontant i butikken.",
+    "original": "Sin lommebog var tom efter ferien.",
+    "options": [
+      "Hans lommebog var tom efter ferien.",
+      "Sin lommebog var tom efter ferien.",
+      "Hendes lommebog var tom efter ferien."
+    ],
+    "correct": "Hans lommebog var tom efter ferien.",
+    "note": "\"sin\" kan kun referere til subjektet i sin egen sætning; da ejeren er personen, der blev nævnt i den foregående sætning, skal det hedde \"hans\"."
+  },
+  {
+    "id": "ref-shh-24",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Laura afleverede alle papirerne til tiden.",
+    "original": "Sin mappe manglede en vigtig underskrift.",
+    "options": [
+      "Hendes mappe manglede en vigtig underskrift.",
+      "Sin mappe manglede en vigtig underskrift.",
+      "Hans mappe manglede en vigtig underskrift."
+    ],
+    "correct": "Hendes mappe manglede en vigtig underskrift.",
+    "note": "\"sin\" kan kun referere til subjektet i sin egen sætning; da ejeren er personen, der blev nævnt i den foregående sætning, skal det hedde \"hendes\"."
+  },
+  {
+    "id": "ref-shh-25",
+    "level": "B1",
+    "mode": "reference",
+    "issue_type": "sin_hans_hendes",
+    "context": "Emil skrev om natten for at nå deadline.",
+    "original": "Sin rapport blev afleveret en dag for sent.",
+    "options": [
+      "Hans rapport blev afleveret en dag for sent.",
+      "Sin rapport blev afleveret en dag for sent.",
+      "Hendes rapport blev afleveret en dag for sent."
+    ],
+    "correct": "Hans rapport blev afleveret en dag for sent.",
+    "note": "\"sin\" kan kun referere til subjektet i sin egen sætning; da ejeren er personen, der blev nævnt i den foregående sætning, skal det hedde \"hans\"."
+  },
+  {
+    "id": "ref-dem-01",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "demonstrative",
+    "context": "Virksomheden lancerede en ny app i sidste uge.",
+    "original": "Dette app blev downloadet tusindvis af gange.",
+    "options": [
+      "Denne app blev downloadet tusindvis af gange.",
+      "Dette app blev downloadet tusindvis af gange.",
+      "Disse app blev downloadet tusindvis af gange."
+    ],
+    "correct": "Denne app blev downloadet tusindvis af gange.",
+    "note": "\"app\" er et en-ord, derfor hedder det \"denne app\", ikke \"dette app\"."
+  },
+  {
+    "id": "ref-dem-02",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "demonstrative",
+    "context": "Chefen sendte et vigtigt dokument i morges.",
+    "original": "Denne dokument skal underskrives i dag.",
+    "options": [
+      "Dette dokument skal underskrives i dag.",
+      "Denne dokument skal underskrives i dag.",
+      "Disse dokument skal underskrives i dag."
+    ],
+    "correct": "Dette dokument skal underskrives i dag.",
+    "note": "\"dokument\" er et et-ord, derfor hedder det \"dette dokument\", ikke \"denne dokument\"."
+  },
+  {
+    "id": "ref-dem-03",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "demonstrative",
+    "context": "Afdelingen udarbejdede en lang rapport i sidste kvartal.",
+    "original": "Dette rapport blev rost af direktøren.",
+    "options": [
+      "Denne rapport blev rost af direktøren.",
+      "Dette rapport blev rost af direktøren.",
+      "Disse rapport blev rost af direktøren."
+    ],
+    "correct": "Denne rapport blev rost af direktøren.",
+    "note": "\"rapport\" er et en-ord, derfor hedder det \"denne rapport\", ikke \"dette rapport\"."
+  },
+  {
+    "id": "ref-dem-04",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "demonstrative",
+    "context": "Revisoren gennemgik et regnskab fra sidste år.",
+    "original": "Denne regnskab viste et lille overskud.",
+    "options": [
+      "Dette regnskab viste et lille overskud.",
+      "Denne regnskab viste et lille overskud.",
+      "Disse regnskab viste et lille overskud."
+    ],
+    "correct": "Dette regnskab viste et lille overskud.",
+    "note": "\"regnskab\" er et et-ord, derfor hedder det \"dette regnskab\", ikke \"denne regnskab\"."
+  },
+  {
+    "id": "ref-dem-05",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "demonstrative",
+    "context": "Teamet fandt en kreativ løsning på problemet.",
+    "original": "Dette løsning sparede virksomheden mange penge.",
+    "options": [
+      "Denne løsning sparede virksomheden mange penge.",
+      "Dette løsning sparede virksomheden mange penge.",
+      "Disse løsning sparede virksomheden mange penge."
+    ],
+    "correct": "Denne løsning sparede virksomheden mange penge.",
+    "note": "\"løsning\" er et en-ord, derfor hedder det \"denne løsning\", ikke \"dette løsning\"."
+  },
+  {
+    "id": "ref-dem-06",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "demonstrative",
+    "context": "Udvalget behandlede et forslag om nye åbningstider.",
+    "original": "Denne forslag blev vedtaget enstemmigt.",
+    "options": [
+      "Dette forslag blev vedtaget enstemmigt.",
+      "Denne forslag blev vedtaget enstemmigt.",
+      "Disse forslag blev vedtaget enstemmigt."
+    ],
+    "correct": "Dette forslag blev vedtaget enstemmigt.",
+    "note": "\"forslag\" er et et-ord, derfor hedder det \"dette forslag\", ikke \"denne forslag\"."
+  },
+  {
+    "id": "ref-dem-07",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "demonstrative",
+    "context": "Forskerne gennemførte en undersøgelse blandt eleverne.",
+    "original": "Dette undersøgelse tog over et år.",
+    "options": [
+      "Denne undersøgelse tog over et år.",
+      "Dette undersøgelse tog over et år.",
+      "Disse undersøgelse tog over et år."
+    ],
+    "correct": "Denne undersøgelse tog over et år.",
+    "note": "\"undersøgelse\" er et en-ord, derfor hedder det \"denne undersøgelse\", ikke \"dette undersøgelse\"."
+  },
+  {
+    "id": "ref-dem-08",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "demonstrative",
+    "context": "Journalisten lavede et interview med borgmesteren.",
+    "original": "Denne interview blev bragt i avisen.",
+    "options": [
+      "Dette interview blev bragt i avisen.",
+      "Denne interview blev bragt i avisen.",
+      "Disse interview blev bragt i avisen."
+    ],
+    "correct": "Dette interview blev bragt i avisen.",
+    "note": "\"interview\" er et et-ord, derfor hedder det \"dette interview\", ikke \"denne interview\"."
+  },
+  {
+    "id": "ref-dem-09",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "demonstrative",
+    "context": "De to firmaer indgik en aftale om samarbejde.",
+    "original": "Dette aftale varede i fem år.",
+    "options": [
+      "Denne aftale varede i fem år.",
+      "Dette aftale varede i fem år.",
+      "Disse aftale varede i fem år."
+    ],
+    "correct": "Denne aftale varede i fem år.",
+    "note": "\"aftale\" er et en-ord, derfor hedder det \"denne aftale\", ikke \"dette aftale\"."
+  },
+  {
+    "id": "ref-dem-10",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "demonstrative",
+    "context": "Skolen startede et nyt projekt om bæredygtighed.",
+    "original": "Denne projekt involverede alle klasser.",
+    "options": [
+      "Dette projekt involverede alle klasser.",
+      "Denne projekt involverede alle klasser.",
+      "Disse projekt involverede alle klasser."
+    ],
+    "correct": "Dette projekt involverede alle klasser.",
+    "note": "\"projekt\" er et et-ord, derfor hedder det \"dette projekt\", ikke \"denne projekt\"."
+  },
+  {
+    "id": "ref-dem-11",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "demonstrative",
+    "context": "Kommunen indførte en ny ordning for børnefamilier.",
+    "original": "Dette ordning trådte i kraft i januar.",
+    "options": [
+      "Denne ordning trådte i kraft i januar.",
+      "Dette ordning trådte i kraft i januar.",
+      "Disse ordning trådte i kraft i januar."
+    ],
+    "correct": "Denne ordning trådte i kraft i januar.",
+    "note": "\"ordning\" er et en-ord, derfor hedder det \"denne ordning\", ikke \"dette ordning\"."
+  },
+  {
+    "id": "ref-dem-12",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "demonstrative",
+    "context": "Butikken havde et godt tilbud på vintertøj.",
+    "original": "Denne tilbud gjaldt kun i en uge.",
+    "options": [
+      "Dette tilbud gjaldt kun i en uge.",
+      "Denne tilbud gjaldt kun i en uge.",
+      "Disse tilbud gjaldt kun i en uge."
+    ],
+    "correct": "Dette tilbud gjaldt kun i en uge.",
+    "note": "\"tilbud\" er et et-ord, derfor hedder det \"dette tilbud\", ikke \"denne tilbud\"."
+  },
+  {
+    "id": "ref-dem-13",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "demonstrative",
+    "context": "Bestyrelsen tog en vigtig beslutning på mødet.",
+    "original": "Dette beslutning overraskede flere medarbejdere.",
+    "options": [
+      "Denne beslutning overraskede flere medarbejdere.",
+      "Dette beslutning overraskede flere medarbejdere.",
+      "Disse beslutning overraskede flere medarbejdere."
+    ],
+    "correct": "Denne beslutning overraskede flere medarbejdere.",
+    "note": "\"beslutning\" er et en-ord, derfor hedder det \"denne beslutning\", ikke \"dette beslutning\"."
+  },
+  {
+    "id": "ref-dem-14",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "demonstrative",
+    "context": "Sekretæren skrev et referat fra mødet.",
+    "original": "Denne referat blev sendt til alle deltagere.",
+    "options": [
+      "Dette referat blev sendt til alle deltagere.",
+      "Denne referat blev sendt til alle deltagere.",
+      "Disse referat blev sendt til alle deltagere."
+    ],
+    "correct": "Dette referat blev sendt til alle deltagere.",
+    "note": "\"referat\" er et et-ord, derfor hedder det \"dette referat\", ikke \"denne referat\"."
+  },
+  {
+    "id": "ref-dem-15",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "demonstrative",
+    "context": "Ledelsen indførte nye regler for hjemmearbejde.",
+    "original": "Dette regler gjaldt fra 1. marts.",
+    "options": [
+      "Disse regler gjaldt fra 1. marts.",
+      "Dette regler gjaldt fra 1. marts.",
+      "Denne regler gjaldt fra 1. marts."
+    ],
+    "correct": "Disse regler gjaldt fra 1. marts.",
+    "note": "\"regler\" står i flertal, derfor skal det hedde \"disse regler\", ikke \"dette regler\"."
+  },
+  {
+    "id": "ref-rep-01",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Peter mødte Lars på gaden, og de talte sammen i lang tid. Bagefter sagde Lars farvel.",
+    "original": "Han skyndte sig videre til næste møde.",
+    "options": [
+      "Lars skyndte sig videre til næste møde.",
+      "Han skyndte sig videre til næste møde.",
+      "Hun skyndte sig videre til næste møde."
+    ],
+    "correct": "Lars skyndte sig videre til næste møde.",
+    "note": "\"han\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Lars\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-rep-02",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Maria ringede til Anna for at fortælle, at mødet var aflyst.",
+    "original": "Hun glemte at sige det videre til resten af teamet.",
+    "options": [
+      "Anna glemte at sige det videre til resten af teamet.",
+      "Hun glemte at sige det videre til resten af teamet.",
+      "Han glemte at sige det videre til resten af teamet."
+    ],
+    "correct": "Anna glemte at sige det videre til resten af teamet.",
+    "note": "\"hun\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Anna\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-rep-03",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Søren bad Thomas om hjælp til flytningen.",
+    "original": "Han bar de tunge kasser ned ad trapperne alene.",
+    "options": [
+      "Thomas bar de tunge kasser ned ad trapperne alene.",
+      "Han bar de tunge kasser ned ad trapperne alene.",
+      "Hun bar de tunge kasser ned ad trapperne alene."
+    ],
+    "correct": "Thomas bar de tunge kasser ned ad trapperne alene.",
+    "note": "\"han\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Thomas\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-rep-04",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Camilla inviterede Sofie med til koncerten.",
+    "original": "Hun havde glemt billetterne derhjemme.",
+    "options": [
+      "Sofie havde glemt billetterne derhjemme.",
+      "Hun havde glemt billetterne derhjemme.",
+      "Han havde glemt billetterne derhjemme."
+    ],
+    "correct": "Sofie havde glemt billetterne derhjemme.",
+    "note": "\"hun\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Sofie\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-rep-05",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Jonas spurgte Frederik, om han havde kontanter med.",
+    "original": "Han endte med at betale for begge billetter.",
+    "options": [
+      "Frederik endte med at betale for begge billetter.",
+      "Han endte med at betale for begge billetter.",
+      "Hun endte med at betale for begge billetter."
+    ],
+    "correct": "Frederik endte med at betale for begge billetter.",
+    "note": "\"han\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Frederik\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-rep-06",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Ida bad Laura om at tjekke sin mail.",
+    "original": "Hun opdagede en vigtig besked fra chefen.",
+    "options": [
+      "Laura opdagede en vigtig besked fra chefen.",
+      "Hun opdagede en vigtig besked fra chefen.",
+      "Han opdagede en vigtig besked fra chefen."
+    ],
+    "correct": "Laura opdagede en vigtig besked fra chefen.",
+    "note": "\"hun\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Laura\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-rep-07",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Emil fortalte Nikolaj om sin nye bil.",
+    "original": "Han ville gerne prøvekøre den med det samme.",
+    "options": [
+      "Nikolaj ville gerne prøvekøre den med det samme.",
+      "Han ville gerne prøvekøre den med det samme.",
+      "Hun ville gerne prøvekøre den med det samme."
+    ],
+    "correct": "Nikolaj ville gerne prøvekøre den med det samme.",
+    "note": "\"han\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Nikolaj\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-rep-08",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Clara viste Mette sit nye maleri.",
+    "original": "Hun syntes, farverne var for mørke.",
+    "options": [
+      "Mette syntes, farverne var for mørke.",
+      "Hun syntes, farverne var for mørke.",
+      "Han syntes, farverne var for mørke."
+    ],
+    "correct": "Mette syntes, farverne var for mørke.",
+    "note": "\"hun\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Mette\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-rep-09",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Mads lånte Anders sin bærbare computer.",
+    "original": "Han brugte den hele weekenden til et skoleprojekt.",
+    "options": [
+      "Anders brugte den hele weekenden til et skoleprojekt.",
+      "Han brugte den hele weekenden til et skoleprojekt.",
+      "Hun brugte den hele weekenden til et skoleprojekt."
+    ],
+    "correct": "Anders brugte den hele weekenden til et skoleprojekt.",
+    "note": "\"han\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Anders\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-rep-10",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Emma skrev til Freja om turen til Spanien.",
+    "original": "Hun havde allerede booket flybilletter.",
+    "options": [
+      "Freja havde allerede booket flybilletter.",
+      "Hun havde allerede booket flybilletter.",
+      "Han havde allerede booket flybilletter."
+    ],
+    "correct": "Freja havde allerede booket flybilletter.",
+    "note": "\"hun\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Freja\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-rep-11",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Simon anbefalede Oliver en god bog.",
+    "original": "Han læste den på kun to dage.",
+    "options": [
+      "Oliver læste den på kun to dage.",
+      "Han læste den på kun to dage.",
+      "Hun læste den på kun to dage."
+    ],
+    "correct": "Oliver læste den på kun to dage.",
+    "note": "\"han\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Oliver\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-rep-12",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Julie hjalp Caroline med at flytte møblerne.",
+    "original": "Hun kom til at vælte en lampe.",
+    "options": [
+      "Caroline kom til at vælte en lampe.",
+      "Hun kom til at vælte en lampe.",
+      "Han kom til at vælte en lampe."
+    ],
+    "correct": "Caroline kom til at vælte en lampe.",
+    "note": "\"hun\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Caroline\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-rep-13",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Christian spurgte Magnus om vej til stationen.",
+    "original": "Han endte med at gå forkert alligevel.",
+    "options": [
+      "Magnus endte med at gå forkert alligevel.",
+      "Han endte med at gå forkert alligevel.",
+      "Hun endte med at gå forkert alligevel."
+    ],
+    "correct": "Magnus endte med at gå forkert alligevel.",
+    "note": "\"han\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Magnus\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-rep-14",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Sara ringede til Amalie for at høre nyt.",
+    "original": "Hun havde lige fået et nyt job.",
+    "options": [
+      "Amalie havde lige fået et nyt job.",
+      "Hun havde lige fået et nyt job.",
+      "Han havde lige fået et nyt job."
+    ],
+    "correct": "Amalie havde lige fået et nyt job.",
+    "note": "\"hun\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Amalie\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-rep-15",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Kasper mindede Rasmus om mødet klokken ti.",
+    "original": "Han nåede alligevel ikke at komme til tiden.",
+    "options": [
+      "Rasmus nåede alligevel ikke at komme til tiden.",
+      "Han nåede alligevel ikke at komme til tiden.",
+      "Hun nåede alligevel ikke at komme til tiden."
+    ],
+    "correct": "Rasmus nåede alligevel ikke at komme til tiden.",
+    "note": "\"han\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Rasmus\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-rep-16",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Louise præsenterede Christina for de nye kollegaer.",
+    "original": "Hun følte sig meget nervøs den første dag.",
+    "options": [
+      "Christina følte sig meget nervøs den første dag.",
+      "Hun følte sig meget nervøs den første dag.",
+      "Han følte sig meget nervøs den første dag."
+    ],
+    "correct": "Christina følte sig meget nervøs den første dag.",
+    "note": "\"hun\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Christina\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-rep-17",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Victor viste Sebastian den nye kode på projektet.",
+    "original": "Han fandt hurtigt en fejl i den.",
+    "options": [
+      "Sebastian fandt hurtigt en fejl i den.",
+      "Han fandt hurtigt en fejl i den.",
+      "Hun fandt hurtigt en fejl i den."
+    ],
+    "correct": "Sebastian fandt hurtigt en fejl i den.",
+    "note": "\"han\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Sebastian\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-rep-18",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Anne gav Katrine nøglerne til lejligheden.",
+    "original": "Hun glemte straks, hvor nøglerne lå.",
+    "options": [
+      "Katrine glemte straks, hvor nøglerne lå.",
+      "Hun glemte straks, hvor nøglerne lå.",
+      "Han glemte straks, hvor nøglerne lå."
+    ],
+    "correct": "Katrine glemte straks, hvor nøglerne lå.",
+    "note": "\"hun\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Katrine\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-rep-19",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Daniel bad Mikkel tjekke bilens dæktryk.",
+    "original": "Han opdagede, at et dæk var fladt.",
+    "options": [
+      "Mikkel opdagede, at et dæk var fladt.",
+      "Han opdagede, at et dæk var fladt.",
+      "Hun opdagede, at et dæk var fladt."
+    ],
+    "correct": "Mikkel opdagede, at et dæk var fladt.",
+    "note": "\"han\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Mikkel\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-rep-20",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Signe delte sin frokost med Nanna.",
+    "original": "Hun var meget sulten efter løbeturen.",
+    "options": [
+      "Nanna var meget sulten efter løbeturen.",
+      "Hun var meget sulten efter løbeturen.",
+      "Han var meget sulten efter løbeturen."
+    ],
+    "correct": "Nanna var meget sulten efter løbeturen.",
+    "note": "\"hun\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Nanna\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-rep-21",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Jacob introducerede Benjamin til sin chef.",
+    "original": "Han gjorde et godt førstehåndsindtryk.",
+    "options": [
+      "Benjamin gjorde et godt førstehåndsindtryk.",
+      "Han gjorde et godt førstehåndsindtryk.",
+      "Hun gjorde et godt førstehåndsindtryk."
+    ],
+    "correct": "Benjamin gjorde et godt førstehåndsindtryk.",
+    "note": "\"han\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Benjamin\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-rep-22",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Line bad Maja om at holde øje med kufferten.",
+    "original": "Hun gik lige en tur på toilettet.",
+    "options": [
+      "Maja gik lige en tur på toilettet.",
+      "Hun gik lige en tur på toilettet.",
+      "Han gik lige en tur på toilettet."
+    ],
+    "correct": "Maja gik lige en tur på toilettet.",
+    "note": "\"hun\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Maja\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-rep-23",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Tobias sendte Alexander en vigtig mail i aftes.",
+    "original": "Han havde endnu ikke svaret på den.",
+    "options": [
+      "Alexander havde endnu ikke svaret på den.",
+      "Han havde endnu ikke svaret på den.",
+      "Hun havde endnu ikke svaret på den."
+    ],
+    "correct": "Alexander havde endnu ikke svaret på den.",
+    "note": "\"han\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Alexander\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-rep-24",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Pernille lånte Trine en paraply, da det begyndte at regne.",
+    "original": "Hun nåede alligevel at blive våd.",
+    "options": [
+      "Trine nåede alligevel at blive våd.",
+      "Hun nåede alligevel at blive våd.",
+      "Han nåede alligevel at blive våd."
+    ],
+    "correct": "Trine nåede alligevel at blive våd.",
+    "note": "\"hun\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Trine\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-rep-25",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "repeated_noun",
+    "context": "Martin viste Jesper vejen til mødelokalet.",
+    "original": "Han kom fem minutter for sent.",
+    "options": [
+      "Jesper kom fem minutter for sent.",
+      "Han kom fem minutter for sent.",
+      "Hun kom fem minutter for sent."
+    ],
+    "correct": "Jesper kom fem minutter for sent.",
+    "note": "\"han\" kan grammatisk pege på begge personer i den foregående sætning; for at gøre henvisningen entydig i skrift bør navnet \"Jesper\" gentages i stedet for pronomenet."
+  },
+  {
+    "id": "ref-amb-g-01",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Peter og Maria gik en tur sammen.",
+    "original": "Hun foreslog, at de skulle tage til stranden.",
+    "options": [
+      "\"Hun\" refererer til Maria.",
+      "\"Hun\" refererer til Peter.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "\"Hun\" refererer til Maria.",
+    "note": "\"hun\" kan kun pege på Maria, fordi Peter er en mand; der er derfor ikke tvivl om henvisningen."
+  },
+  {
+    "id": "ref-amb-g-02",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Søren og Ida arbejdede på projektet hele aftenen.",
+    "original": "Han var udmattet bagefter.",
+    "options": [
+      "\"Han\" refererer til Søren.",
+      "\"Han\" refererer til Ida.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "\"Han\" refererer til Søren.",
+    "note": "\"han\" kan kun pege på Søren, fordi Ida er en kvinde; der er derfor ikke tvivl om henvisningen."
+  },
+  {
+    "id": "ref-amb-g-03",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Thomas og Camilla delte en pizza til frokost.",
+    "original": "Hun betalte for det hele.",
+    "options": [
+      "\"Hun\" refererer til Camilla.",
+      "\"Hun\" refererer til Thomas.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "\"Hun\" refererer til Camilla.",
+    "note": "\"hun\" kan kun pege på Camilla, fordi Thomas er en mand; der er derfor ikke tvivl om henvisningen."
+  },
+  {
+    "id": "ref-amb-g-04",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Frederik og Laura så en film sammen om aftenen.",
+    "original": "Han faldt i søvn efter ti minutter.",
+    "options": [
+      "\"Han\" refererer til Frederik.",
+      "\"Han\" refererer til Laura.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "\"Han\" refererer til Frederik.",
+    "note": "\"han\" kan kun pege på Frederik, fordi Laura er en kvinde; der er derfor ikke tvivl om henvisningen."
+  },
+  {
+    "id": "ref-amb-g-05",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Jonas og Clara rejste til Berlin i weekenden.",
+    "original": "Hun havde glemt sit pas derhjemme.",
+    "options": [
+      "\"Hun\" refererer til Clara.",
+      "\"Hun\" refererer til Jonas.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "\"Hun\" refererer til Clara.",
+    "note": "\"hun\" kan kun pege på Clara, fordi Jonas er en mand; der er derfor ikke tvivl om henvisningen."
+  },
+  {
+    "id": "ref-amb-g-06",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Mikkel og Signe mødtes til kaffe i byen.",
+    "original": "Han kom tyve minutter for sent.",
+    "options": [
+      "\"Han\" refererer til Mikkel.",
+      "\"Han\" refererer til Signe.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "\"Han\" refererer til Mikkel.",
+    "note": "\"han\" kan kun pege på Mikkel, fordi Signe er en kvinde; der er derfor ikke tvivl om henvisningen."
+  },
+  {
+    "id": "ref-amb-g-07",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Rasmus og Nanna planlagde en fest sammen.",
+    "original": "Hun inviterede alle naboerne.",
+    "options": [
+      "\"Hun\" refererer til Nanna.",
+      "\"Hun\" refererer til Rasmus.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "\"Hun\" refererer til Nanna.",
+    "note": "\"hun\" kan kun pege på Nanna, fordi Rasmus er en mand; der er derfor ikke tvivl om henvisningen."
+  },
+  {
+    "id": "ref-amb-g-08",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Sebastian og Katrine trænede i samme fitnesscenter.",
+    "original": "Han løb altid ti kilometer om morgenen.",
+    "options": [
+      "\"Han\" refererer til Sebastian.",
+      "\"Han\" refererer til Katrine.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "\"Han\" refererer til Sebastian.",
+    "note": "\"han\" kan kun pege på Sebastian, fordi Katrine er en kvinde; der er derfor ikke tvivl om henvisningen."
+  },
+  {
+    "id": "ref-amb-g-09",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Daniel og Maja arbejdede begge som lærere.",
+    "original": "Hun underviste i matematik og fysik.",
+    "options": [
+      "\"Hun\" refererer til Maja.",
+      "\"Hun\" refererer til Daniel.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "\"Hun\" refererer til Maja.",
+    "note": "\"hun\" kan kun pege på Maja, fordi Daniel er en mand; der er derfor ikke tvivl om henvisningen."
+  },
+  {
+    "id": "ref-amb-g-10",
+    "level": "B2",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Benjamin og Trine boede i samme opgang.",
+    "original": "Han passede altid naboens kat.",
+    "options": [
+      "\"Han\" refererer til Benjamin.",
+      "\"Han\" refererer til Trine.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "\"Han\" refererer til Benjamin.",
+    "note": "\"han\" kan kun pege på Benjamin, fordi Trine er en kvinde; der er derfor ikke tvivl om henvisningen."
+  },
+  {
+    "id": "ref-amb-s-01",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Hunden jagtede katten.",
+    "original": "Den var meget sulten.",
+    "options": [
+      "\"Den\" refererer til hunden.",
+      "\"Den\" refererer til katten.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "\"Den\" refererer til hunden.",
+    "note": "Grammatisk kan \"den\" pege på begge, men det er den jagende hunds sult, der giver mening som grund til jagten, så henvisningen er i praksis klar."
+  },
+  {
+    "id": "ref-amb-s-02",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Hold A besejrede hold B i finalen.",
+    "original": "Det spillede bedre forsvar hele kampen.",
+    "options": [
+      "\"Det\" refererer til hold A.",
+      "\"Det\" refererer til hold B.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "\"Det\" refererer til hold A.",
+    "note": "Grammatisk kan \"det\" pege på begge, men det er vinderholdets gode forsvar, der forklarer sejren, så henvisningen er i praksis klar."
+  },
+  {
+    "id": "ref-amb-s-03",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Bilen ramte cyklen i krydset.",
+    "original": "Den kørte for hurtigt gennem krydset.",
+    "options": [
+      "\"Den\" refererer til bilen.",
+      "\"Den\" refererer til cyklen.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "\"Den\" refererer til bilen.",
+    "note": "Grammatisk kan \"den\" pege på begge, men det er bilens høje fart, der forklarer sammenstødet, så henvisningen er i praksis klar."
+  },
+  {
+    "id": "ref-amb-s-04",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Virksomhed X overtog virksomhed Y sidste år.",
+    "original": "Den havde økonomiske problemer.",
+    "options": [
+      "\"Den\" refererer til virksomhed Y.",
+      "\"Den\" refererer til virksomhed X.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "\"Den\" refererer til virksomhed Y.",
+    "note": "Grammatisk kan \"den\" pege på begge, men det er det opkøbte firmas problemer, der forklarer overtagelsen, så henvisningen er i praksis klar."
+  },
+  {
+    "id": "ref-amb-s-05",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Hesten overhalede ponyen på den sidste bane.",
+    "original": "Den var meget hurtigere.",
+    "options": [
+      "\"Den\" refererer til hesten.",
+      "\"Den\" refererer til ponyen.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "\"Den\" refererer til hesten.",
+    "note": "Grammatisk kan \"den\" pege på begge, men det er den overhalende hests fart, der forklarer overhalingen, så henvisningen er i praksis klar."
+  },
+  {
+    "id": "ref-amb-s-06",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Kaninen var meget hurtigere end skildpadden fra start.",
+    "original": "Den vandt alligevel løbet.",
+    "options": [
+      "\"Den\" refererer til skildpadden.",
+      "\"Den\" refererer til kaninen.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "\"Den\" refererer til skildpadden.",
+    "note": "Grammatisk kan \"den\" pege på begge, men \"alligevel\" (på trods af at være langsommere) peger mod, at det er den langsommere skildpadde, der vandt, så henvisningen er i praksis klar."
+  },
+  {
+    "id": "ref-amb-s-07",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Vinden blæste grenen ned på bilen.",
+    "original": "Den blev ridset.",
+    "options": [
+      "\"Den\" refererer til bilen.",
+      "\"Den\" refererer til grenen.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "\"Den\" refererer til bilen.",
+    "note": "Grammatisk kan \"den\" pege på begge, men en bil kan blive ridset af en gren, men en gren bliver ikke ridset ved at falde, så henvisningen er i praksis klar."
+  },
+  {
+    "id": "ref-amb-s-08",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Sælgeren overbeviste kunden om det nye produkt.",
+    "original": "Han havde gode argumenter.",
+    "options": [
+      "\"Han\" refererer til sælgeren.",
+      "\"Han\" refererer til kunden.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "\"Han\" refererer til sælgeren.",
+    "note": "Grammatisk kan \"han\" pege på begge, men det er sælgerens argumenter, der forklarer, hvorfor kunden blev overbevist, så henvisningen er i praksis klar."
+  },
+  {
+    "id": "ref-amb-s-09",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Chefen fyrede medarbejderen efter flere advarsler.",
+    "original": "Han havde begået flere fejl.",
+    "options": [
+      "\"Han\" refererer til medarbejderen.",
+      "\"Han\" refererer til chefen.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "\"Han\" refererer til medarbejderen.",
+    "note": "Grammatisk kan \"han\" pege på begge, men det er medarbejderens fejl, der forklarer fyringen, så henvisningen er i praksis klar."
+  },
+  {
+    "id": "ref-amb-s-10",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Løven angreb bøflen på savannen.",
+    "original": "Den slap alligevel levende fra det.",
+    "options": [
+      "\"Den\" refererer til bøflen.",
+      "\"Den\" refererer til løven.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "\"Den\" refererer til bøflen.",
+    "note": "Grammatisk kan \"den\" pege på begge, men det er byttedyrets overlevelse, sætningen fremhæver, så henvisningen er i praksis klar."
+  },
+  {
+    "id": "ref-amb-p-01",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Peter og Lars kom til festen sammen.",
+    "original": "Han var i godt humør hele aftenen.",
+    "options": [
+      "\"Han\" refererer til Peter.",
+      "\"Han\" refererer til Lars.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Både Peter og Lars passer grammatisk med \"han\", og intet i sætningen peger mod den ene frem for den anden; henvisningen er derfor reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-p-02",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Maria og Sofie sad ved siden af hinanden til mødet.",
+    "original": "Hun tog mange noter.",
+    "options": [
+      "\"Hun\" refererer til Maria.",
+      "\"Hun\" refererer til Sofie.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Både Maria og Sofie passer grammatisk med \"hun\", og intet i sætningen peger mod den ene frem for den anden; henvisningen er derfor reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-p-03",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Jonas og Emil diskuterede længe om aftenen.",
+    "original": "Han fik til sidst ret.",
+    "options": [
+      "\"Han\" refererer til Jonas.",
+      "\"Han\" refererer til Emil.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Både Jonas og Emil passer grammatisk med \"han\", og intet i sætningen peger mod den ene frem for den anden; henvisningen er derfor reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-p-04",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Camilla og Clara stod i kø i lang tid.",
+    "original": "Hun blev til sidst utålmodig.",
+    "options": [
+      "\"Hun\" refererer til Camilla.",
+      "\"Hun\" refererer til Clara.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Både Camilla og Clara passer grammatisk med \"hun\", og intet i sætningen peger mod den ene frem for den anden; henvisningen er derfor reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-p-05",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Thomas og Frederik trænede sammen hver uge.",
+    "original": "Han var tydeligvis i bedre form.",
+    "options": [
+      "\"Han\" refererer til Thomas.",
+      "\"Han\" refererer til Frederik.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Både Thomas og Frederik passer grammatisk med \"han\", og intet i sætningen peger mod den ene frem for den anden; henvisningen er derfor reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-p-06",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Ida og Laura rejste til Italien sammen.",
+    "original": "Hun tog hundredvis af billeder.",
+    "options": [
+      "\"Hun\" refererer til Ida.",
+      "\"Hun\" refererer til Laura.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Både Ida og Laura passer grammatisk med \"hun\", og intet i sætningen peger mod den ene frem for den anden; henvisningen er derfor reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-p-07",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Mikkel og Rasmus boede sammen på kollegiet.",
+    "original": "Han lavede altid aftensmad.",
+    "options": [
+      "\"Han\" refererer til Mikkel.",
+      "\"Han\" refererer til Rasmus.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Både Mikkel og Rasmus passer grammatisk med \"han\", og intet i sætningen peger mod den ene frem for den anden; henvisningen er derfor reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-p-08",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Signe og Nanna arbejdede på samme kontor.",
+    "original": "Hun fik en forfremmelse i sidste måned.",
+    "options": [
+      "\"Hun\" refererer til Signe.",
+      "\"Hun\" refererer til Nanna.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Både Signe og Nanna passer grammatisk med \"hun\", og intet i sætningen peger mod den ene frem for den anden; henvisningen er derfor reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-p-09",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Sebastian og Daniel spillede skak hver fredag.",
+    "original": "Han vandt næsten altid.",
+    "options": [
+      "\"Han\" refererer til Sebastian.",
+      "\"Han\" refererer til Daniel.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Både Sebastian og Daniel passer grammatisk med \"han\", og intet i sætningen peger mod den ene frem for den anden; henvisningen er derfor reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-p-10",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Katrine og Maja tog til koncerten sammen.",
+    "original": "Hun glemte billetterne derhjemme.",
+    "options": [
+      "\"Hun\" refererer til Katrine.",
+      "\"Hun\" refererer til Maja.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Både Katrine og Maja passer grammatisk med \"hun\", og intet i sætningen peger mod den ene frem for den anden; henvisningen er derfor reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-p-11",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Benjamin og Victor delte lejlighed i to år.",
+    "original": "Han betalte altid huslejen for sent.",
+    "options": [
+      "\"Han\" refererer til Benjamin.",
+      "\"Han\" refererer til Victor.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Både Benjamin og Victor passer grammatisk med \"han\", og intet i sætningen peger mod den ene frem for den anden; henvisningen er derfor reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-p-12",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Trine og Julie mødtes til en kop kaffe.",
+    "original": "Hun havde lige fået dårligt nyt.",
+    "options": [
+      "\"Hun\" refererer til Trine.",
+      "\"Hun\" refererer til Julie.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Både Trine og Julie passer grammatisk med \"hun\", og intet i sætningen peger mod den ene frem for den anden; henvisningen er derfor reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-p-13",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Magnus og Christian arbejdede på samme byggeplads.",
+    "original": "Han kom til skade i sidste uge.",
+    "options": [
+      "\"Han\" refererer til Magnus.",
+      "\"Han\" refererer til Christian.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Både Magnus og Christian passer grammatisk med \"han\", og intet i sætningen peger mod den ene frem for den anden; henvisningen er derfor reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-p-14",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Caroline og Amalie passede hinandens børn på skift.",
+    "original": "Hun var syg hele ugen.",
+    "options": [
+      "\"Hun\" refererer til Caroline.",
+      "\"Hun\" refererer til Amalie.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Både Caroline og Amalie passer grammatisk med \"hun\", og intet i sætningen peger mod den ene frem for den anden; henvisningen er derfor reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-p-15",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Anders og Mads cyklede til arbejde hver dag.",
+    "original": "Han punkterede tit på vejen.",
+    "options": [
+      "\"Han\" refererer til Anders.",
+      "\"Han\" refererer til Mads.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Både Anders og Mads passer grammatisk med \"han\", og intet i sætningen peger mod den ene frem for den anden; henvisningen er derfor reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-o-01",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Vasen stod på bordet ved siden af lampen.",
+    "original": "Den væltede, da bordet blev flyttet.",
+    "options": [
+      "\"Den\" refererer til vasen.",
+      "\"Den\" refererer til lampen.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Begge ting er en-ord og passer grammatisk med \"den\"; intet i sætningen afgør, hvilken af dem der menes, så henvisningen er reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-o-02",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Flasken lå tæt på koppen på bakken.",
+    "original": "Den gik i stykker, da bakken faldt.",
+    "options": [
+      "\"Den\" refererer til flasken.",
+      "\"Den\" refererer til koppen.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Begge ting er en-ord og passer grammatisk med \"den\"; intet i sætningen afgør, hvilken af dem der menes, så henvisningen er reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-o-03",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Cyklen stod lænet op ad bilen hele natten.",
+    "original": "Den blev stjålet.",
+    "options": [
+      "\"Den\" refererer til cyklen.",
+      "\"Den\" refererer til bilen.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Begge ting er en-ord og passer grammatisk med \"den\"; intet i sætningen afgør, hvilken af dem der menes, så henvisningen er reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-o-04",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Bogen lå oven på avisen på bordet.",
+    "original": "Den blev gennemblødt af regnen.",
+    "options": [
+      "\"Den\" refererer til bogen.",
+      "\"Den\" refererer til avisen.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Begge ting er en-ord og passer grammatisk med \"den\"; intet i sætningen afgør, hvilken af dem der menes, så henvisningen er reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-o-05",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Stolen stod klods op ad reolen i stuen.",
+    "original": "Den væltede under flytningen.",
+    "options": [
+      "\"Den\" refererer til stolen.",
+      "\"Den\" refererer til reolen.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Begge ting er en-ord og passer grammatisk med \"den\"; intet i sætningen afgør, hvilken af dem der menes, så henvisningen er reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-o-06",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Kjolen hang ved siden af jakken i skabet.",
+    "original": "Den blev mølædt.",
+    "options": [
+      "\"Den\" refererer til kjolen.",
+      "\"Den\" refererer til jakken.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Begge ting er en-ord og passer grammatisk med \"den\"; intet i sætningen afgør, hvilken af dem der menes, så henvisningen er reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-o-07",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Computeren stod oven på printeren på skrivebordet.",
+    "original": "Den blev overophedet.",
+    "options": [
+      "\"Den\" refererer til computeren.",
+      "\"Den\" refererer til printeren.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Begge ting er en-ord og passer grammatisk med \"den\"; intet i sætningen afgør, hvilken af dem der menes, så henvisningen er reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-o-08",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Tasken lå under paraplyen i entréen.",
+    "original": "Den var drivvåd.",
+    "options": [
+      "\"Den\" refererer til tasken.",
+      "\"Den\" refererer til paraplyen.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Begge ting er en-ord og passer grammatisk med \"den\"; intet i sætningen afgør, hvilken af dem der menes, så henvisningen er reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-o-09",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Lampen stod ved siden af telefonen på natbordet.",
+    "original": "Den gik i stykker.",
+    "options": [
+      "\"Den\" refererer til lampen.",
+      "\"Den\" refererer til telefonen.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Begge ting er en-ord og passer grammatisk med \"den\"; intet i sætningen afgør, hvilken af dem der menes, så henvisningen er reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-o-10",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Skjorten lå oven på trøjen i kufferten.",
+    "original": "Den var krøllet, da han pakkede ud.",
+    "options": [
+      "\"Den\" refererer til skjorten.",
+      "\"Den\" refererer til trøjen.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Begge ting er en-ord og passer grammatisk med \"den\"; intet i sætningen afgør, hvilken af dem der menes, så henvisningen er reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-o-11",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Kufferten stod ved siden af tasken i lufthavnen.",
+    "original": "Den blev væk undervejs.",
+    "options": [
+      "\"Den\" refererer til kufferten.",
+      "\"Den\" refererer til tasken.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Begge ting er en-ord og passer grammatisk med \"den\"; intet i sætningen afgør, hvilken af dem der menes, så henvisningen er reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-o-12",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Guitaren lå ved siden af violinen i øvelokalet.",
+    "original": "Den manglede en streng.",
+    "options": [
+      "\"Den\" refererer til guitaren.",
+      "\"Den\" refererer til violinen.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Begge ting er en-ord og passer grammatisk med \"den\"; intet i sætningen afgør, hvilken af dem der menes, så henvisningen er reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-o-13",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Skålen stod oven på gryden på komfuret.",
+    "original": "Den var alt for varm at røre ved.",
+    "options": [
+      "\"Den\" refererer til skålen.",
+      "\"Den\" refererer til gryden.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Begge ting er en-ord og passer grammatisk med \"den\"; intet i sætningen afgør, hvilken af dem der menes, så henvisningen er reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-o-14",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Plakaten hang ved siden af tegningen på væggen.",
+    "original": "Den var falmet af sollys.",
+    "options": [
+      "\"Den\" refererer til plakaten.",
+      "\"Den\" refererer til tegningen.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Begge ting er en-ord og passer grammatisk med \"den\"; intet i sætningen afgør, hvilken af dem der menes, så henvisningen er reelt tvetydig."
+  },
+  {
+    "id": "ref-amb-o-15",
+    "level": "C1",
+    "mode": "reference",
+    "issue_type": "ambiguous",
+    "context": "Cd'en lå oven på pladen i reolen.",
+    "original": "Den var ridset.",
+    "options": [
+      "\"Den\" refererer til cd'en.",
+      "\"Den\" refererer til pladen.",
+      "Sætningen er tvetydig."
+    ],
+    "correct": "Sætningen er tvetydig.",
+    "note": "Begge ting er en-ord og passer grammatisk med \"den\"; intet i sætningen afgør, hvilken af dem der menes, så henvisningen er reelt tvetydig."
+  }
+];
+
   global.SKRIVEKONTROLLEN_DATA = {
     find_error: FIND_ERROR,
     comma: COMMA,
     sentence_boundary: SENTENCE_BOUNDARY,
     tense_consistency: TENSE_CONSISTENCY,
-    reference: [],
+    reference: REFERENCE,
     edit_text: [],
     register: []
   };

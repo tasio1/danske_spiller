@@ -18386,13 +18386,655 @@ var REGISTER = [
   }
 ];
 
+  var EDIT_TEXT = [
+  {
+    "id": "skole-b1-01",
+    "level": "B1",
+    "mode": "edit_text",
+    "context": "Mail til en skole",
+    "original": "Kære kontor. Min søn var syg hele sidste uge, og han kommer ikke i skole i morgen, fordi han har stadig lidt feber. Han mangler også sin matematikbog, og jeg tror, det ligger i hans taske derhjemme. Jeg håber, I kan sende mig lektierne for denne uge.",
+    "issues": [
+      {
+        "type": "word_order",
+        "target": "han har stadig lidt feber",
+        "accepted_replacements": [
+          "han stadig har lidt feber"
+        ]
+      },
+      {
+        "type": "reference",
+        "target": "det ligger i hans taske derhjemme",
+        "accepted_replacements": [
+          "den ligger i hans taske derhjemme"
+        ]
+      }
+    ],
+    "note": "Retter ledsætningens ordstilling (\"stadig\" skal stå foran det finitte verbum) og henvisningen til \"matematikbog\" (et en-ord), som skal være \"den\", ikke \"det\"."
+  },
+  {
+    "id": "skole-b2-01",
+    "level": "B2",
+    "mode": "edit_text",
+    "context": "Mail til en skole",
+    "original": "Kære lærer. Jeg skriver angående den kommende skoletur til zoologisk have. Min datter er meget glad for turen, men hun er også lidt nervøs, fordi hun aldrig har prøvet sådan en lang bustur før. Sidste år klaget nogle forældre over, at informationen kom for sent, så jeg håber, I sender programmet i god tid denne gang. Kan De venligst bekræfte, hvilken dag turen finder sted, og om du skal have penge med til frokost.",
+    "issues": [
+      {
+        "type": "tense",
+        "target": "Sidste år klaget nogle forældre over",
+        "accepted_replacements": [
+          "Sidste år klagede nogle forældre over"
+        ]
+      },
+      {
+        "type": "register",
+        "target": "om du skal have penge med til frokost",
+        "accepted_replacements": [
+          "om De skal have penge med til frokost"
+        ]
+      }
+    ],
+    "note": "Retter datidsformen af \"klage\" (\"klagede\") og den inkonsekvente tiltaleform (\"du\" skal være \"De\", som resten af brevet bruger)."
+  },
+  {
+    "id": "skole-c1-01",
+    "level": "C1",
+    "mode": "edit_text",
+    "context": "Mail til en skole",
+    "original": "Kære skoleledelse. Jeg henvender mig angående den nye ordning for eftermiddagspasning, som blev indført i sidste måned. Flere forældre i klassen har oplevet, at beskederne om ændringerne ikke bliver sendt ud i tide, hvilket gør det svært at planlægge hverdagen. Min søn har desuden fortalt, at personalet nogle gange glemmer give besked, når han skal hente tidligere end normalt. Jeg forstår godt, at skolen er under pres på grund af nye retningslinjer, men jeg mener stadig, at kommunikationen bør forbedres. Vi vil gerne undgå misforståelser fremover, og vi håber derfor, I kan overveje at sende informationen tidligere, helst dagen før. Kan du bekræfte, om det er muligt at indføre en fast ugentlig besked til alle forældre? Jeg ser frem til at høre fra jer snarest.",
+    "issues": [
+      {
+        "type": "infinitive_marker",
+        "target": "glemmer give besked",
+        "accepted_replacements": [
+          "glemmer at give besked"
+        ]
+      },
+      {
+        "type": "passive_form",
+        "target": "når han skal hente tidligere end normalt",
+        "accepted_replacements": [
+          "når han skal hentes tidligere end normalt"
+        ]
+      },
+      {
+        "type": "pronoun",
+        "target": "Kan du bekræfte, om det er muligt",
+        "accepted_replacements": [
+          "Kan I bekræfte, om det er muligt"
+        ]
+      }
+    ],
+    "note": "Mangler infinitivmærket \"at\" efter \"glemmer\", bruger aktiv form hvor passiv (\"blive hentet\") kræves, og blander \"du\" med den høflige flertalsform \"I\"/\"jer\", som resten af brevet bruger."
+  },
+  {
+    "id": "udlejer-b1-01",
+    "level": "B1",
+    "mode": "edit_text",
+    "context": "Besked til en udlejer",
+    "original": "Hej. Jeg skriver, fordi radiatoren i stuen ikke virker ordentligt, og det er koldt i lejligheden om aftenen. Jeg har ringet to gange i sidste uge, men ingen svare endnu. Kan du komme forbi snart og se på det?",
+    "issues": [
+      {
+        "type": "tense",
+        "target": "Jeg har ringet to gange i sidste uge",
+        "accepted_replacements": [
+          "Jeg ringede to gange i sidste uge"
+        ]
+      },
+      {
+        "type": "agreement",
+        "target": "ingen svare endnu",
+        "accepted_replacements": [
+          "ingen svarer endnu"
+        ]
+      }
+    ],
+    "note": "Datid bruges med et bestemt tidspunkt (\"i sidste uge\"), og \"ingen\" kræver en finit verbalform (\"svarer\"), ikke navneform."
+  },
+  {
+    "id": "udlejer-b2-01",
+    "level": "B2",
+    "mode": "edit_text",
+    "context": "Besked til en udlejer",
+    "original": "Kære udlejer. Jeg skriver angående støjen fra lejligheden ovenpå, som har generet mig flere gange om natten i den seneste måned. Jeg har talt med naboen selv, men det hjalp desværre ikke ret meget. Min kæreste og jeg sover dårligt, fordi vi hører ikke godt, når musikken er høj efter midnat. Vi har også bemærket en vandskade i køkkenet, og vi tror, den kommer fra badeværelset ovenover. Kan I se på begge problemer snarest muligt? Vi vil gerne have, at du bekræfter skriftligt, hvornår det kan ske.",
+    "issues": [
+      {
+        "type": "word_order",
+        "target": "fordi vi hører ikke godt",
+        "accepted_replacements": [
+          "fordi vi ikke hører godt"
+        ]
+      },
+      {
+        "type": "pronoun",
+        "target": "Vi vil gerne have, at du bekræfter skriftligt",
+        "accepted_replacements": [
+          "Vi vil gerne have, at I bekræfter skriftligt"
+        ]
+      }
+    ],
+    "note": "Ledsætningens \"ikke\" skal stå foran det finitte verbum, og tiltaleformen skal være konsekvent (\"I\", ikke \"du\", når udlejeren er tiltalt i flertal tidligere i teksten)."
+  },
+  {
+    "id": "udlejer-c1-01",
+    "level": "C1",
+    "mode": "edit_text",
+    "context": "Besked til en udlejer",
+    "original": "Kære udlejer. Jeg skriver i forlængelse af vores telefonsamtale i sidste uge angående tilbagebetalingen af depositummet efter mit fraflytning den 1. marts. Ifølge lejekontrakten skulle beløbet overføres senest fire uger efter fraflytningsdatoen, men jeg har endnu ikke modtaget nogen penge. Der var allerede mange skade på gulvet ved min indflytning for tre år siden, hvilket fremgår af det indflytningssyn, vi lavede dengang, så disse skader bør ikke trækkes fra depositummet nu. Jeg vedhæfter billeder, der dokumentere tilstanden ved indflytning. Jeg vil sætte stor pris på, hvis I kan undersøge sagen og vende tilbage inden for en uge. Hvis beløbet ikke er overført senest den 15., vil jeg desværre være nødt til at kontakte huslejenævnet. Jeg håber dog, at vi kan løse dette i mindelighed.",
+    "issues": [
+      {
+        "type": "article",
+        "target": "mit fraflytning",
+        "accepted_replacements": [
+          "min fraflytning"
+        ]
+      },
+      {
+        "type": "quantifier",
+        "target": "Der var allerede mange skade på gulvet",
+        "accepted_replacements": [
+          "Der var allerede mange skader på gulvet"
+        ]
+      },
+      {
+        "type": "agreement",
+        "target": "billeder, der dokumentere tilstanden",
+        "accepted_replacements": [
+          "billeder, der dokumenterer tilstanden"
+        ]
+      }
+    ],
+    "note": "Retter genustilpasningen (\"fraflytning\" er et en-ord: \"min\"), flertalsbøjningen efter \"mange\" (\"skader\"), og den finitte verbalform efter \"der\" som subjekt (\"dokumenterer\")."
+  },
+  {
+    "id": "arbejde-b1-01",
+    "level": "B1",
+    "mode": "edit_text",
+    "context": "Opdatering fra arbejdspladsen",
+    "original": "Hej alle. Projektet går godt, men vi er lidt bagud, fordi vi har ikke nok tid til testfasen. Jeg har talt med kunden i går, og hun var glad for fremskridtet. Vi planlægger at aflevere den færdige rapport til fredag.",
+    "issues": [
+      {
+        "type": "word_order",
+        "target": "fordi vi har ikke nok tid til testfasen",
+        "accepted_replacements": [
+          "fordi vi ikke har nok tid til testfasen"
+        ]
+      },
+      {
+        "type": "tense",
+        "target": "Jeg har talt med kunden i går",
+        "accepted_replacements": [
+          "Jeg talte med kunden i går"
+        ]
+      }
+    ],
+    "note": "Ledsætningens \"ikke\" skal stå foran det finitte verbum, og et bestemt tidspunkt (\"i går\") kræver datid, ikke førnutid."
+  },
+  {
+    "id": "arbejde-b2-01",
+    "level": "B2",
+    "mode": "edit_text",
+    "context": "Opdatering fra arbejdspladsen",
+    "original": "Hej alle. Her er en kort status på projektet inden ugens møde. Vi er bagud i forhold til den oprindelige plan, fordi vi har ikke fået de sidste data fra kunden endnu. Designteamet er næsten færdig med de nye skærmbilleder, og de forventer at aflevere dem i morgen. Support-teamet har modtaget mange fejlrapport i denne uge, så vi bør prioritere at rette de mest kritiske fejl først. Jeg foreslår, at vi holder et ekstra møde på torsdag, hvor I kan stille spørgsmål. Skriv endelig til mig, hvis du har brug for mere information inden da.",
+    "issues": [
+      {
+        "type": "word_order",
+        "target": "fordi vi har ikke fået de sidste data",
+        "accepted_replacements": [
+          "fordi vi ikke har fået de sidste data"
+        ]
+      },
+      {
+        "type": "quantifier",
+        "target": "mange fejlrapport i denne uge",
+        "accepted_replacements": [
+          "mange fejlrapporter i denne uge"
+        ]
+      },
+      {
+        "type": "pronoun",
+        "target": "hvis du har brug for mere information",
+        "accepted_replacements": [
+          "hvis I har brug for mere information"
+        ]
+      }
+    ],
+    "note": "Ledsætningens \"ikke\" skal stå foran det finitte verbum, \"mange\" kræver et flertalsnavneord (\"fejlrapporter\"), og tiltaleformen skal forblive \"I\", siden hele teamet er tiltalt."
+  },
+  {
+    "id": "arbejde-c1-01",
+    "level": "C1",
+    "mode": "edit_text",
+    "context": "Opdatering fra arbejdspladsen",
+    "original": "Kære kolleger. Som opfølgning på sidste uges statusmøde vil jeg gerne give en opdatering på projektets fremdrift samt redegøre for de udfordringer, vi for nylig er stødt på. Vi har desværre konstateret, at den nye integration med leverandørens system fungerer ikke helt som forventet, hvilket har forsinket testfasen med omtrent to uger. Flere medarbejdere har desuden rapporteret om mange fejl i den seneste version, og disse bør håndteres, før vi kan gå videre til næste milepæl. Jeg har derfor bedt udviklingsteamet om prioritere fejlretning fremfor nye funktioner indtil videre. Samtidig vil jeg opfordre alle til at dokumentere eventuelle nye fejl grundigt, så support-teamet let kan genskabe dem. Hvis du oplever problemer, som ikke allerede er kendte, bedes I kontakte mig direkte i stedet for at vente til næste møde. Jeg sætter stor pris på jeres tålmodighed og fortsatte indsats i denne periode.",
+    "issues": [
+      {
+        "type": "word_order",
+        "target": "at den nye integration med leverandørens system fungerer ikke helt som forventet",
+        "accepted_replacements": [
+          "at den nye integration med leverandørens system ikke fungerer helt som forventet"
+        ]
+      },
+      {
+        "type": "infinitive_marker",
+        "target": "bedt udviklingsteamet om prioritere fejlretning",
+        "accepted_replacements": [
+          "bedt udviklingsteamet om at prioritere fejlretning"
+        ]
+      },
+      {
+        "type": "pronoun",
+        "target": "Hvis du oplever problemer, som ikke allerede er kendte, bedes I kontakte mig direkte",
+        "accepted_replacements": [
+          "Hvis I oplever problemer, som ikke allerede er kendte, bedes I kontakte mig direkte"
+        ]
+      }
+    ],
+    "note": "Retter ledsætningens ordstilling (\"ikke\" foran det finitte verbum), det manglende infinitivmærke \"at\" efter \"om\", og den inkonsekvente tiltaleform (\"du\" skal være \"I\", da kollegerne tiltales i flertal)."
+  },
+  {
+    "id": "klage-b1-01",
+    "level": "B1",
+    "mode": "edit_text",
+    "context": "Klage",
+    "original": "Jeg skriver for at klage over min seneste ordre, som kom en uge for sent. Pakken var desuden beskadiget, da den endelig ankom, fordi kurereren har ikke pakket den godt nok. Jeg har skrevet til kundeservice to gange, men ingen svare på mine beskeder.",
+    "issues": [
+      {
+        "type": "word_order",
+        "target": "fordi kurereren har ikke pakket den godt nok",
+        "accepted_replacements": [
+          "fordi kurereren ikke har pakket den godt nok"
+        ]
+      },
+      {
+        "type": "agreement",
+        "target": "men ingen svare på mine beskeder",
+        "accepted_replacements": [
+          "men ingen svarer på mine beskeder"
+        ]
+      }
+    ],
+    "note": "Ledsætningens \"ikke\" skal stå foran det finitte verbum, og \"ingen\" kræver en finit verbalform (\"svarer\")."
+  },
+  {
+    "id": "klage-b2-01",
+    "level": "B2",
+    "mode": "edit_text",
+    "context": "Klage",
+    "original": "Jeg vil gerne klage over min oplevelse i jeres restaurant i lørdags. Vi havde bestilt bord klokken 19, men vi blev ikke vist til bordet, før klokken 19.45, uden nogen undskyldning fra personalet. Vi fik også et forkert vin til maden, selvom vi havde bestilt noget andet. Da maden endelig kom, var den kold, og tjeneren glemte bringe den dessert, vi havde bestilt. Jeg forstår godt, at det kan være travlt om lørdagen, men jeg synes, at I bør informere gæsterne, hvis der er forsinkelse. Jeg håber, I vil overveje en form for kompensation for den dårlige oplevelse.",
+    "issues": [
+      {
+        "type": "article",
+        "target": "Vi fik også et forkert vin til maden",
+        "accepted_replacements": [
+          "Vi fik også en forkert vin til maden"
+        ]
+      },
+      {
+        "type": "infinitive_marker",
+        "target": "tjeneren glemte bringe den dessert",
+        "accepted_replacements": [
+          "tjeneren glemte at bringe den dessert"
+        ]
+      }
+    ],
+    "note": "\"vin\" er et en-ord og skal have \"en\", og \"glemme\" kræver infinitivmærket \"at\" foran det følgende udsagnsord."
+  },
+  {
+    "id": "klage-c1-01",
+    "level": "C1",
+    "mode": "edit_text",
+    "context": "Klage",
+    "original": "Til kundeservice. Jeg skriver for at klage over den måde, min sag er blevet håndteret på i de seneste to måneder. Jeg indsendte oprindeligt min reklamation den 3. oktober, men jeg har siden da kun modtaget to korte svar, som forholder sig ikke til de konkrete spørgsmål, jeg stillede. Sagsbehandleren har desuden flere gange lovet at ringe mig op, men opkaldet kommer aldrig. Jeg finder det stærkt utilfredsstillende, at en virksomhed af jeres størrelse ikke kan overholde sine egne svarfrister. Jeg vil derfor bede om, at sagen straks overdrages til en anden medarbejder, som faktisk har tid til at behandle den ordentligt. Desuden ønsker jeg en skriftlig redegørelse for, hvorfor processen har tage så lang tid. Du bedes bekræfte modtagelsen af denne klage hurtigst muligt. Hvis jeg ikke hører fra jer inden for fem hverdage, vil jeg eskalere sagen til Forbrugerklagenævnet.",
+    "issues": [
+      {
+        "type": "word_order",
+        "target": "som forholder sig ikke til de konkrete spørgsmål, jeg stillede",
+        "accepted_replacements": [
+          "som ikke forholder sig til de konkrete spørgsmål, jeg stillede"
+        ]
+      },
+      {
+        "type": "agreement",
+        "target": "hvorfor processen har tage så lang tid",
+        "accepted_replacements": [
+          "hvorfor processen har taget så lang tid"
+        ]
+      },
+      {
+        "type": "pronoun",
+        "target": "Du bedes bekræfte modtagelsen af denne klage hurtigst muligt.",
+        "accepted_replacements": [
+          "I bedes bekræfte modtagelsen af denne klage hurtigst muligt."
+        ]
+      }
+    ],
+    "note": "Retter ledsætningens ordstilling (\"ikke\" foran det finitte verbum), kræver førnutidens tillægsform (\"taget\") efter \"har\", og fastholder den høflige flertalsform \"I\", som brugt andetsteds i brevet."
+  },
+  {
+    "id": "ansoegning-b1-01",
+    "level": "B1",
+    "mode": "edit_text",
+    "context": "Afsnit til en ansøgning",
+    "original": "Jeg søger stillingen, fordi jeg har altid interesseret mig for kundeservice og gode oplevelser for andre mennesker. Jeg har arbejdet i en butik i to år, og jeg lærte meget om samarbejde der. Jeg er klar til nye udfordringer og håber, I vil give mig chance.",
+    "issues": [
+      {
+        "type": "word_order",
+        "target": "fordi jeg har altid interesseret mig for kundeservice",
+        "accepted_replacements": [
+          "fordi jeg altid har interesseret mig for kundeservice"
+        ]
+      },
+      {
+        "type": "article",
+        "target": "I vil give mig chance",
+        "accepted_replacements": [
+          "I vil give mig en chance"
+        ]
+      }
+    ],
+    "note": "Ledsætningens \"altid\" skal stå foran det finitte verbum, og \"chance\" er et en-ord, der her kræver det ubestemte kendeord \"en\"."
+  },
+  {
+    "id": "ansoegning-b2-01",
+    "level": "B2",
+    "mode": "edit_text",
+    "context": "Afsnit til en ansøgning",
+    "original": "Jeg søger optagelse på uddannelsen, fordi jeg gennem mit arbejde har opdaget, at jeg brænder for at løse komplekse problemer sammen med andre. I mit nuværende job har jeg ansvar for flere projekt, som kræver både struktur og kreativitet. Jeg er overbevist om, at uddannelsen vil give mig de værktøjer, jeg mangler for at tage næste skridt i min karriere. Selvom jeg ikke har en traditionel baggrund inden for faget, tror jeg på, at min praktiske erfaring vejer tungt. Jeg håber, du vil give min ansøgning en grundig vurdering, og jeg ser frem til at blive indkaldt til en samtale.",
+    "issues": [
+      {
+        "type": "quantifier",
+        "target": "har jeg ansvar for flere projekt",
+        "accepted_replacements": [
+          "har jeg ansvar for flere projekter"
+        ]
+      },
+      {
+        "type": "register",
+        "target": "Jeg håber, du vil give min ansøgning en grundig vurdering",
+        "accepted_replacements": [
+          "Jeg håber, I vil give min ansøgning en grundig vurdering"
+        ]
+      }
+    ],
+    "note": "\"flere\" kræver et flertalsnavneord (\"projekter\"), og tiltaleformen til uddannelsen/optagelsesudvalget skal være høflig flertalsform (\"I\"), ikke \"du\"."
+  },
+  {
+    "id": "ansoegning-c1-01",
+    "level": "C1",
+    "mode": "edit_text",
+    "context": "Afsnit til en ansøgning",
+    "original": "Min beslutning om at søge denne stilling udspringer af en stigende interesse for at arbejde med komplekse analyseopgaver i en organisation, hvor resultaterne reelt gør en forskel. Gennem de seneste fem år har jeg opbygget en solid erfaring inden for dataanalyse, og jeg forvente, at denne baggrund vil gøre mig i stand til hurtigt at sætte mig ind i jeres arbejdsmetoder. I min nuværende stilling har jeg stået i spidsen for flere projekt, der krævede tæt samarbejde med afdelinger, jeg ellers ikke arbejdede med til daglig. Selvom min uddannelsesmæssige baggrund afviger lidt fra den typiske profil til stillingen, mener jeg, at min praktiske tilgang og min evne til at tilpasse mig nye sammenhænge opvejer dette. Jeg vil sætte stor pris på muligheden for at uddybe mine kvalifikationer ved en samtale, og jeg ser frem til at høre fra jer.",
+    "issues": [
+      {
+        "type": "agreement",
+        "target": "jeg forvente, at denne baggrund vil gøre mig i stand til",
+        "accepted_replacements": [
+          "jeg forventer, at denne baggrund vil gøre mig i stand til"
+        ]
+      },
+      {
+        "type": "quantifier",
+        "target": "jeg stået i spidsen for flere projekt, der krævede",
+        "accepted_replacements": [
+          "jeg stået i spidsen for flere projekter, der krævede"
+        ]
+      }
+    ],
+    "note": "Kræver en finit nutidsform (\"forventer\") frem for navneform, og \"flere\" kræver et flertalsnavneord (\"projekter\")."
+  },
+  {
+    "id": "kommune-b1-01",
+    "level": "B1",
+    "mode": "edit_text",
+    "context": "Kommunal besked",
+    "original": "Hej. Jeg skriver, fordi jeg mangler svar på min ansøgning om boligstøtte, som jeg sendte for tre uger siden. Jeg har ringet flere gange, men ingen svare klart på, hvornår jeg får svar. Kan I se på sagen snart, fordi jeg betaler ikke huslejen til tiden uden støtten.",
+    "issues": [
+      {
+        "type": "agreement",
+        "target": "men ingen svare klart på, hvornår jeg får svar",
+        "accepted_replacements": [
+          "men ingen svarer klart på, hvornår jeg får svar"
+        ]
+      },
+      {
+        "type": "word_order",
+        "target": "fordi jeg betaler ikke huslejen til tiden",
+        "accepted_replacements": [
+          "fordi jeg ikke betaler huslejen til tiden"
+        ]
+      }
+    ],
+    "note": "\"ingen\" kræver en finit verbalform (\"svarer\"), og ledsætningens \"ikke\" skal stå foran det finitte verbum."
+  },
+  {
+    "id": "kommune-b2-01",
+    "level": "B2",
+    "mode": "edit_text",
+    "context": "Kommunal besked",
+    "original": "Kære sagsbehandler. Jeg skriver angående min ansøgning om en vuggestueplads til min søn, som fylder et år i næste måned. Jeg sendte ansøgningen i god tid, men jeg bliver nødt til at skrive igen, fordi jeg har ikke hørt fra jer i tre uger. Min mand og jeg skal begge tilbage på arbejde snart, og vi er derfor meget afhængige af at få en plads hurtigt. Kan du oplyse, hvornår vi kan forvente svar, og om der er nogen ledige plads i vores område lige nu?",
+    "issues": [
+      {
+        "type": "word_order",
+        "target": "fordi jeg har ikke hørt fra jer i tre uger",
+        "accepted_replacements": [
+          "fordi jeg ikke har hørt fra jer i tre uger"
+        ]
+      },
+      {
+        "type": "quantifier",
+        "target": "om der er nogen ledige plads i vores område lige nu",
+        "accepted_replacements": [
+          "om der er nogen ledige pladser i vores område lige nu"
+        ]
+      }
+    ],
+    "note": "Ledsætningens \"ikke\" skal stå foran det finitte verbum, og \"nogen ledige\" kræver et flertalsnavneord (\"pladser\")."
+  },
+  {
+    "id": "kommune-c1-01",
+    "level": "C1",
+    "mode": "edit_text",
+    "context": "Kommunal besked",
+    "original": "Til Borgerservice. Jeg skriver for at klage over den afgørelse, jeg modtog den 12. september vedrørende min ansøgning om økonomisk friplads i daginstitutionen. Ifølge afgørelsen er min indkomst blevet beregnet på baggrund af sidste års lønsedler, men jeg har siden da skiftet job og tjener nu betydeligt mindre. Jeg er bekymret, fordi kommunen reagerer ikke hurtigt nok på min sag, selvom jeg har gjort opmærksom på den ændrede situation flere gange. Jeg har forsøgt at forklare dette per telefon, men sagsbehandleren fortalte mig, at jeg skulle indsende dokumentation igen, hvilket jeg allerede gøre for tre uger siden. Jeg forstår, at kommunen modtager mange ansøgning hver måned, men jeg mener stadig, at min sag burde have fået en hurtigere behandling, især fordi familiens økonomi er presset lige nu. Jeg beder derfor om, at min sag bliver genvurderet med udgangspunkt i mine nuværende lønoplysninger, som jeg vedlægger i denne henvendelse.",
+    "issues": [
+      {
+        "type": "word_order",
+        "target": "fordi kommunen reagerer ikke hurtigt nok på min sag",
+        "accepted_replacements": [
+          "fordi kommunen ikke reagerer hurtigt nok på min sag"
+        ]
+      },
+      {
+        "type": "agreement",
+        "target": "hvilket jeg allerede gøre for tre uger siden",
+        "accepted_replacements": [
+          "hvilket jeg allerede gjorde for tre uger siden"
+        ]
+      },
+      {
+        "type": "quantifier",
+        "target": "kommunen modtager mange ansøgning hver måned",
+        "accepted_replacements": [
+          "kommunen modtager mange ansøgninger hver måned"
+        ]
+      }
+    ],
+    "note": "Retter ledsætningens ordstilling (\"ikke\" foran det finitte verbum), kræver datid (\"gjorde\") frem for navneform, og \"mange\" kræver et flertalsnavneord (\"ansøgninger\")."
+  },
+  {
+    "id": "mening-b1-01",
+    "level": "B1",
+    "mode": "edit_text",
+    "context": "Kort meningstilkendegivelse",
+    "original": "Jeg synes, at vores by mangler flere cykelstier. Mange mennesker cykler hver dag, men vejene er ikke sikre nok, fordi bilerne kører ikke langsomt nok forbi cyklisterne. Der sker allerede mange ulykke hvert år på de samme veje, og kommunen burde investere mere i cykelstier.",
+    "issues": [
+      {
+        "type": "word_order",
+        "target": "fordi bilerne kører ikke langsomt nok forbi cyklisterne",
+        "accepted_replacements": [
+          "fordi bilerne ikke kører langsomt nok forbi cyklisterne"
+        ]
+      },
+      {
+        "type": "quantifier",
+        "target": "Der sker allerede mange ulykke hvert år",
+        "accepted_replacements": [
+          "Der sker allerede mange ulykker hvert år"
+        ]
+      }
+    ],
+    "note": "Ledsætningens \"ikke\" skal stå foran det finitte verbum, og \"mange\" kræver et flertalsnavneord (\"ulykker\")."
+  },
+  {
+    "id": "mening-b2-01",
+    "level": "B2",
+    "mode": "edit_text",
+    "context": "Kort meningstilkendegivelse",
+    "original": "Jeg mener, at flere arbejdspladser burde tilbyde mere fleksibilitet omkring hjemmearbejde. Mange medarbejdere er faktisk mere produktive derhjemme, fordi de forstyrres ikke af kolleger hele tiden. Samtidig er der selvfølgelig ulemper, for eksempel at nogle savne den sociale kontakt på kontoret. Jeg tror dog, at løsningen ligger i en fornuftig balance, hvor medarbejderne selv kan vælge, hvor mange dage de arbejder hjemmefra. Ledelsen bør i hvert fald lytte til medarbejdernes ønsker, i stedet for blot at indføre regler ovenfra.",
+    "issues": [
+      {
+        "type": "word_order",
+        "target": "fordi de forstyrres ikke af kolleger hele tiden",
+        "accepted_replacements": [
+          "fordi de ikke forstyrres af kolleger hele tiden"
+        ]
+      },
+      {
+        "type": "agreement",
+        "target": "at nogle savne den sociale kontakt på kontoret",
+        "accepted_replacements": [
+          "at nogle savner den sociale kontakt på kontoret"
+        ]
+      }
+    ],
+    "note": "Ledsætningens \"ikke\" skal stå foran det finitte verbum, og \"nogle\" som flertalssubjekt kræver en finit verbalform (\"savner\")."
+  },
+  {
+    "id": "mening-c1-01",
+    "level": "C1",
+    "mode": "edit_text",
+    "context": "Kort meningstilkendegivelse",
+    "original": "Debatten om brugen af kunstig intelligens i folkeskolen er blusset op igen for nylig, og jeg mener, at vi som samfund har brug for en mere nuanceret samtale om emnet. På den ene side kan værktøjerne utvivlsomt støtte elever, der har svært ved at skrive lange tekster, ved at give hurtig og konkret feedback. Det er klart, at teknologien fungerer ikke perfekt endnu, men den udvikler sig hurtigt. Flere lærere har allerede oplevet mange udfordring med elever, der afleverer opgaver, de tydeligvis ikke forstår selv. Jeg tror ikke, at løsningen er et forbud, for det vil blot flytte brugen uden for skolens kontrol. I stedet bør skolerne investere i at undervise eleverne i, hvordan de bruger teknologien ansvarligt og kritisk. Hvis vi ikke handler nu, risikerer vi, at en hel generation mangle grundlæggende skrivefærdigheder om ti år.",
+    "issues": [
+      {
+        "type": "word_order",
+        "target": "Det er klart, at teknologien fungerer ikke perfekt endnu",
+        "accepted_replacements": [
+          "Det er klart, at teknologien ikke fungerer perfekt endnu"
+        ]
+      },
+      {
+        "type": "quantifier",
+        "target": "Flere lærere har allerede oplevet mange udfordring med elever",
+        "accepted_replacements": [
+          "Flere lærere har allerede oplevet mange udfordringer med elever"
+        ]
+      },
+      {
+        "type": "agreement",
+        "target": "at en hel generation mangle grundlæggende skrivefærdigheder om ti år",
+        "accepted_replacements": [
+          "at en hel generation mangler grundlæggende skrivefærdigheder om ti år"
+        ]
+      }
+    ],
+    "note": "Retter ledsætningens ordstilling (\"ikke\" foran det finitte verbum), kræver et flertalsnavneord efter \"mange\" (\"udfordringer\"), og kræver en finit nutidsform (\"mangler\") frem for navneform."
+  },
+  {
+    "id": "begivenhed-b1-01",
+    "level": "B1",
+    "mode": "edit_text",
+    "context": "Begivenhedsbeskrivelse",
+    "original": "I denne weekend holder vi sommerfest i gården for alle beboere. Festen starter klokken 14 og fortsætter til sent, fordi vi har ikke planlagt et præcist sluttidspunkt endnu. Vi har allerede mange mad klar til festen, og der vil også være musik og lege til børnene. Alle er velkomne, og man behøver ikke tilmelde sig på forhånd.",
+    "issues": [
+      {
+        "type": "word_order",
+        "target": "fordi vi har ikke planlagt et præcist sluttidspunkt endnu",
+        "accepted_replacements": [
+          "fordi vi ikke har planlagt et præcist sluttidspunkt endnu"
+        ]
+      },
+      {
+        "type": "quantifier",
+        "target": "Vi har allerede mange mad klar til festen",
+        "accepted_replacements": [
+          "Vi har allerede meget mad klar til festen"
+        ]
+      }
+    ],
+    "note": "Ledsætningens \"ikke\" skal stå foran det finitte verbum, og \"mad\" er et utalleligt stofnavneord, der tager \"meget\", ikke \"mange\"."
+  },
+  {
+    "id": "begivenhed-b2-01",
+    "level": "B2",
+    "mode": "edit_text",
+    "context": "Begivenhedsbeskrivelse",
+    "original": "Til efteråret afholder foreningen sin årlige kulturaften i forsamlingshuset, og alle i lokalområdet er inviteret til at deltage. Aftenen byder på musik, korte foredrag og smagsprøver fra lokale producenter, som gerne vil præsentere deres produkt for et bredere publikum. Sidste år deltog der over hundrede gæst, og vi håber, at endnu flere finder vej til arrangementet i år. Der er gratis adgang, men vi beder om tilmelding senest en uge før, fordi vi skal ikke løbe tør for mad og drikke. Kontakt gerne bestyrelsen, hvis du har spørgsmål om arrangementet.",
+    "issues": [
+      {
+        "type": "agreement",
+        "target": "deres produkt for et bredere publikum",
+        "accepted_replacements": [
+          "deres produkter for et bredere publikum"
+        ]
+      },
+      {
+        "type": "quantifier",
+        "target": "Sidste år deltog der over hundrede gæst",
+        "accepted_replacements": [
+          "Sidste år deltog der over hundrede gæster"
+        ]
+      },
+      {
+        "type": "word_order",
+        "target": "fordi vi skal ikke løbe tør for mad og drikke",
+        "accepted_replacements": [
+          "fordi vi ikke skal løbe tør for mad og drikke"
+        ]
+      }
+    ],
+    "note": "Flertalssubjektet \"producenter\"/\"deres\" kræver et flertalsnavneord (\"produkter\"), \"hundrede\" kræver et flertalsnavneord (\"gæster\"), og ledsætningens \"ikke\" skal stå foran det finitte verbum."
+  },
+  {
+    "id": "begivenhed-c1-01",
+    "level": "C1",
+    "mode": "edit_text",
+    "context": "Begivenhedsbeskrivelse",
+    "original": "Byrådet indbyder i den forbindelse alle interesserede borgere til den officielle indvielse af det nye bibliotek, som finder sted fredag den 14. i næste måned klokken 16. Arrangementet markerer afslutningen på et renoveringsprojekt, der har stå på i næsten to år, og som har involveret både arkitekter, håndværkere og frivillige fra lokalområdet. Dagen byder på en kort tale fra borgmesteren, en rundvisning i de nye lokaler samt let forplejning i foyeren. Biblioteket har desuden fået mange ny funktion, heriblandt et stillerum, et medieværksted og et større børneområde med plads til oplæsning. Byrådet opfordrer alle til at møde talstærkt op, da arrangementet markerer en vigtig milepæl for hele kommunen. Arrangementet gennemføres, selvom vejrudsigten er ikke helt afklaret endnu. Der kræves ikke tilmelding, men borgere, som ønsker en rundvisning på tegnsprog, bedes henvende sig til biblioteket senest tre dage før arrangementet.",
+    "issues": [
+      {
+        "type": "agreement",
+        "target": "et renoveringsprojekt, der har stå på i næsten to år",
+        "accepted_replacements": [
+          "et renoveringsprojekt, der har stået på i næsten to år"
+        ]
+      },
+      {
+        "type": "quantifier",
+        "target": "Biblioteket har desuden fået mange ny funktion",
+        "accepted_replacements": [
+          "Biblioteket har desuden fået mange nye funktioner"
+        ]
+      },
+      {
+        "type": "word_order",
+        "target": "Arrangementet gennemføres, selvom vejrudsigten er ikke helt afklaret endnu.",
+        "accepted_replacements": [
+          "Arrangementet gennemføres, selvom vejrudsigten ikke er helt afklaret endnu."
+        ]
+      }
+    ],
+    "note": "Kræver førnutidens tillægsform (\"stået\") efter \"har\", et flertalsnavneord og tillægsord efter \"mange\" (\"nye funktioner\"), og ledsætningens \"ikke\" foran det finitte verbum."
+  }
+];
+
   global.SKRIVEKONTROLLEN_DATA = {
     find_error: FIND_ERROR,
     comma: COMMA,
     sentence_boundary: SENTENCE_BOUNDARY,
     tense_consistency: TENSE_CONSISTENCY,
     reference: REFERENCE,
-    edit_text: [],
+    edit_text: EDIT_TEXT,
     register: REGISTER
   };
 })(typeof window !== 'undefined' ? window : globalThis);

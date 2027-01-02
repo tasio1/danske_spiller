@@ -235,6 +235,7 @@ html[data-sd-motion="off"].sd-page .particle { visibility: hidden; animation: sd
   html.sd-page .mode-btn .t { font-size: 16px; }
 }
 @media (max-width: 359px) { html.sd-page .dex h1, html.sd-page .mode-btn { overflow-wrap: anywhere; } }
+@media (max-width: 359px) { html.sd-page .sd-about h2 { overflow-wrap: anywhere; } }
 
 /* Pixelify bold closes the gap in C (reads as O): use a lighter weight for display labels */
 html.sd-page :is(.mode-btn .t, .btn, .topbtn, .section-title, .dex h1, .fb .big, .chip, .streakpop, h2) { font-weight: 700; }

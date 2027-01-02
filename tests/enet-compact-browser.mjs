@@ -101,4 +101,35 @@ try{
   }
  }
  console.log('PASS',cases,'compact active exercise scenarios and unchanged curriculum digest');
+ // Exactly one native main landmark, holding the exercise, on the menu and after entering play.
+ const landmark=async(p,inside)=>{
+  await p.waitForSelector(inside,{visible:true});
+  assert.deepEqual(await p.evaluate(inside=>{const m=[...document.querySelectorAll('main,[role=main]')],nav=document.querySelector('nav.sd-bar');return {tags:m.map(e=>e.tagName),holds:!!m[0]?.contains(document.querySelector(inside)),navOutside:!!nav&&!m[0]?.contains(nav)};},inside),{tags:['MAIN'],holds:true,navOutside:true},'one main landmark around '+inside);
+  const ax=await p.createCDPSession();try{const {nodes}=await ax.send('Accessibility.getFullAXTree');assert.equal(nodes.filter(n=>!n.ignored&&n.role?.value==='main').length,1,'one exposed main landmark');}finally{await ax.detach();}
+ };
+ {
+  const {p,close}=await pageAt(root,390,'light','da');
+  await landmark(p,'[data-mode=enet]');await click(p,'[data-mode=enet]');await landmark(p,'#btnEn');await click(p,'#homeBtn');await landmark(p,'[data-mode=enet]');
+  await close();console.log('PASS main landmark en/et menu and play');
+ }
+ {
+  const ctx=await browser.createBrowserContext(),p=await ctx.newPage(),errors=[];
+  p.on('pageerror',e=>errors.push(e.message));
+  await p.setViewport({width:390,height:844,isMobile:true,hasTouch:true});
+  await p.goto(pathToFileURL(path.join(root,'danske-phraser/dansk-mester.html')).href,{waitUntil:'networkidle0'});
+  await p.waitForFunction(()=>!document.querySelector('.sd-pre'));
+  // Home, path, category 1, its multiple-choice mode: the visible route through the mode chooser.
+  for(const s of ['.path-card.verbs','.cat','.mode']){await landmark(p,s);await click(p,s);}
+  await landmark(p,'#opts .opt');
+  const total=await p.evaluate(()=>G.cfg.pool.length);
+  assert.deepEqual(await p.evaluate(()=>[route.name,G.cfg.mode,G.cfg.path,G.cfg.ci,G.cfg.pool.length]),['quiz','mc','verbs',0,await p.evaluate(()=>DATA.verbs.categories[0].items.length)],'category 1 multiple choice');
+  for(let i=0;i<total;i++){
+   await p.waitForFunction(i=>G.idx===i&&!G._answered&&document.querySelector('#opts .opt:not(:disabled)'),{polling:50},i);
+   // The correct option is found by its stable item key, never by the rendered answer text.
+   assert.equal(await p.evaluate(()=>{const right=[...document.querySelectorAll('#opts .opt')].filter(x=>optionKey.get(x)===G._key);if(right.length===1)right[0].click();return right.length;}),1,'one correct option for question '+(i+1));
+  }
+  await landmark(p,'#finishBtnRow button');
+  assert.deepEqual(await p.evaluate(()=>[route.name,route.cfg.path,route.cfg.ci,G.idx,G.correct,G.total,document.querySelector('.result .kv .v').textContent,!!document.querySelector('#opts')]),['quiz','verbs',0,total,total,total,total+'/'+total,false],'summary of the finished round');
+  assert.deepEqual(errors,[]);await ctx.close();console.log('PASS main landmark Dansk Mester menu, path, modes, quiz and summary');
+ }
 }finally{await browser.close();}

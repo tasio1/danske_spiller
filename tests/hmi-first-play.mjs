@@ -360,6 +360,46 @@ try {
     await visible(page, '#opts .opt');
   }));
   console.log(`Routes measured: ${counts.length}; within 3 actions: ${counts.filter(n => n <= 3).length}`);
+
+  // 9. Narrow phones: header controls and mode buttons stay inside their panel, and no text leaves its own box.
+  // scrollWidth alone cannot see a control that sticks out of a panel but not out of the page.
+  const NARROW = [
+    ['danish-antonyms-game.html', [['header.topbar', 'header.topbar button'], ['#screen-dashboard', '#modeGrid .mode-btn']]],
+    ['dansk-praepositioner.html', [['.dex', '.dex h1, .dex p'], ['#menu > .card', '#menuGrid .mode-btn'], ['.sd-about', '.sd-about h2']]],
+  ];
+  for (const [file, groups] of NARROW) for (const width of [320, 359, 360, 375, 389, 390]) for (const locale of LOCALES) {
+    await test(`narrow ${file} ${width}px ${locale}`, () => withPage({ width, locale }, async page => {
+      await open(page, file);
+      assert.equal(await page.evaluate(() => Sjovt.locale.get()), locale);
+      for (const [, controls] of groups) await visible(page, controls);
+      await page.evaluate(() => document.fonts.ready);
+      const outside = await page.evaluate(groups => groups.flatMap(([panelSelector, controls]) => {
+        const panel = document.querySelector(panelSelector), p = panel.getBoundingClientRect(), s = getComputedStyle(panel);
+        const left = p.left + parseFloat(s.borderLeftWidth) + parseFloat(s.paddingLeft);
+        const right = p.right - parseFloat(s.borderRightWidth) - parseFloat(s.paddingRight);
+        return [...document.querySelectorAll(controls)].filter(el => el.checkVisibility()).flatMap(el => {
+          const r = el.getBoundingClientRect(), name = `${controls} "${el.textContent.trim().slice(0, 30)}"`, found = [];
+          if (r.left < left - .5 || r.right > right + .5) found.push(`${name} outside ${panelSelector}: ${r.left}-${r.right} not in ${left}-${right}`);
+          const texts = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), range = document.createRange();
+          for (let node = texts.nextNode(); node; node = texts.nextNode()) {
+            if (!node.textContent.trim()) continue;
+            range.selectNodeContents(node);
+            if ([...range.getClientRects()].some(t => t.width > 1 && (t.left < r.left - 1 || t.right > r.right + 1))) found.push(`${name} text leaves its box`);
+          }
+          return found;
+        });
+      }), groups);
+      assert.deepEqual(outside, [], 'containment');
+      await noOverflow(page, file);
+      if (width === 320 && file === 'danish-antonyms-game.html') {
+        const oneRow = await page.evaluate(() => {
+          const a = document.querySelector('header.topbar .brand').getBoundingClientRect(), b = document.querySelector('#navSettings').getBoundingClientRect();
+          return b.top < a.bottom && a.top < b.bottom;
+        });
+        return 'header ' + (oneRow ? 'on one row' : 'wrapped'); // reported for visual review, not asserted
+      }
+    }));
+  }
 } finally {
   await browser.close();
 }

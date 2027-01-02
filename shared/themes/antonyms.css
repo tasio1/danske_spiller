@@ -254,3 +254,9 @@ html.sd-page .summary { position: relative; z-index: 1; }
 /* US-037 retry: the entry animation's persistent fill-mode kept a stacking context on the screen, trapping .summary below the confetti */
 html.sd-page .screen.sd-enter { animation-fill-mode: none; }
 html.sd-page header.topbar { position: relative; z-index: 2; }
+@media (max-width: 389px) {
+  html.sd-page header.topbar > .row.between { flex-wrap: wrap; }
+}
+@media (max-width: 359px) {
+  html.sd-page .modes { grid-template-columns: minmax(0, 1fr); }
+}

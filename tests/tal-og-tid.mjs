@@ -342,10 +342,80 @@ if (run('kb')) {
   const noPick = await page.evaluate(() => document.querySelectorAll('#item-host .chosen-correct, #item-host .chosen-wrong').length);
   rec('keyboard: out-of-range number ignored', noPick === 0, 'chosen=' + noPick);
   // Tab reaches all option buttons in play
-  const focusable = await page.evaluate(() => [...document.querySelectorAll('#play-screen button, #play-screen input, #play-screen a[href]')].filter(e => e.getBoundingClientRect().width).length);
-  const reached = new Set();
-  for (let i = 0; i < focusable + 8; i++) { await page.keyboard.press('Tab'); const id = await page.evaluate(() => { const a = document.activeElement; return a && a.closest('#play-screen') ? (a.getAttribute('data-value') || a.getAttribute('aria-label') || a.textContent.trim().slice(0, 12) || a.id) : null; }); if (id) reached.add(id); }
-  rec('keyboard: Tab reaches every control on play screen', reached.size >= focusable - 0, `focusable=${focusable} reached=${reached.size}: ${[...reached].join('|')}`);
+  {
+    const selector = '#play-screen button, #play-screen input, #play-screen a[href]';
+    const handles = [], expected = [], cycle = [], reached = new Set();
+    let reason = '', closed = false;
+    const fail = (why) => { if (!reason) reason = why; };
+    const active = async () => { const h = await page.evaluateHandle(() => document.activeElement); handles.push(h); return h; };
+    const same = (a, b) => page.evaluate((x, y) => x === y, a, b);
+    const itemState = async () => {
+      const st = await S(page), info = await CUR(page);
+      const dom = await page.evaluate(() => ({ chosen: document.querySelectorAll('#item-host .chosen-correct, #item-host .chosen-wrong').length, values: [...document.querySelectorAll('#item-host .opt')].map(b => b.getAttribute('data-value')) }));
+      return { chosen: dom.chosen, key: JSON.stringify([st.play, st.start, st.summary, !!st.slip, st.tag, info && info.prompt, info && info.show, info && info.cands.map(c => c.id), dom]) };
+    };
+    // same live nodes, in the same order, still visible and enabled
+    const controlProblem = () => page.evaluate((sel, ...els) => {
+      const visible = (e) => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0 && getComputedStyle(e).visibility === 'visible'; };
+      if (els.some(e => !e.isConnected)) return 'expected control stale/replaced';
+      if (els.some(e => !visible(e))) return 'expected control no longer visible';
+      if (els.some(e => e.matches(':disabled'))) return 'expected control disabled';
+      const now = [...document.querySelectorAll(sel)].filter(visible);
+      return now.length === els.length && els.every((e, i) => now[i] === e) ? '' : 'visible control set or order changed';
+    }, selector, ...expected);
+    try {
+      let backs = 0, opts = 0;
+      for (const h of await page.$$(selector)) {
+        handles.push(h);
+        const c = await h.evaluate(e => { const r = e.getBoundingClientRect(); return { visible: r.width > 0 && r.height > 0 && getComputedStyle(e).visibility === 'visible', disabled: e.matches(':disabled'), back: e.id === 'btn-back', opt: e.classList.contains('opt') }; });
+        if (!c.visible) continue;
+        expected.push(h);
+        if (c.back) backs++;
+        if (c.opt) opts++;
+        if (c.disabled) fail('expected control disabled');
+      }
+      if (backs !== 1) fail(`visible #btn-back count ${backs}, not 1`);
+      if (opts !== 4) fail(`visible option count ${opts}, not 4`);
+      const legacy = await page.evaluate(() => [...document.querySelectorAll('#play-screen button, #play-screen input, #play-screen a[href]')].filter(e => e.getBoundingClientRect().width).length);
+      const eligible = await page.evaluate(() => [...document.querySelectorAll('a[href], area[href], button, input:not([type="hidden"]), select, textarea, summary, audio[controls], video[controls], [contenteditable]:not([contenteditable="false"]), [tabindex]')].filter(e => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0 && getComputedStyle(e).visibility === 'visible' && !e.matches(':disabled') && !e.closest('[inert]') && e.tabIndex >= 0; }).length);
+      const start = await active();
+      let startExpected = false;
+      for (const e of expected) if (await same(start, e)) startExpected = true;
+      if (!startExpected) fail('starting focus is not an expected control');
+      const before = await itemState();
+      if (before.chosen !== 0) fail('choice already made before traversal');
+      const unchanged = async () => {
+        const problem = await controlProblem();
+        if (problem) fail(problem);
+        if ((await itemState()).key !== before.key) fail('mode/item/answer changed during traversal');
+      };
+      // one extra stop for BODY
+      for (let step = 1; step <= eligible + 1; step++) {
+        await page.keyboard.press('Tab');
+        const stop = await active();
+        await unchanged();
+        for (let i = 0; i < expected.length; i++) if (await same(stop, expected[i])) reached.add(i);
+        if (await same(stop, start)) { cycle.push(stop); closed = true; break; }
+        let repeated = false;
+        for (const seen of cycle) if (await same(stop, seen)) { repeated = true; break; }
+        cycle.push(stop);
+        if (repeated) { fail(`no return to starting node: another node repeated at step ${step}`); break; }
+      }
+      if (!closed) fail(`no return to starting node within ${eligible + 1} Tabs`);
+      if (reached.size !== expected.length) fail('expected control not reached');
+      // replay the original number of Tabs so the focus-ring check below starts from the same node
+      if (closed) {
+        const steps = legacy + 8;
+        for (let i = 0; i < steps; i++) await page.keyboard.press('Tab');
+        if (!(await same(await active(), cycle[(steps - 1) % cycle.length]))) fail(`focus position not restored after ${steps} Tabs`);
+        await unchanged();
+      }
+    } catch (e) {
+      fail('traversal error: ' + e.message);
+    }
+    rec('keyboard: Tab reaches every control on play screen', !reason, `expected=${expected.length} reached=${reached.size} cycle=${cycle.length} closed=${closed}${reason ? ' reason=' + reason : ''}`);
+    for (const h of handles) await h.dispose().catch(() => {});
+  }
   const ring1 = await focusRingProblems(page, 12);
   rec('keyboard: focus ring visible on play screen', ring1.length === 0, ring1.join(',') || 'ok');
   // Escape leaves play

@@ -142,6 +142,7 @@
   .sum-actions .primary{width:auto;margin:var(--sd-bw,0);padding:0 1.4em}
   .empty-state{text-align:center;padding:1.5em .5em}
   .hidden{display:none !important}
+  .taltid-status{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
   @keyframes press-in{0%{transform:scale(1)}45%{transform:scale(.98)}100%{transform:scale(1)}}
   .press{animation:press-in .28s ease}
   @media (max-width:480px){
@@ -208,6 +209,7 @@
     <div id="summary-host"></div>
   </main>
 </div>
+<div id="taltid-status" class="taltid-status" role="status" aria-live="polite" aria-atomic="true"></div>
 
 <script src="../shared/dansk-speech.js"></script>
 <script src="../shared/dansk-core.js"></script>
@@ -238,6 +240,41 @@
     var okay=DC.tts.hasDanishVoice();button.setAttribute('aria-label',t(label)+(okay?'':' ('+t('ingen dansk stemme fundet på denne enhed')+')'));button.title=okay?t(label):t('ingen dansk stemme fundet på denne enhed');
     return button;
   }
+  // Game-owned status region: a message is stored as data and rendered in the locale current at write time.
+  var STATUS_KEYS={reset:'Fremskridt nulstillet.',empty:'Skriv et svar.',correct:'Rigtigt.'};
+  var statusRegion=document.getElementById('taltid-status');
+  var statusMessage=null, statusTimer=null, statusLocale=null, statusGeneration=0;
+  function statusSpan(text,lang){var n=document.createElement('span');n.lang=lang;n.textContent=text;return n;}
+  function writeStatus(generation){
+    if(generation!==statusGeneration||!statusMessage) return;
+    statusTimer=null;
+    var m=statusMessage, lang=L.get(), nodes;
+    if(m.kind==='wrong'){
+      nodes=t('Forkert. Rigtigt svar: {answer}. {note}',{answer:'\u0001',note:'\u0002'}).split(/(\u0001|\u0002)/).map(function(part){
+        if(part==='\u0001') return statusSpan(m.answer,'da');
+        if(part==='\u0002') return statusSpan(L.noteText(m.item)||'',L.notes?.[lang]?.[m.item.id]==null?'da':lang);
+        return document.createTextNode(part);
+      });
+    } else nodes=[document.createTextNode(t(STATUS_KEYS[m.kind]))];
+    statusLocale=lang;
+    statusRegion.lang=lang;
+    statusRegion.replaceChildren(...nodes);
+  }
+  function scheduleStatus(){
+    clearTimeout(statusTimer);
+    var generation=++statusGeneration;
+    statusLocale=null;
+    statusRegion.replaceChildren();
+    statusTimer=setTimeout(function(){writeStatus(generation);},30);
+  }
+  function announceStatus(kind,item,answer){ statusMessage={kind:kind,item:item,answer:answer}; scheduleStatus(); }
+  // Committed text stays in place; only a pending write is cancelled.
+  function retireStatus(){ statusGeneration++; clearTimeout(statusTimer); statusTimer=null; statusMessage=null; }
+  window.addEventListener('sd:localechange',function(){
+    if(!statusTimer && statusLocale===L.get()) return;
+    if(statusMessage) scheduleStatus();
+    else { statusLocale=null; statusRegion.replaceChildren(); }
+  });
   window.addEventListener('sd:localechange',paintVoiceLabels);
   try{window.speechSynthesis.addEventListener('voiceschanged',function(){Promise.resolve().then(paintVoiceLabels);});}catch(e){}
 
@@ -336,7 +373,7 @@
     srsState.items = {};
     srsState.patterns = {};
     DC.store.remove('srs:' + GAME_ID);
-    DC.ui.announce(t('Fremskridt nulstillet.'));
+    announceStatus('reset');
   });
   document.getElementById('btn-play').addEventListener('click', startRound);
   document.getElementById('btn-back').addEventListener('click', showStart);
@@ -477,6 +514,7 @@
   var advanceTimer = null;
   var activeKeyHandler = null;
   function clearPending(){
+    retireStatus();
     if (advanceTimer){ clearTimeout(advanceTimer); advanceTimer = null; }
     if (activeKeyHandler){ document.removeEventListener('keydown', activeKeyHandler); activeKeyHandler = null; }
   }
@@ -686,12 +724,12 @@
       if (correct){
         SOUND.correct();
         if (!DC.ui.motion.isReduced()) wrap.classList.add('press');
-        DC.ui.announce(t('Rigtigt.'));
+        announceStatus('correct');
         advanceTimer = setTimeout(advance, 800);
       } else {
         var shown = isClock ? timeLabel(item.correct) : item.correct;
         SOUND.wrong();
-        DC.ui.announce(t('Forkert. Rigtigt svar: {answer}. {note}',{answer:shown,note:L.noteText(item)||''}));
+        announceStatus('wrong', item, shown);
         buildSlip(slip, item, { shown: shown });
       }
     }
@@ -743,7 +781,7 @@
       e.preventDefault();
       if (answered) return;
       var raw = input.value;
-      if (!String(raw).trim()){ DC.ui.announce(t('Skriv et svar.')); input.focus(); return; }
+      if (!String(raw).trim()){ announceStatus('empty'); input.focus(); return; }
       answered = true;
       var correct = checkTyped(item, raw);
       input.disabled = true; go.disabled = true;
@@ -753,11 +791,11 @@
       if (correct){
         SOUND.correct();
         if (!DC.ui.motion.isReduced()) wrap.classList.add('press');
-        DC.ui.announce(t('Rigtigt.'));
+        announceStatus('correct');
         advanceTimer = setTimeout(advance, 800);
       } else {
         SOUND.wrong();
-        DC.ui.announce(t('Forkert. Rigtigt svar: {answer}. {note}',{answer:item.correct,note:L.noteText(item)||''}));
+        announceStatus('wrong', item, item.correct);
         buildSlip(slip, item, { shown: item.correct, yours: String(raw).trim() });
       }
     });
